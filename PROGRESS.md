@@ -9,7 +9,7 @@
 | Completed milestones | None evidenced. |
 | Task completion | 0 of 15. See [the task registry](tasks/INDEX.md) for the live count. |
 | Recent work | Standardized task specs and verification ownership. Added the execution workflow, local agent profiles and skills. |
-| Blocked | M1-01 awaits local HAXO base branch confirmation, native UAT build/API/team access and physical test readiness. |
+| Blocked | M1-01 awaits local HAXO base branch confirmation, native UAT sign-in and team access and physical test readiness. |
 | Manual verification | Android and iOS native sign-in and all physical BLE acceptance remain pending. See [hardware checklist](verification.md#manual-hardware-checklist). |
 | Open implementation review findings | None recorded. No implementation review has run. |
 | Decisions | See [decision records](decisions.md#decision-records) and [open questions](decisions.md#open). |

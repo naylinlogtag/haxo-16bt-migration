@@ -26,6 +26,6 @@ Two independent agents reviewed readiness, dependency and approval behavior. No 
 
 ## Remaining inputs
 
-- Confirm the local HAXO UI integration branch, intended Expo native build/API target, test team access and availability of an Android phone, iPhone and HAXO-16BT. Then select M1-01 through the tracker.
+- Confirm the local HAXO UI integration branch, native sign-in and test team access using the [development commands](../decisions.md#development-sign-in) and availability of an Android phone, iPhone and HAXO-16BT. Then select M1-01 through the tracker.
 - Confirm live custom agent and skill discovery in a fresh local Codex session at the tracker root. The explicit fallback can be used in the meantime.
 - Confirm a real Link LTD, the API task base and an authorized import environment before the planned Week 2 API work.

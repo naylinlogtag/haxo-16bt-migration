@@ -1,2 +1,5 @@
 # Local credentials and environment notes
 /.local/
+
+# macOS Finder metadata
+.DS_Store

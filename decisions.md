@@ -17,14 +17,28 @@ On this Mac, use the credentials in `.local/uat-credentials.md`.
 
 Keep the local credentials out of commits, screenshots, logs and test evidence.
 
-Confirm the native Android and iOS build variant and API target before using the account on a phone. The checked-in `logtagdev` EAS profile points to Devtest. Native sign-in and access to the required test team are pending verification.
+Run these commands from the active Cimsense UI task checkout or `/Users/logtag/Documents/cimsense-cloud-ui` when using the main working copy. Use the same configuration for both native platforms.
+
+```sh
+APP_VARIANT=dev \
+EXPO_PUBLIC_APIBaseURL=https://apicf-logtag-dev.uat.cimsense-cloud.com \
+EXPO_PUBLIC_WhiteLabelOrigin=https://logtag-dev.uat.cimsense-cloud.com \
+npm run ios
+
+APP_VARIANT=dev \
+EXPO_PUBLIC_APIBaseURL=https://apicf-logtag-dev.uat.cimsense-cloud.com \
+EXPO_PUBLIC_WhiteLabelOrigin=https://logtag-dev.uat.cimsense-cloud.com \
+npm run android
+```
+
+The native development configuration is confirmed. Native sign-in and access to the required test team are pending verification.
 
 ## Open
 
 | Decision or check | Resolve during |
 | --- | --- |
 | Confirm the actual name of the local integration branch | M1-01 setup |
-| Confirm the native build variant and API target for LogTag Dev UAT, and verify sign-in and test team access on both phones | M1-01 setup |
+| Verify native sign-in and test team access on both phones using the commands above | M1-01 setup |
 | Check whether cloud profiles need schema changes for HAXO settings and untouched alarm slots | M2-01 |
 | Verify how both phones obtain the MAC required by registration. Check whether team-wide descriptions are acceptable for users with area restrictions. | M2-03 |
 | Confirm whether the M3 reference to visibility in LogTag Online® is a release check. The selected upload path is the Cimsense LTD API. | API-01 / M3-02 |
@@ -48,4 +62,3 @@ Dates below record when the existing decisions were captured in this framework. 
 | --- | --- | --- |
 | How is the existing trip preserved before Start when durable History is scheduled later? | M2-02, M3-01 | Agree on an interim path before a physical Start test. Preserve the previous-trip offer. |
 | Which shared Cloud Upload preference and default should the flows use before the settings control lands? | M2-03, M3-02, M3-05 | Confirm the contract and controlled tests first. Verify the final UI end-to-end in QA-01. |
-| Which Expo native configuration matches the issued UAT account? | M1-01, M2-03 | The checked-in `logtagdev` points at Devtest. Confirm the intended native build and API target in the authorized test setup. |
