@@ -32,7 +32,8 @@ Reuse the existing BLE manager and permission handling. Use a HAXO-specific nati
 
 ## UI pages
 
-- **[Existing Devices page](<../../cimsense-cloud-ui/src/app/(main)/(tabs)/devices.tsx>)** — Add a native-only **Nearby Loggers** action in the signed-in Devices flow after team selection. Reuse the existing sign-in and team selection screens.
+- **[Existing Devices tab](<../../cimsense-cloud-ui/src/app/(main)/(tabs)/devices.tsx>)** — After sign-in and team selection, add a labeled, native-only **Nearby Loggers** button directly below the **Search Devices…** and **Add Device** row, above the grid, refresh, sort and filter controls. Show it even when the selected team has no devices.
+- **Navigation** — Open the page through **Devices → Nearby Loggers → Select logger**. Attach the button to the Devices tab. The Dashboard and Add Device wizard retain their existing controls and routes.
 - **New Nearby Loggers page** — Show the minimum device selection, connection status, firmware version, protocol version and a recoverable error state. M1-02 expands the discovery controls. M1-04 adds the trip view.
 
 ## Implementation details
@@ -42,6 +43,8 @@ Reuse the existing BLE manager and permission handling. Use a HAXO-specific nati
 3. Map service missing, denied permission, radio off, disconnect, timeout and invalid replies to clear outcomes. Release listeners and the connection on exit or retry. Use the simulator’s firmware reply as a parser fixture and capture real replies on both phones.
 
 ## Code references
+
+- **Cimsense UI** · [Shared dashboard screen](../../cimsense-cloud-ui/src/screens/dashboard/Dashboard.tsx) — Check the native Devices toolbar and its reuse by Dashboard before placing the action.
 
 Legacy references are the behavior baseline. Target references are integration points to check on the task branch. Record relevant functions, contracts and limitations in the local handoff.
 
@@ -60,7 +63,8 @@ Legacy references are the behavior baseline. Target references are integration p
 - [ ] On Android, connect to the physical test logger, subscribe to NUS TX, send the version request on RX and display the firmware and protocol reply.
 - [ ] Repeat the version read on iPhone using the same logger. Record both results, the logger label, OS versions and build.
 - [ ] Disconnect cleanly. A Bluetooth-off, denied permission or failed read has a clear result and can be retried after recovery.
-- [ ] Existing LogTag onboarding still works and the web app starts without loading the native BLE module.
+- [ ] On native Devices, verify the labeled button appears below the search row and above the toolbar, including with an empty device list. Tap it and confirm it opens Nearby Loggers directly.
+- [ ] Verify that the existing Add Device wizard and Dashboard still behave as before. The web app starts without loading the native BLE module or showing the Nearby Loggers action.
 
 ## Coding standards and local review
 

@@ -27,7 +27,7 @@ See [repository locations and branches](AGENTS.md#repository-locations) for the 
 
 ## UI plan
 
-Each task lists the pages and controls it owns. The proposed entry is **Devices → Nearby Loggers** after sign-in and team selection. New HAXO pages use the names listed in the tasks. Agents should choose routes and shared components that fit Cimsense's existing navigation and permissions.
+Each task lists the pages and controls it owns. Use **Devices → Nearby Loggers** after sign-in and team selection. Place the labeled button below the Devices search row and above the list controls. See [M1-01 UI placement](tasks/M1-01-native-ble-firmware.md#ui-pages). New HAXO pages use the names listed in the tasks. Agents should choose routes and shared components that fit Cimsense's existing navigation and permissions.
 
 ## Task order
 
