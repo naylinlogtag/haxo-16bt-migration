@@ -1,0 +1,51 @@
+# Decisions
+
+## Agreed
+
+- **Local development.** The user creates a local HAXO-16BT integration branch from updated Cimsense UI main. Each UI task branches from it and returns to it after local review. The task tracker lives under `mine`.
+- **Platform and sign-in.** Android and iOS support direct HAXO BLE for signed-in users after team selection. Keep web startup working.
+- **Trip file and cloud path.** Upload the complete saved HAXO-16BT LTD through the Cimsense LTD import API for the selected team. The file contains the status captured from the logger, including Stopped when confirmed and captured.
+- **Scope exclusions.** PIN unlock, factory reset, DFU, deployment-time profile XML upload, QR logger selection, and signed-out entry are outside this migration.
+
+[Confluence migration plan, version 19](https://logtagint.atlassian.net/wiki/spaces/LMD/pages/958070786/Migration+Plan+from+LogTag+Link+to+Cimsense+Cloud+UI)
+
+## Development sign-in
+
+Use this account for the [LogTag Dev UAT web sign-in](https://logtag-dev.uat.cimsense-cloud.com/).
+
+On this Mac, use the credentials in `.local/uat-credentials.md`.
+
+Keep the local credentials out of commits, screenshots, logs and test evidence.
+
+Confirm the native Android and iOS build variant and API target before using the account on a phone. The checked-in `logtagdev` EAS profile points to Devtest. Native sign-in and access to the required test team are pending verification.
+
+## Open
+
+| Decision or check | Resolve during |
+| --- | --- |
+| Confirm the actual name of the local integration branch | M1-01 setup |
+| Confirm the native build variant and API target for LogTag Dev UAT, and verify sign-in and test team access on both phones | M1-01 setup |
+| Check whether cloud profiles need schema changes for HAXO settings and untouched alarm slots | M2-01 |
+| Verify how both phones obtain the MAC required by registration. Check whether team-wide descriptions are acceptable for users with area restrictions. | M2-03 |
+| Confirm whether the M3 reference to visibility in LogTag Online® is a release check. The selected upload path is the Cimsense LTD API. | API-01 / M3-02 |
+| Confirm if the product will offer a combined Download and Stop Monitoring action. If offered, capture a fresh status after the confirmed stop. | M2-02 / M3-02 |
+
+
+## Decision records
+
+Dates below record when the existing decisions were captured in this framework. Original approval evidence is linked where applicable.
+
+| ID | Date | Context | Decision and rationale | Alternative considered | Consequence | Tasks | Approval |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| DEC-01 | 2026-12-04 | Local work with parallel development | Use a local HAXO integration branch and scoped task branches. Keep tracker and evidence local | Shared feature branches and external PRs | Review locally and obtain explicit integration permission | All | User direction |
+| DEC-02 | 2026-12-04 | Mirror Link outcomes in Cimsense | Require sign-in and team selection for native HAXO. Preserve offline reopening after sign-in | Explicit signed-out workflow | Defer signed-out access. Leave web and other onboarding compatible | M1 and M3 | Existing migration plan |
+| DEC-03 | 2026-12-04 | Move saved trips to the selected team | Use the exact saved Bluetooth LTD and the existing Cimsense LTD API path | Legacy transfer or a new upload path | Verify access, data integrity and duplicate handling through API-01 | API-01, M3-01, M3-02 | Existing migration plan |
+| DEC-04 | 2026-12-04 | Resume workflow without chat history | Make the task registry the execution-status authority. Keep evidence and next action in task checkpoints | Maintain status separately in each task | Refresh the progress rollup from the registry and task evidence | All | Framework convention |
+
+## Cross-task questions
+
+| Question | Affected tasks | Resolution required |
+| --- | --- | --- |
+| How is the existing trip preserved before Start when durable History is scheduled later? | M2-02, M3-01 | Agree on an interim path before a physical Start test. Preserve the previous-trip offer. |
+| Which shared Cloud Upload preference and default should the flows use before the settings control lands? | M2-03, M3-02, M3-05 | Confirm the contract and controlled tests first. Verify the final UI end-to-end in QA-01. |
+| Which Expo native configuration matches the issued UAT account? | M1-01, M2-03 | The checked-in `logtagdev` points at Devtest. Confirm the intended native build and API target in the authorized test setup. |

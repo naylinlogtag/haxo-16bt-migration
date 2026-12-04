@@ -1,0 +1,22 @@
+# HAXO-16BT migration
+
+Use this tracker to migrate the agreed Android and iOS HAXO-16BT behavior from LogTag Link to Cimsense Cloud UI. Preserve legacy behavior where required by the plan and record approved differences. Keep UI, API and verification work local.
+
+## Start here
+
+1. Read [PLANS.md](PLANS.md), [PROGRESS.md](PROGRESS.md) and [the task registry](tasks/INDEX.md). Select or resume one eligible task.
+2. Read that task, [the execution workflow](workflow.md) and the relevant implementation repo's applicable `AGENTS.md` files and configuration. Apply [UI coding standards](coding-standards.md) or the [API guide](api-workflow.md).
+3. Open the task's pinned Link sources and relevant target sources. Load the [firmware, simulator or LTD map](README.md#local-haxo-references) only for tasks that need them. Use [agent prompts](agent-prompts.md) to invoke the relevant skill.
+
+## Engineering boundaries
+
+- Treat LogTag Link and the pinned firmware as read-only references. Implement app features in `cimsense-cloud-ui`. Use `cimsense-cloud-api` for the LTD import task or separately approved API changes. Treat the listener as reference-only in this plan.
+- Stay within the assigned UI, API and test scope. Preserve other callers and user changes. Avoid unrelated refactoring, invented API or protocol behavior, silent feature removal, unverified behavior changes and disabled tests.
+- Follow the [local Git guide](git-workflow.md). Task authorization permits scoped branch or worktree setup. Commits, merges, pushes, publishing and deployments require explicit authorization. Protect credentials, tokens and confidential data. Keep sensitive sign-in material out of everyday agent context, commits, logs, prompts, and reports.
+
+## Execution and completion
+
+- The primary agent owns selection, handoffs, integration decisions and progress. Delegate independent analysis or review when useful. Assign at most one writer per worktree and keep overlapping changes sequential. Give specialists only the task context they need.
+- Obtain explicit approval for major architecture or scope changes, breaking API changes, firmware or protocol changes, persisted format changes, destructive work, production deployment and security-sensitive decisions. Continue routine in-scope work and record open technical questions.
+- Use the [quality gates and hardware checklist](verification.md). Record actual commands, artifact locations and results. Separate simulated from physical verification. Record a checkpoint in the task and update [PROGRESS.md](PROGRESS.md) and the task registry after phase, evidence or status changes.
+- Mark `DONE` only after required acceptance, parity, checks, review, documentation and authorized local integration are complete. Leave missing evidence or approvals visible.
