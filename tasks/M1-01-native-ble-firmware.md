@@ -81,9 +81,9 @@ Verify subscribe-before-write, wrong service, timeout and cleanup. See RISK-01, 
 
 ## Progress and decisions
 
-- Current phase and last checkpoint — Not started
-- Next action and remaining inputs — See the [task registry](INDEX.md) and dependency list
-- Decisions or discoveries — Pending. Link approved changes to [the decision record](../decisions.md#decision-records).
+- Current phase and last checkpoint — G1 readiness checked on 2026-12-04 (Pacific/Auckland). M1-01 remains BLOCKED.
+- Next action — Create the default local integration branch if it is missing, then establish the task worktree using the [Git guide](../git-workflow.md#branches). Continue with local setup, code tracing, and software checks while physical acceptance is pending. Use [ADB for Android](../verification.md#android-verification-with-adb). Verify native sign-in and test team access on both phones, then collect BLE evidence from the same physical HAXO-16BT.
+- Decisions or discoveries — Cimsense UI has only local `main`. Its tip matches the locally recorded `origin/main` at `8cb2758dfe72561e94047e10b94a9d0630a666b2`. The upstream was not fetched. The existing `package-lock.json` edit remains in the main checkout. The UAT credentials file is readable. Native sign-in and test team access remain unverified.
 
 ## Definition of done
 
@@ -91,11 +91,9 @@ The task-specific acceptance checklist and applicable [quality gates](../verific
 
 ## Local handoff and evidence
 
-- Base commit, task branch and worktree — Pending
-- Commit SHA and Conventional Commit subject, or status of uncommitted changes — Pending
-- Changed files and summary — Pending
-- Code references used and behavior preserved or intentionally changed — Pending
-- Coding-standard review outcome — Pending
-- Commands and outcomes — Pending
-- Device, simulator or API evidence, as applicable — Pending
-- Review findings, pending checks and next action — Pending
+- Base commit, task branch and worktree — Pending local integration branch setup. Inspected the existing checkout at `/Users/logtag/Documents/cimsense-cloud-ui`. No task worktree exists.
+- Commit status and changed files — Local task, registry and progress checkpoint edits only. No app changes, commits or merges.
+- Code references — Confirmed the pinned Link commit `cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b` and local release tip `f161edaef061c1c1744b53168f58f071913cf9a6` resolve. Confirmed the pinned firmware and simulator directories exist. G2 protocol tracing and planning are pending readiness.
+- Readiness commands — `git status --short --branch`, `git worktree list` and `git for-each-ref` confirmed the UI checkout and refs above. `git rev-parse` confirmed the local Link refs.
+- Device checks — `adb devices -l` could not start the ADB listener in this session. `xcrun devicectl list devices --timeout 10` timed out. A USB inventory check showed no matching device entries. A later `adb devices -l` run with approved local access detected an attached Android phone. Native sign-in, iPhone and logger readiness remain unconfirmed.
+- Verification and review — App lint, type-check, Jest, web export, builds and simulator or physical acceptance were not run. Independent implementation review is pending a reviewable diff. Resume at G1 with the confirmed branch and native UAT and hardware inputs.

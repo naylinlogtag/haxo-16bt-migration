@@ -2,7 +2,7 @@
 
 ## Agreed
 
-- **Local development.** The user creates a local HAXO-16BT integration branch from updated Cimsense UI main. Each UI task branches from it and returns to it after local review. The task tracker lives under `mine`.
+- **Local development.** An agent executing a task may create the default local HAXO-16BT integration branch from updated Cimsense UI main when it is missing. Each UI task branches from it and returns to it after local review and explicit merge approval.
 - **Platform and sign-in.** Android and iOS support direct HAXO BLE for signed-in users after team selection. Keep web startup working.
 - **Trip file and cloud path.** Upload the complete saved HAXO-16BT LTD through the Cimsense LTD import API for the selected team. The file contains the status captured from the logger, including Stopped when confirmed and captured.
 - **Scope exclusions.** PIN unlock, factory reset, DFU, deployment-time profile XML upload, QR logger selection, and signed-out entry are outside this migration.

@@ -39,6 +39,14 @@ Record **Pass**, **Fail**, **Blocked**, or **N/A** for each applicable gate. A p
 
 Review coding standards even when automated checks are unavailable. Record baseline failures separately and investigate any new failures. Keep superseded verification evidence with its build or branch context.
 
+## Android verification with ADB
+
+Use ADB first for Android device discovery, installation and launch checks, UI inspection, screenshots and focused logs. Start with `adb devices -l`. If ADB is absent from PATH on this Mac, use `/Users/logtag/Library/Android/sdk/platform-tools/adb`. Select the intended emulator or phone with `adb -s` and its device serial when more than one is attached.
+
+If ADB reports that its local listener cannot start with `Operation not permitted`, check the session's sandbox permissions. If available, request permission to run ADB with local socket access and retry once. If access remains blocked, record the exact error and continue independent checks. A listener error does not establish that a device is absent.
+
+Use the emulator for installation, navigation and UI checks. Use a physical Android phone and the same HAXO-16BT used on iOS for the required BLE acceptance. ADB enumeration confirms device visibility only. Record sign-in, team selection and BLE replies separately.
+
 ## Manual hardware checklist
 
 Use the task checklist for exact acceptance. Record Android and iOS separately for the same logger where required. A mock or loopback run provides protocol evidence. Physical BLE evidence requires a phone and logger.

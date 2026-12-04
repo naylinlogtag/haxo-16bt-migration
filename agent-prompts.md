@@ -13,8 +13,10 @@ Read AGENTS.md and follow workflow.md for one task. Use <task ID>
 or select the next eligible task if I did not specify one. Resume
 the recorded checkpoint if that task is already active.
 
-Check readiness, plan, implement and verify within the task scope.
-Request independent review when ready. If a reviewer agent is
+Check readiness, create missing local branches and a task worktree
+as described in git-workflow.md, then plan, implement and verify
+within scope. Prefer ADB for Android checks. Request independent review
+when ready. If a reviewer agent is
 unavailable, give me the task file, worktree, base SHA and evidence
 for a fresh review session.
 

@@ -4,7 +4,7 @@ This table owns task execution status and dependencies. Priority is the existing
 
 | Task | Title | Milestone | Order | Dependencies | Status | Blocker or readiness input | Verification |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [M1-01](M1-01-native-ble-firmware.md) | Native BLE firmware and protocol | M1 | 1 | None | BLOCKED | Local integration branch, native UAT team access and hardware not yet verified | Not verified |
+| [M1-01](M1-01-native-ble-firmware.md) | Native BLE firmware and protocol | M1 | 1 | None | BLOCKED | Agent can create the missing local integration branch on resume. Native UAT sign-in, test team access, the iPhone and logger remain unverified. | G1 checked. Acceptance pending. |
 | [M1-02](M1-02-discovery.md) | Discovery and identity | M1 | 2 | M1-01 | TODO | See dependencies and task inputs | Not verified |
 | [M1-03](M1-03-trip-decoder.md) | Protocol-19 trip decoder | M1 | 3 | M1-01 | TODO | See dependencies and task inputs | Not verified |
 | [M1-04](M1-04-trip-view.md) | Plain-text Trip View and retry | M1 | 4 | M1-02, M1-03 | TODO | See dependencies and task inputs | Not verified |
