@@ -1,6 +1,54 @@
 # Migration execution workflow
 
-Read [AGENTS.md](AGENTS.md) first. Use [Git workflow](git-workflow.md) for branches and integration, [agent prompts](agent-prompts.md) for handoffs, and [verification](verification.md) for evidence and quality gates.
+Read [AGENTS.md](AGENTS.md) first. Use [Git workflow](git-workflow.md) for branches and integration, [the prompt sequence](agent-prompts.md#one-task-prompt-sequence) for starting a task and replying at human checkpoints, and [verification](verification.md) for evidence and quality gates.
+
+## Agentic workflow overview
+
+This is a human-in-the-loop workflow. The implementation and review agents gather evidence and assess the [quality gates](verification.md#quality-gates). **Human** nodes show when you provide a missing input, make an approval decision, or help with physical verification. Routine work within the agreed scope continues through the agent.
+
+```mermaid
+flowchart TD
+    A["G1 · Agent checks task readiness"] --> B{"Inputs confirmed?"}
+    B -->|Yes| D["G2 · Agent traces Link behavior and plans the change"]
+    B -->|Human input needed| C["Human · Confirm missing access, hardware or requirements"]
+    C --> A
+    B -->|Blocked| W["Agent records blocker and resume point"]
+
+    D --> P{"Plan needs explicit approval?"}
+    P -->|No| E["Agent implements in the local task branch"]
+    P -->|Yes| Q["Human · Approve, revise or hold the proposed decision"]
+    Q -->|Approved| E
+    Q -->|Revise| D
+    Q -->|Hold| W
+
+    E --> F["G3–G5 · Agent checks code quality, function and parity"]
+    F --> G{"Required evidence ready?"}
+    G -->|Failure found| H["Agent fixes and reruns affected checks"]
+    H --> F
+    G -->|Physical check needs help| I["Human · Run or assist with the required phone and logger checks"]
+    I -->|Results available| F
+    I -->|Unavailable| W
+    G -->|Other evidence pending| W
+    G -->|Yes| J["G6 · Independent reviewer checks the diff and evidence"]
+    J -->|Findings to fix| H
+    J -->|Exception proposed| X["Human · Explicitly accept the finding or request a fix"]
+    X -->|Fix required| H
+    X -->|Accepted and recorded| K
+    J -->|Cleared| K["G7 · Agent checks traceability and presents merge evidence"]
+
+    K --> L["Human · Authorize the local merge or hold it"]
+    L -->|Approved| M["Integrate locally and verify affected regressions"]
+    L -->|Hold| W
+    M -->|Checks fail| W
+    M -->|Required checks pass| N["Agent records integration evidence and marks DONE"]
+
+    classDef human fill:#fff1cf,stroke:#8a5700,color:#2d1a00,stroke-width:2px
+    class C,Q,I,X,L human
+```
+
+- **G1–G2 · Before implementation.** Confirm inputs the agent cannot verify. Approve any decision covered by the [project approval rules](AGENTS.md#execution-and-completion), including major scope or architecture changes, breaking API changes and destructive work.
+- **G3–G5 · During verification.** Help with physical checks when needed. The task records the actual result for each required platform. Independent review can start while hardware evidence is pending. Missing evidence keeps the affected gate open and blocks completion.
+- **G6–G7 · Before local integration.** Read the independent review and evidence summary. Explicitly accept any proposed exception you agree to, or ask for a fix. Authorize the local merge after the required evidence is available. The agent records the integration and regression results before marking `DONE`.
 
 ## One task per run
 

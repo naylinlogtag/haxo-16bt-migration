@@ -32,7 +32,7 @@ Reuse the existing BLE manager and permission handling. Use a HAXO-specific nati
 
 ## UI pages
 
-- **[Existing Devices page](<../../../cimsense-cloud-ui/src/app/(main)/(tabs)/devices.tsx>)** — Add a native-only **Nearby Loggers** action in the signed-in Devices flow after team selection. Reuse the existing sign-in and team selection screens.
+- **[Existing Devices page](<../../cimsense-cloud-ui/src/app/(main)/(tabs)/devices.tsx>)** — Add a native-only **Nearby Loggers** action in the signed-in Devices flow after team selection. Reuse the existing sign-in and team selection screens.
 - **New Nearby Loggers page** — Show the minimum device selection, connection status, firmware version, protocol version and a recoverable error state. M1-02 expands the discovery controls. M1-04 adds the trip view.
 
 ## Implementation details
@@ -48,10 +48,10 @@ Legacy references are the behavior baseline. Target references are integration p
 - **LogTag Link** · [`util/connection/connection.ts`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/util/connection/connection.ts) — NUS setup, TX subscription and UART dispatch.
 - **LogTag Link** · [`util/connection/connectionCommands.ts:182`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/util/connection/connectionCommands.ts#L182) — firmware request and command writes.
 - **LogTag Link** · [`util/connection/connectionParser.ts`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/util/connection/connectionParser.ts) — reply assembly and firmware report dispatch.
-- **Cimsense UI** · [`src/api/ble/bleManager.ts`](<../../../cimsense-cloud-ui/src/api/ble/bleManager.ts>) — lazy native BLE manager.
-- **Cimsense UI** · [`src/api/ble/adapterReady.ts`](<../../../cimsense-cloud-ui/src/api/ble/adapterReady.ts>) — adapter readiness and fault outcomes.
-- **Cimsense UI** · [`src/api/logtag/LogTagBleClient.ts`](<../../../cimsense-cloud-ui/src/api/logtag/LogTagBleClient.ts>) — permission and session lifecycle patterns. Its LTM protocol serves Wi-Fi loggers.
-- **Cimsense UI** · [`src/app/(main)/_layout.tsx`](<../../../cimsense-cloud-ui/src/app/(main)/_layout.tsx>) — authenticated layout and team context.
+- **Cimsense UI** · [`src/api/ble/bleManager.ts`](<../../cimsense-cloud-ui/src/api/ble/bleManager.ts>) — lazy native BLE manager.
+- **Cimsense UI** · [`src/api/ble/adapterReady.ts`](<../../cimsense-cloud-ui/src/api/ble/adapterReady.ts>) — adapter readiness and fault outcomes.
+- **Cimsense UI** · [`src/api/logtag/LogTagBleClient.ts`](<../../cimsense-cloud-ui/src/api/logtag/LogTagBleClient.ts>) — permission and session lifecycle patterns. Its LTM protocol serves Wi-Fi loggers.
+- **Cimsense UI** · [`src/app/(main)/_layout.tsx`](<../../cimsense-cloud-ui/src/app/(main)/_layout.tsx>) — authenticated layout and team context.
 - **Protocol and fixtures** · [Local HAXO references](../README.md#local-haxo-references).
 
 ## Acceptance checklist

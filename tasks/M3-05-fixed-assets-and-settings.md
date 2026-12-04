@@ -50,8 +50,8 @@ Legacy references are the behavior baseline. Target references are integration p
 - **LogTag Link** · [`util/scanner.ts`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/util/scanner.ts) — advertisement parsing.
 - **LogTag Link** · [`screens/settings.tsx`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/screens/settings.tsx) — preference persistence and settings entry points.
 - **LogTag Link** · [`components/settings/SettingsSupport.tsx`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/components/settings/SettingsSupport.tsx) — support and diagnostics actions.
-- **Cimsense UI** · [`src/stores/assetChartPrefsStore.ts`](<../../../cimsense-cloud-ui/src/stores/assetChartPrefsStore.ts>) — persisted chart preference example.
-- **Cimsense UI** · [`src/app/(main)/debug-logs.tsx`](<../../../cimsense-cloud-ui/src/app/(main)/debug-logs.tsx>) — existing diagnostics screen.
+- **Cimsense UI** · [`src/stores/assetChartPrefsStore.ts`](<../../cimsense-cloud-ui/src/stores/assetChartPrefsStore.ts>) — persisted chart preference example.
+- **Cimsense UI** · [`src/app/(main)/debug-logs.tsx`](<../../cimsense-cloud-ui/src/app/(main)/debug-logs.tsx>) — existing diagnostics screen.
 
 ## Acceptance checklist
 

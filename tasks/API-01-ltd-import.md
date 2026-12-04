@@ -46,11 +46,11 @@ Legacy references are the behavior baseline. Target references are integration p
 
 - **LogTag Link LTD export** · [`util/haxoLtdWriter.ts`](https://github.com/LogTag-International/LogTag-Link/blob/3f07586fb77961a41b19e03c22dca16a1481d820/LogicBTRN/util/haxoLtdWriter.ts) — Bluetooth LTD header, sections and checksum encoding.
 - **LogTag Link LTD export** · [`__tests__/haxoLtd.test.ts`](https://github.com/LogTag-International/LogTag-Link/blob/3f07586fb77961a41b19e03c22dca16a1481d820/LogicBTRN/__tests__/haxoLtd.test.ts) — Link reference output tests.
-- **Cimsense API** · [`CIMSenseCloud.API/Endpoints/LtdImportEndpoints.cs`](<../../../cimsense-cloud-api/CIMSenseCloud.API/Endpoints/LtdImportEndpoints.cs>) — authenticated team LTD entry point.
-- **Cimsense API** · [`CIMSenseCloud.LogTag.Ltd/LtdReader.cs`](<../../../cimsense-cloud-api/CIMSenseCloud.LogTag.Ltd/LtdReader.cs>) — LTD flavor and parse path.
-- **Cimsense API** · [`CIMSenseCloud.LogTag.Ltd/LtdDeviceSupport.cs`](<../../../cimsense-cloud-api/CIMSenseCloud.LogTag.Ltd/LtdDeviceSupport.cs>) — capability rules shared by other paths.
-- **Cimsense API** · [`CIMSenseCloud.LogTag.API/Import/LtdImportPipeline.cs`](<../../../cimsense-cloud-api/CIMSenseCloud.LogTag.API/Import/LtdImportPipeline.cs>) — parse, resolve device, receipts and duplicate detection.
-- **Cimsense API** · [`CIMSenseCloud.API.UnitTests/LogTag/Import/LtdImportPipelineTests.cs`](<../../../cimsense-cloud-api/CIMSenseCloud.API.UnitTests/LogTag/Import/LtdImportPipelineTests.cs>) — existing import regression coverage.
+- **Cimsense API** · [`CIMSenseCloud.API/Endpoints/LtdImportEndpoints.cs`](<../../cimsense-cloud-api/CIMSenseCloud.API/Endpoints/LtdImportEndpoints.cs>) — authenticated team LTD entry point.
+- **Cimsense API** · [`CIMSenseCloud.LogTag.Ltd/LtdReader.cs`](<../../cimsense-cloud-api/CIMSenseCloud.LogTag.Ltd/LtdReader.cs>) — LTD flavor and parse path.
+- **Cimsense API** · [`CIMSenseCloud.LogTag.Ltd/LtdDeviceSupport.cs`](<../../cimsense-cloud-api/CIMSenseCloud.LogTag.Ltd/LtdDeviceSupport.cs>) — capability rules shared by other paths.
+- **Cimsense API** · [`CIMSenseCloud.LogTag.API/Import/LtdImportPipeline.cs`](<../../cimsense-cloud-api/CIMSenseCloud.LogTag.API/Import/LtdImportPipeline.cs>) — parse, resolve device, receipts and duplicate detection.
+- **Cimsense API** · [`CIMSenseCloud.API.UnitTests/LogTag/Import/LtdImportPipelineTests.cs`](<../../cimsense-cloud-api/CIMSenseCloud.API.UnitTests/LogTag/Import/LtdImportPipelineTests.cs>) — existing import regression coverage.
 - **Protocol and fixtures** · [Local HAXO references](../README.md#local-haxo-references).
 
 ## Acceptance checklist

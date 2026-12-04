@@ -49,7 +49,7 @@ Legacy references are the behavior baseline. Target references are integration p
 - **LogTag Link** · [`util/connection/codec/reportcodec19.js`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/util/connection/codec/reportcodec19.js) — protocol-19 report and page decoding.
 - **LogTag Link** · [`ATIFileProcessing.TypeScript/src/atiData.ts`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/ATIFileProcessing.TypeScript/src/atiData.ts) — HAXO channels, time and alarm decoding.
 - **LogTag Link** · [`__tests__/atiParserIntegration.test.ts`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/__tests__/atiParserIntegration.test.ts) — Link decoder regression cases.
-- **Cimsense UI** · [`src/api/ble/adapterReady.ts`](<../../../cimsense-cloud-ui/src/api/ble/adapterReady.ts>) — native session readiness around the decoder.
+- **Cimsense UI** · [`src/api/ble/adapterReady.ts`](<../../cimsense-cloud-ui/src/api/ble/adapterReady.ts>) — native session readiness around the decoder.
 - **Protocol and fixtures** · [Local HAXO references](../README.md#local-haxo-references).
 
 ## Acceptance checklist

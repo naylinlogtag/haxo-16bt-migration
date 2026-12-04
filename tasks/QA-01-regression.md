@@ -47,9 +47,9 @@ Legacy references are the behavior baseline. Target references are integration p
 - **LogTag Link** · [`__tests__/useDeviceConnection.test.tsx`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/__tests__/useDeviceConnection.test.tsx) — download regression cases.
 - **LogTag Link** · [`__tests__/useDeployProfile.test.tsx`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/__tests__/useDeployProfile.test.tsx) — deployment regression cases.
 - **LogTag Link LTD export** · [`__tests__/haxoLtd.test.ts`](https://github.com/LogTag-International/LogTag-Link/blob/3f07586fb77961a41b19e03c22dca16a1481d820/LogicBTRN/__tests__/haxoLtd.test.ts) — file structure baseline.
-- **Cimsense UI** · [`.github/workflows/pr_build_test.yml`](<../../../cimsense-cloud-ui/.github/workflows/pr_build_test.yml>) — repo verification commands.
-- **Cimsense UI** · [`src/screens/drive/DriveFileView.tsx`](<../../../cimsense-cloud-ui/src/screens/drive/DriveFileView.tsx>) — cloud acceptance endpoint in the UI.
-- **Cimsense API** · [`CIMSenseCloud.API.UnitTests/Endpoints/LtdImportEndpointsTests.cs`](<../../../cimsense-cloud-api/CIMSenseCloud.API.UnitTests/Endpoints/LtdImportEndpointsTests.cs>) — import endpoint regression cases.
+- **Cimsense UI** · [`.github/workflows/pr_build_test.yml`](<../../cimsense-cloud-ui/.github/workflows/pr_build_test.yml>) — repo verification commands.
+- **Cimsense UI** · [`src/screens/drive/DriveFileView.tsx`](<../../cimsense-cloud-ui/src/screens/drive/DriveFileView.tsx>) — cloud acceptance endpoint in the UI.
+- **Cimsense API** · [`CIMSenseCloud.API.UnitTests/Endpoints/LtdImportEndpointsTests.cs`](<../../cimsense-cloud-api/CIMSenseCloud.API.UnitTests/Endpoints/LtdImportEndpointsTests.cs>) — import endpoint regression cases.
 - **Protocol and fixtures** · [Local HAXO references](../README.md#local-haxo-references).
 
 ## Acceptance checklist

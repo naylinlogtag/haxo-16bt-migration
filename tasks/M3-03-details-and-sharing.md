@@ -52,8 +52,8 @@ Legacy references are the behavior baseline. Target references are integration p
 - **LogTag Link** · [`util/loggerTextExport.ts`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/util/loggerTextExport.ts) — TXT formatting.
 - **LogTag Link** · [`util/CSVHandler.ts`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/util/CSVHandler.ts) — CSV formatting.
 - **LogTag Link** · [`util/pdfBuilder.ts`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/util/pdfBuilder.ts) — PDF readings, alarms and pagination.
-- **Cimsense UI** · [`src/components/charts/HighchartsWebView.tsx`](<../../../cimsense-cloud-ui/src/components/charts/HighchartsWebView.tsx>) — chart UI integration pattern.
-- **Cimsense UI** · [`src/screens/drive/DriveFileView.tsx`](<../../../cimsense-cloud-ui/src/screens/drive/DriveFileView.tsx>) — existing trip presentation patterns.
+- **Cimsense UI** · [`src/components/charts/HighchartsWebView.tsx`](<../../cimsense-cloud-ui/src/components/charts/HighchartsWebView.tsx>) — chart UI integration pattern.
+- **Cimsense UI** · [`src/screens/drive/DriveFileView.tsx`](<../../cimsense-cloud-ui/src/screens/drive/DriveFileView.tsx>) — existing trip presentation patterns.
 
 ## Acceptance checklist
 

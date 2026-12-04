@@ -5,8 +5,13 @@ Use this tracker to migrate the agreed Android and iOS HAXO-16BT behavior from L
 ## Start here
 
 1. Read [PLANS.md](PLANS.md), [PROGRESS.md](PROGRESS.md) and [the task registry](tasks/INDEX.md). Select or resume one eligible task.
-2. Read that task, [the execution workflow](workflow.md) and the relevant implementation repo's applicable `AGENTS.md` files and configuration. Apply [UI coding standards](coding-standards.md) or the [API guide](api-workflow.md).
+2. Read that task, [the execution workflow and flowchart](workflow.md#agentic-workflow-overview) and the relevant implementation repo's applicable `AGENTS.md` files and configuration. Apply [UI coding standards](coding-standards.md) or the [API guide](api-workflow.md).
 3. Open the task's pinned Link sources and relevant target sources. Load the [firmware, simulator or LTD map](README.md#local-haxo-references) only for tasks that need them. Use [agent prompts](agent-prompts.md) to invoke the relevant skill.
+
+## Repository locations
+
+- **LogTag Link legacy reference** — `/Users/logtag/Documents/LogTag-Link`, branch `release/1.2.0`. Inspect it read-only using Git references so the current checkout stays in place. Use task-pinned commits for reproducible comparisons and record relevant differences found on the release branch.
+- **Cimsense Cloud UI implementation** — `/Users/logtag/Documents/cimsense-cloud-ui`. Start UI tasks from the user's local HAXO integration branch. Confirm its name and base before creating a task branch. See [Git workflow](git-workflow.md).
 
 ## Engineering boundaries
 

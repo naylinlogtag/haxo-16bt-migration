@@ -49,8 +49,8 @@ Legacy references are the behavior baseline. Target references are integration p
 - **LogTag Link** · [`components/download/ChangeDeviceName.tsx`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/components/download/ChangeDeviceName.tsx) — rename faults and recovery prompt.
 - **LogTag Link** · [`hooks/useDeployProfile.ts`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/hooks/useDeployProfile.ts) — rejected writes and deployment recovery.
 - **LogTag Link** · [`util/connection/connectionCommands.ts`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/util/connection/connectionCommands.ts) — relevant recovery and status commands.
-- **Cimsense UI** · [`src/api/logtag/LogTagBleClient.ts`](<../../../cimsense-cloud-ui/src/api/logtag/LogTagBleClient.ts>) — typed disconnect and failure handling patterns.
-- **Cimsense UI** · [`src/api/ble/adapterReady.ts`](<../../../cimsense-cloud-ui/src/api/ble/adapterReady.ts>) — hardware and permission state examples.
+- **Cimsense UI** · [`src/api/logtag/LogTagBleClient.ts`](<../../cimsense-cloud-ui/src/api/logtag/LogTagBleClient.ts>) — typed disconnect and failure handling patterns.
+- **Cimsense UI** · [`src/api/ble/adapterReady.ts`](<../../cimsense-cloud-ui/src/api/ble/adapterReady.ts>) — hardware and permission state examples.
 
 ## Acceptance checklist
 

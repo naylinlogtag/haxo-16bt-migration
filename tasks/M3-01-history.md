@@ -52,8 +52,8 @@ Legacy references are the behavior baseline. Target references are integration p
 - **LogTag Link LTD export** · [`util/haxoLtdWriter.ts`](https://github.com/LogTag-International/LogTag-Link/blob/3f07586fb77961a41b19e03c22dca16a1481d820/LogicBTRN/util/haxoLtdWriter.ts) — ATILB-274 writer reference.
 - **LogTag Link LTD export** · [`util/haxoLtdCapture.ts`](https://github.com/LogTag-International/LogTag-Link/blob/3f07586fb77961a41b19e03c22dca16a1481d820/LogicBTRN/util/haxoLtdCapture.ts) — retained Bluetooth frames and pages.
 - **LogTag Link LTD export** · [`__tests__/haxoLtd.test.ts`](https://github.com/LogTag-International/LogTag-Link/blob/3f07586fb77961a41b19e03c22dca16a1481d820/LogicBTRN/__tests__/haxoLtd.test.ts) — LTD regression fixtures and checks.
-- **Cimsense UI** · [`src/utils/storage.ts`](<../../../cimsense-cloud-ui/src/utils/storage.ts>) — existing key-value preference pattern. Use file storage for LTD bytes.
-- **Cimsense UI** · [`src/stores/useSession.ts`](<../../../cimsense-cloud-ui/src/stores/useSession.ts>) — user and team identity.
+- **Cimsense UI** · [`src/utils/storage.ts`](<../../cimsense-cloud-ui/src/utils/storage.ts>) — existing key-value preference pattern. Use file storage for LTD bytes.
+- **Cimsense UI** · [`src/stores/useSession.ts`](<../../cimsense-cloud-ui/src/stores/useSession.ts>) — user and team identity.
 - **Protocol and fixtures** · [Local HAXO references](../README.md#local-haxo-references).
 
 ## Acceptance checklist

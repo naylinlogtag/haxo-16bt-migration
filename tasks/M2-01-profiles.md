@@ -32,8 +32,8 @@ Reuse the Cimsense profile API. Identify any schema dependencies. Represent unto
 
 ## UI pages
 
-- **[Existing Team → Configuration Profiles list](<../../../cimsense-cloud-ui/src/app/(main)/team/config-profiles.tsx>)** — Add HAXO profile entries and create, edit and delete actions within the existing feature and permission gates.
-- **[Existing Configuration Profile editor flow](<../../../cimsense-cloud-ui/src/app/(main)/team/config-profile-new.tsx>)** — Add the HAXO fields and four alarm slot controls. Confirm the saved profile can be reopened and selected. The physical deployment screen belongs to M2-02.
+- **[Existing Team → Configuration Profiles list](<../../cimsense-cloud-ui/src/app/(main)/team/config-profiles.tsx>)** — Add HAXO profile entries and create, edit and delete actions within the existing feature and permission gates.
+- **[Existing Configuration Profile editor flow](<../../cimsense-cloud-ui/src/app/(main)/team/config-profile-new.tsx>)** — Add the HAXO fields and four alarm slot controls. Confirm the saved profile can be reopened and selected. The physical deployment screen belongs to M2-02.
 
 ## Implementation details
 
@@ -49,9 +49,9 @@ Legacy references are the behavior baseline. Target references are integration p
 - **LogTag Link** · [`components/profile/ProfileCreateDetails.tsx`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/components/profile/ProfileCreateDetails.tsx) — recording options.
 - **LogTag Link** · [`components/profile/ProfileCreateAlarms.tsx`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/components/profile/ProfileCreateAlarms.tsx) — alarm slot editor.
 - **LogTag Link** · [`types/profile.ts`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/types/profile.ts) — profile data shape.
-- **Cimsense UI** · [`src/screens/team/TeamConfigProfilesScreen.tsx`](<../../../cimsense-cloud-ui/src/screens/team/TeamConfigProfilesScreen.tsx>) — team profile management UI.
-- **Cimsense UI** · [`src/api/device-config-profiles/useCreateDeviceConfigurationProfile.ts`](<../../../cimsense-cloud-ui/src/api/device-config-profiles/useCreateDeviceConfigurationProfile.ts>) — profile create request and cache invalidation.
-- **Cimsense API** · [`CIMSenseCloud.API/Validators/DeviceConfigurationProfiles/DeviceConfigurationProfileRequestValidators.cs`](<../../../cimsense-cloud-api/CIMSenseCloud.API/Validators/DeviceConfigurationProfiles/DeviceConfigurationProfileRequestValidators.cs>) — request validation and supported fields.
+- **Cimsense UI** · [`src/screens/team/TeamConfigProfilesScreen.tsx`](<../../cimsense-cloud-ui/src/screens/team/TeamConfigProfilesScreen.tsx>) — team profile management UI.
+- **Cimsense UI** · [`src/api/device-config-profiles/useCreateDeviceConfigurationProfile.ts`](<../../cimsense-cloud-ui/src/api/device-config-profiles/useCreateDeviceConfigurationProfile.ts>) — profile create request and cache invalidation.
+- **Cimsense API** · [`CIMSenseCloud.API/Validators/DeviceConfigurationProfiles/DeviceConfigurationProfileRequestValidators.cs`](<../../cimsense-cloud-api/CIMSenseCloud.API/Validators/DeviceConfigurationProfiles/DeviceConfigurationProfileRequestValidators.cs>) — request validation and supported fields.
 
 ## Acceptance checklist
 

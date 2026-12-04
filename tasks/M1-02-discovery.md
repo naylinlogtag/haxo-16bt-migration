@@ -50,8 +50,8 @@ Legacy references are the behavior baseline. Target references are integration p
 - **LogTag Link** · [`hooks/useDownloadScanControls.ts`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/hooks/useDownloadScanControls.ts) — scan controls and range changes.
 - **LogTag Link** · [`util/device.ts`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/util/device.ts) — serial and check-character handling.
 - **LogTag Link** · [`screens/settings.tsx:332`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/screens/settings.tsx#L332) — Short, Medium and Long RSSI options.
-- **Cimsense UI** · [`src/api/logtag/LogTagBleClient.ts:371`](<../../../cimsense-cloud-ui/src/api/logtag/LogTagBleClient.ts>) — native scan lifecycle reference.
-- **Cimsense UI** · [`src/api/logtag/__tests__/scanStreaming.test.ts`](<../../../cimsense-cloud-ui/src/api/logtag/__tests__/scanStreaming.test.ts>) — existing scan test patterns.
+- **Cimsense UI** · [`src/api/logtag/LogTagBleClient.ts:371`](<../../cimsense-cloud-ui/src/api/logtag/LogTagBleClient.ts>) — native scan lifecycle reference.
+- **Cimsense UI** · [`src/api/logtag/__tests__/scanStreaming.test.ts`](<../../cimsense-cloud-ui/src/api/logtag/__tests__/scanStreaming.test.ts>) — existing scan test patterns.
 
 ## Acceptance checklist
 

@@ -50,7 +50,7 @@ Legacy references are the behavior baseline. Target references are integration p
 - **LogTag Link** · [`hooks/useBatchDownloadController.ts`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/hooks/useBatchDownloadController.ts) — per-item state and cancellation.
 - **LogTag Link** · [`hooks/useDownloadBatchFlow.ts`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/hooks/useDownloadBatchFlow.ts) — batch download and deployment orchestration.
 - **LogTag Link** · [`__tests__/useDownloadBatchFlow.test.tsx`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/__tests__/useDownloadBatchFlow.test.tsx) — legacy batch behavior tests.
-- **Cimsense UI** · [`src/screens/drive/useLtdUploadQueue.ts`](<../../../cimsense-cloud-ui/src/screens/drive/useLtdUploadQueue.ts>) — per-item outcome and progress pattern. BLE uses its own task lifecycle.
+- **Cimsense UI** · [`src/screens/drive/useLtdUploadQueue.ts`](<../../cimsense-cloud-ui/src/screens/drive/useLtdUploadQueue.ts>) — per-item outcome and progress pattern. BLE uses its own task lifecycle.
 
 ## Acceptance checklist
 

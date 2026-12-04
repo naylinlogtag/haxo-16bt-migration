@@ -48,10 +48,10 @@ Legacy references are the behavior baseline. Target references are integration p
 - **LogTag Link** · [`util/team.ts`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/util/team.ts) — registration and description calls.
 - **LogTag Link** · [`util/loggerUpload.ts`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/util/loggerUpload.ts) — team token and registration-only behavior.
 - **LogTag Link** · [`components/download/ChangeDeviceName.tsx`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/components/download/ChangeDeviceName.tsx) — name validation and legacy rename flow.
-- **Cimsense API** · [`CIMSenseCloud.LogTag.API/Endpoints/LogTagBtEndpoints.cs`](<../../../cimsense-cloud-api/CIMSenseCloud.LogTag.API/Endpoints/LogTagBtEndpoints.cs>) — registration and description endpoints.
-- **Cimsense API** · [`CIMSenseCloud.API.UnitTests/LogTag/Endpoints/LogTagBtEndpointsTests.cs`](<../../../cimsense-cloud-api/CIMSenseCloud.API.UnitTests/LogTag/Endpoints/LogTagBtEndpointsTests.cs>) — auth, registration and route behavior tests.
-- **Cimsense UI** · [`src/stores/useSession.ts`](<../../../cimsense-cloud-ui/src/stores/useSession.ts>) — active team/account and session lifecycle.
-- **Cimsense UI** · [`src/api/apiClient.ts`](<../../../cimsense-cloud-ui/src/api/apiClient.ts>) — auth interceptor and request patterns.
+- **Cimsense API** · [`CIMSenseCloud.LogTag.API/Endpoints/LogTagBtEndpoints.cs`](<../../cimsense-cloud-api/CIMSenseCloud.LogTag.API/Endpoints/LogTagBtEndpoints.cs>) — registration and description endpoints.
+- **Cimsense API** · [`CIMSenseCloud.API.UnitTests/LogTag/Endpoints/LogTagBtEndpointsTests.cs`](<../../cimsense-cloud-api/CIMSenseCloud.API.UnitTests/LogTag/Endpoints/LogTagBtEndpointsTests.cs>) — auth, registration and route behavior tests.
+- **Cimsense UI** · [`src/stores/useSession.ts`](<../../cimsense-cloud-ui/src/stores/useSession.ts>) — active team/account and session lifecycle.
+- **Cimsense UI** · [`src/api/apiClient.ts`](<../../cimsense-cloud-ui/src/api/apiClient.ts>) — auth interceptor and request patterns.
 
 ## Acceptance checklist
 

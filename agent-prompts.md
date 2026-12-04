@@ -2,6 +2,45 @@
 
 Use these prompts from the tracker root with [AGENTS.md](AGENTS.md). Replace placeholders with real task IDs, local paths and SHAs. Keep credentials out of prompts.
 
+## One-task prompt sequence
+
+Start with the first prompt in a Codex session opened at the tracker root. Keep that session for replies, fixes and verification. Use each checkpoint prompt only when it applies.
+
+### 1. Start or resume the task
+
+```text
+Read AGENTS.md and follow workflow.md for one task. Use <task ID>
+or select the next eligible task if I did not specify one. Resume
+the recorded checkpoint if that task is already active.
+
+Check readiness, plan, implement and verify within the task scope.
+Request independent review when ready. If a reviewer agent is
+unavailable, give me the task file, worktree, base SHA and evidence
+for a fresh review session.
+
+Update the task and PROGRESS.md. Pause for missing inputs, required
+approvals or physical tests you cannot perform. Keep all work local.
+Stop before committing or merging and ask for the relevant approval.
+```
+
+### 2. Reply at the human checkpoints
+
+| When | What to paste |
+| --- | --- |
+| **G1 · Missing input** | Confirmed for <task ID>: <branch, environment, access or hardware details>. Recheck readiness and record anything still missing. |
+| **G2 · Approval needed** | I approve <specific decision and scope> for <task ID>. Record the decision and proceed within that scope. |
+| **G4–G5 · Physical result** | For <task ID>, on <phone/OS>, build <build>, logger <serial/firmware>, I ran <check>. Result: <observed behavior>. Evidence: <local path>. Record this result and leave other required checks open. |
+| **G6 · Review found a problem** | Fix <finding ID or file and line> in the same task worktree. Rerun affected checks and request re-review. Update the evidence. |
+| **G6 · Review proposes an exception** | I explicitly accept <specific finding and reason> for <task ID>. Record the decision and identify any required check still open. |
+| **G7 · Local commit or merge** | I authorize <local commit or local merge> for <task ID> on <task branch>. For a merge, use <integration branch> after verifying the required evidence and review. Run affected post-merge checks and update the task and PROGRESS.md. |
+| **Any gate · Hold** | Hold <task ID> at <gate>. Record the reason, branch or worktree, last verified result and next action in the task and PROGRESS.md. |
+
+If Codex asks for independent review in a fresh session, use **Independent review** below. Bring the findings back to the implementation session. When returning after an interruption, use **Resume interrupted work** with the same task ID and worktree. G7 approval applies to the operation you name. Give separate approval for any further Git action.
+
+## Standalone prompts
+
+Use these when you want a specific phase, a fresh reviewer, or a progress summary.
+
 | Use | Prompt |
 | --- | --- |
 | Analyse the project | Read AGENTS.md and PLANS.md. Use `$analyse-legacy` on the relevant reference flows. Summarize architecture, parity risks and open questions without edits to application files. |

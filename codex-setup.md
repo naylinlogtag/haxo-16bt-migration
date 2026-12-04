@@ -3,7 +3,7 @@
 Open a local Codex session at the tracking folder itself. Run Codex from the tracker root so it can discover the project instructions, skills and agent profiles. An example read-only selection prompt:
 
 ```sh
-codex exec --sandbox read-only -C /Users/logtag/Documents/mine/haxo-16bt-migration \
+codex exec --sandbox read-only -C /Users/logtag/Documents/haxo-16bt-migration \
   'Read AGENTS.md and select the next eligible task. Plan only.'
 ```
 

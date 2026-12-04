@@ -33,7 +33,7 @@ Use POST /api/v1/ltd-imports and the existing LTD viewer. Add progress, cancella
 ## UI pages
 
 - **Existing HAXO Trip History and Trip View** — Show the saved LTD's upload status, progress, cancel and retry actions for the original user and team. Use the agreed shared Cloud Upload preference contract. Verify both states with controlled inputs before M3-05 adds the HAXO Settings control. QA-01 verifies the final end-to-end behavior.
-- **Existing [Drive](<../../../cimsense-cloud-ui/src/app/(main)/(tabs)/drive.tsx>) and [Drive File View](<../../../cimsense-cloud-ui/src/app/(main)/drive/[uploadGuid].tsx>)** — Verify that the imported LTD appears in the selected team's Drive and opens in the existing file viewer. Make a targeted compatibility change there only if it is needed to render the HAXO trip.
+- **Existing [Drive](<../../cimsense-cloud-ui/src/app/(main)/(tabs)/drive.tsx>) and [Drive File View](<../../cimsense-cloud-ui/src/app/(main)/drive/[uploadGuid].tsx>)** — Verify that the imported LTD appears in the selected team's Drive and opens in the existing file viewer. Make a targeted compatibility change there only if it is needed to render the HAXO trip.
 
 ## Implementation details
 
@@ -47,11 +47,11 @@ Legacy references are the behavior baseline. Target references are integration p
 
 - **LogTag Link** · [`hooks/useLoggerDetails.ts`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/hooks/useLoggerDetails.ts) — legacy History retry entry point.
 - **LogTag Link** · [`util/loggerUpload.ts`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/util/loggerUpload.ts) — upload preference and separate registration behavior.
-- **Cimsense UI** · [`src/api/uploads/useUploadTeamLtdFile.ts`](<../../../cimsense-cloud-ui/src/api/uploads/useUploadTeamLtdFile.ts>) — team multipart import mutation.
-- **Cimsense UI** · [`src/screens/drive/useLtdUploadQueue.ts`](<../../../cimsense-cloud-ui/src/screens/drive/useLtdUploadQueue.ts>) — existing queue states and receipt reconciliation.
-- **Cimsense UI** · [`src/screens/drive/DriveFileView.tsx`](<../../../cimsense-cloud-ui/src/screens/drive/DriveFileView.tsx>) — existing imported-trip viewer.
-- **Cimsense UI** · [`src/stores/useSession.ts`](<../../../cimsense-cloud-ui/src/stores/useSession.ts>) — session and team changes.
-- **Cimsense API** · [`CIMSenseCloud.LogTag.API/Import/LtdImportPipeline.cs`](<../../../cimsense-cloud-api/CIMSenseCloud.LogTag.API/Import/LtdImportPipeline.cs>) — account and file-content duplicate handling.
+- **Cimsense UI** · [`src/api/uploads/useUploadTeamLtdFile.ts`](<../../cimsense-cloud-ui/src/api/uploads/useUploadTeamLtdFile.ts>) — team multipart import mutation.
+- **Cimsense UI** · [`src/screens/drive/useLtdUploadQueue.ts`](<../../cimsense-cloud-ui/src/screens/drive/useLtdUploadQueue.ts>) — existing queue states and receipt reconciliation.
+- **Cimsense UI** · [`src/screens/drive/DriveFileView.tsx`](<../../cimsense-cloud-ui/src/screens/drive/DriveFileView.tsx>) — existing imported-trip viewer.
+- **Cimsense UI** · [`src/stores/useSession.ts`](<../../cimsense-cloud-ui/src/stores/useSession.ts>) — session and team changes.
+- **Cimsense API** · [`CIMSenseCloud.LogTag.API/Import/LtdImportPipeline.cs`](<../../cimsense-cloud-api/CIMSenseCloud.LogTag.API/Import/LtdImportPipeline.cs>) — account and file-content duplicate handling.
 
 ## Acceptance checklist
 

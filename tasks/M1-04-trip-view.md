@@ -49,8 +49,8 @@ Legacy references are the behavior baseline. Target references are integration p
 - **LogTag Link** · [`components/loggerdetails/LoggerDetailsInfoRows.tsx`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/components/loggerdetails/LoggerDetailsInfoRows.tsx) — metadata rows.
 - **LogTag Link** · [`components/loggerdetails/LoggerDetailsReadings.tsx`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/components/loggerdetails/LoggerDetailsReadings.tsx) — reading and unit presentation.
 - **LogTag Link** · [`hooks/useDeviceConnection.ts`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/hooks/useDeviceConnection.ts) — Link download completion and error paths.
-- **Cimsense UI** · [`src/app/(main)/drive/[uploadGuid].tsx`](<../../../cimsense-cloud-ui/src/app/(main)/drive/[uploadGuid].tsx>) — thin route and permission example.
-- **Cimsense UI** · [`src/utils/dateTimeUtils.ts`](<../../../cimsense-cloud-ui/src/utils/dateTimeUtils.ts>) — shared time helpers. Check the intended time basis before use.
+- **Cimsense UI** · [`src/app/(main)/drive/[uploadGuid].tsx`](<../../cimsense-cloud-ui/src/app/(main)/drive/[uploadGuid].tsx>) — thin route and permission example.
+- **Cimsense UI** · [`src/utils/dateTimeUtils.ts`](<../../cimsense-cloud-ui/src/utils/dateTimeUtils.ts>) — shared time helpers. Check the intended time basis before use.
 
 ## Acceptance checklist
 

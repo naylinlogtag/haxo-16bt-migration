@@ -51,7 +51,7 @@ Legacy references are the behavior baseline. Target references are integration p
 - **LogTag Link** · [`util/connection/connectionCommands.ts`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/util/connection/connectionCommands.ts) — notes, excursion and monitoring commands.
 - **LogTag Link** · [`hooks/useLoggerDetails.ts:508`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/hooks/useLoggerDetails.ts#L508) — legacy Stop Monitoring flow.
 - **LogTag Link** · [`__tests__/useDeployProfile.test.tsx`](https://github.com/LogTag-International/LogTag-Link/blob/cf2ef4e319b9b4cc738d8f06d615d86164ba6d2b/LogicBTRN/__tests__/useDeployProfile.test.tsx) — Link deployment behavior tests.
-- **Cimsense UI** · [`src/api/ble/adapterReady.ts`](<../../../cimsense-cloud-ui/src/api/ble/adapterReady.ts>) — adapter checks and cleanup pattern.
+- **Cimsense UI** · [`src/api/ble/adapterReady.ts`](<../../cimsense-cloud-ui/src/api/ble/adapterReady.ts>) — adapter checks and cleanup pattern.
 - **Protocol and fixtures** · [Local HAXO references](../README.md#local-haxo-references).
 
 ## Acceptance checklist
