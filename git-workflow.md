@@ -41,7 +41,7 @@ Keep all migration branches, commits, diffs, and evidence local. Fetching upstre
 
 ## Remove task worktrees after completion
 
-Agents may create Cimsense Cloud UI task worktrees when useful. Before the final handoff for a completed goal, remove each worktree you created for that goal. First confirm the completed changes are integrated locally, save any required evidence outside the worktree, and use `git status --short` to check for outstanding changes or untracked files.
+Agents may create Cimsense Cloud UI task worktrees when useful. Before the final handoff for a completed goal, remove each worktree you created for that goal. First confirm the completed changes are integrated locally, save the goal's test evidence in the [tracker evidence folder](test-evidence/README.md), and use `git status --short` to check for outstanding changes or untracked files.
 
 From the main UI checkout, run `git worktree remove <absolute-worktree-path>` without `--force`, then confirm that the path is gone from `git worktree list`. Keep the task branch and commits. Do not remove worktrees owned by the user or other agents. If the worktree is still needed for unfinished work or cannot be removed without losing files, keep it and report why in the handoff.
 

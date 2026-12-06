@@ -104,6 +104,8 @@ The task-specific acceptance checklist and applicable [quality gates](../verific
 
 ## Local handoff and evidence
 
+[Goal evidence folder](../test-evidence/M1-01/README.md)
+
 - Base commit — `8cb2758dfe72561e94047e10b94a9d0630a666b2`. `git fetch origin` succeeded and `origin/main` remained at this SHA. Local integration branch — `feat/haxo-16bt-support`. Task branch — `feat/m1-01-native-ble-firmware`. Worktree — `/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-01`.
 - Commit status and files — Local UI commit `b6cfc743a15bbe6f100e73d853bb1be81bae4286` on `feat/m1-01-native-ble-firmware`. The worktree is clean and the commit passed `git show --check`. The Devices tab supplies the native action to the shared Header. The new authenticated route and screen handle scan, selection, status, read and retry. The HAXO client and decoder are under `src/api/haxo/`. Shared adapter cleanup and Android permission checks, four UI locale bundles, and feature and regression tests are in scope. The original UI checkout retains its existing `package-lock.json` edit.
 - i18n — Added `screens.nearbyLoggers` in all four UI locales and corrected two existing Fusion setup messages. The local API `frontend-keys.csv` needs the matching English keys and revised values for the existing CI catalog drift check. API catalog work requires separate scope.
