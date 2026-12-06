@@ -33,6 +33,17 @@ npm run android
 
 The native development configuration is confirmed. Native sign-in and access to the required test team are pending verification.
 
+### Login prefills for local testing
+
+The Cimsense Cloud UI branch `feat/haxo-16bt-support` supports login prefills for a local development build targeting LogTag Dev UAT. In the UI checkout used to run Expo, use the ignored `.env.local` file with these variable names:
+
+- `EXPO_PUBLIC_TEST_LOGIN_EMAIL`
+- `EXPO_PUBLIC_TEST_LOGIN_PASSWORD`
+
+The values only prefill the form; testers still submit sign-in. Prefills are disabled in production builds, for other origins, and for impersonation or cross-cloud email links. If the fields are blank, check that the active checkout or worktree has the local file and restart Expo after changing it. Git does not carry the ignored file into a new worktree.
+
+Use only an authorized UAT test account. Expo can embed `EXPO_PUBLIC_*` values in development bundles, so do not distribute a bundle built with these values. Never commit the file or include its values in screenshots, logs, or reports.
+
 ## Open
 
 | Decision or check | Resolve during |
