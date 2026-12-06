@@ -15,11 +15,16 @@ Use lowercase, hyphenated branch names. This project reuses Conventional Commit 
 | `feat/m1-01-native-ble-firmware` | Example local task branch, created from the integration branch |
 | Next `<type>/<task-id>-<short-summary>` branch | Created from the integration branch after accepted work is integrated |
 
-When the user asks an agent to execute a task, the agent can create a missing local integration branch and task worktree as routine setup. First check for an existing migration branch. Reuse it and record its base and tip. When the default integration branch is absent, run the setup below in `/Users/logtag/Documents/cimsense-cloud-ui`. Creating the branch with `git branch` keeps the current checkout and its local edits in place. If Git metadata writes or the fetch are blocked, report the exact error and use the available approval path. Ask the user only when setup cannot proceed or the intended base is ambiguous.
+## Upstream preflight for new UI work
 
-```sh
-git fetch origin && git branch feat/haxo-16bt-support origin/main
-```
+Before starting each new Cimsense Cloud UI migration goal or task, run this preflight in the UI repository. It applies even when the local integration branch already exists. Do not create the new task branch from a stale integration tip.
+
+1. Run `git fetch origin` to refresh `origin/main`. If the fetch fails, report the error and use the available approval path. Do not treat a cached ref as current.
+2. If `feat/haxo-16bt-support` does not exist, create it with `git branch feat/haxo-16bt-support origin/main`. This preserves the current checkout and local edits. If it exists, check it with `git merge-base --is-ancestor origin/main feat/haxo-16bt-support`. Exit code 0 means the branch already includes the fetched upstream tip; exit code 1 means it needs syncing. Diagnose other errors before continuing.
+3. If syncing is needed, obtain explicit authorization for the local merge unless it has already been granted. Use a clean checkout of the integration branch. If it can fast-forward, run `git merge --ff-only origin/main`. If the branches have diverged, merge `origin/main` into the integration branch without rewriting the existing HAXO commits. Resolve conflicts and run the affected regression checks before using the merged tip. Do not reset or rebase the integration branch to catch up.
+4. Recheck ancestry and record the fetched `origin/main` SHA and the integration tip SHA. Create the new task branch from that verified tip. If authorization or a conflict blocks the sync, record the blocker instead of branching from the stale tip.
+
+Routine task authorization covers fetching, creating a missing local integration branch and creating a scoped task branch or worktree. This preflight does not require rebasing an in-progress task branch.
 
 Use a separate worktree for parallel changes, a dirty checkout or isolation when it helps. A clean, dedicated checkout can serve a serial task. This example assumes the integration branch exists and the example path is free.
 
