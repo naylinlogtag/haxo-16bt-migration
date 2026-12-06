@@ -39,6 +39,12 @@ Record the base commit when creating the task branch. For review, run `git statu
 
 Keep all migration branches, commits, diffs, and evidence local. Fetching upstream is for refreshing the base. A task alone does not authorize commits, merges, pushes, PRs, publishing, issue updates or deployments. Obtain explicit user authorization for each applicable Git or deployment action. API-01 uses a separate local branch in `cimsense-cloud-api` because it changes a different repo.
 
+## Remove task worktrees after completion
+
+Agents may create Cimsense Cloud UI task worktrees when useful. Before the final handoff for a completed goal, remove each worktree you created for that goal. First confirm the completed changes are integrated locally, save any required evidence outside the worktree, and use `git status --short` to check for outstanding changes or untracked files.
+
+From the main UI checkout, run `git worktree remove <absolute-worktree-path>` without `--force`, then confirm that the path is gone from `git worktree list`. Keep the task branch and commits. Do not remove worktrees owned by the user or other agents. If the worktree is still needed for unfinished work or cannot be removed without losing files, keep it and report why in the handoff.
+
 ## Conventional Commits
 
 Use Conventional Commits for new local task commits in the UI and API repos. Use a lowercase type and a short summary. The scope is optional. Use `haxo` for HAXO UI changes or a more specific scope when it helps.

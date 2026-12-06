@@ -17,7 +17,7 @@ Use this tracker to migrate the agreed Android and iOS HAXO-16BT behavior from L
 
 - Treat LogTag Link and the pinned firmware as read-only references. Implement app features in `cimsense-cloud-ui`. Use `cimsense-cloud-api` for the LTD import task or separately approved API changes. Treat the listener as reference-only in this plan.
 - Stay within the assigned UI, API and test scope. Preserve other callers and user changes. Avoid unrelated refactoring, invented API or protocol behavior, silent feature removal, unverified behavior changes and disabled tests.
-- Follow the [local Git guide](git-workflow.md). Task authorization permits creating the missing default local integration branch and scoped task branch or worktree. Use [ADB for Android checks](verification.md#android-verification-with-adb). Commits, merges, pushes, publishing and deployments require explicit authorization. Protect credentials, tokens and confidential data. Keep sensitive sign-in material out of everyday agent context, commits, logs, prompts, and reports.
+- Follow the [local Git guide](git-workflow.md). Before the final handoff for a completed UI goal, [remove any task worktrees you created for it](git-workflow.md#remove-task-worktrees-after-completion). Task authorization permits creating the missing default local integration branch and scoped task branch or worktree. Use [ADB for Android checks](verification.md#android-verification-with-adb). Commits, merges, pushes, publishing and deployments require explicit authorization. Protect credentials, tokens and confidential data. Keep sensitive sign-in material out of everyday agent context, commits, logs, prompts, and reports.
 
 ## Execution and completion
 
