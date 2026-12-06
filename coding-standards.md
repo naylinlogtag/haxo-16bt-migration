@@ -21,6 +21,12 @@ Applies to new and modified HAXO-16BT code in `cimsense-cloud-ui`. Read the targ
 | UI text | Use the existing i18next helpers and resource key structure under `src/i18n/`. Translate permission, error, Retry and empty-state text where it is displayed. For new English keys, check the UI/API catalog requirement and record any companion work locally. |
 | Tests | Put new Jest tests beside the owning module or in its `__tests__` folder outside `src/app/`. Route tests can live under a screen or test directory and import the route. |
 
+## HAXO UI parity
+
+Use the matching LogTag Link screens as the reference for the in-scope user flow, information hierarchy, controls, and loading, empty, error and retry states. Preserve what users can see and do unless the task documents an approved difference. Do not copy the legacy visual styling pixel for pixel.
+
+Build the screens with Cimsense Cloud UI's shared components and design patterns. Use its theme colors, fonts and typography, spacing, icons and navigation. During planning, identify the matching Link screens and the Cimsense components to reuse. During review, compare the resulting flow with Link and note intentional differences in the task handoff.
+
 ## Native BLE and web
 
 - Reuse `src/api/ble/bleManager.ts` and `adapterReady.ts`. Keep native BLE initialization behind the native path. Use the existing lazy accessor and a platform guard or matching native/web modules outside the route tree. Keep web startup and existing Wi-Fi and Fusion onboarding working.

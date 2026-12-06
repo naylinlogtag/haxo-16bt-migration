@@ -32,6 +32,8 @@ Reuse the existing BLE manager and permission handling. Use a HAXO-specific nati
 
 ## UI pages
 
+Keep the Devices entry labeled **Nearby Loggers**. Use a text-only button or an existing generic Cimsense scan icon; do not use the Bluetooth word mark or symbol on this action.
+
 - **[Existing Devices tab](<../../cimsense-cloud-ui/src/app/(main)/(tabs)/devices.tsx>)** — After sign-in and team selection, add a labeled, native-only **Nearby Loggers** button directly below the **Search Devices…** and **Add Device** row, above the grid, refresh, sort and filter controls. Show it even when the selected team has no devices.
 - **Navigation** — Open the page through **Devices → Nearby Loggers → Select logger**. Attach the button to the Devices tab. The Dashboard and Add Device wizard retain their existing controls and routes.
 - **New Nearby Loggers page** — Show the minimum device selection, connection status, firmware version, protocol version and a recoverable error state. M1-02 expands the discovery controls. M1-04 adds the trip view.

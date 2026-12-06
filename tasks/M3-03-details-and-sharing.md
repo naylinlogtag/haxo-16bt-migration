@@ -32,6 +32,10 @@ Add statistics, alarm details, markers, and TXT, CSV and PDF export.
 
 ## UI pages
 
+Keep the [Cimsense navigation pattern from M1-04](M1-04-trip-view.md#implementation-details). Reuse the same Trip View for live downloads and trips opened from History, and let the standard Back action return to the screen that opened it.
+
+Extend the same Trip View with the charts, statistics and alarm details in scope. Follow the information hierarchy and interactions of LogTag Link’s Logger Details screen where applicable, using Cimsense Cloud UI components and styling rather than copying Link’s visual design.
+
 - **Existing HAXO Trip View, including trips opened from History** — Extend the details with Charts, Statistics and Alarms. Keep the timestamp basis, units, markers and invalid-data handling consistent with the readings.
 - **Share actions on Trip View** — Add TXT, CSV and PDF choices and reuse the platform share flow. The reports use the same saved trip as the details view.
 
@@ -56,6 +60,8 @@ Legacy references are the behavior baseline. Target references are integration p
 - **Cimsense UI** · [`src/screens/drive/DriveFileView.tsx`](<../../cimsense-cloud-ui/src/screens/drive/DriveFileView.tsx>) — existing trip presentation patterns.
 
 ## Acceptance checklist
+
+- [ ] Compare the Trip View with LogTag Link’s Logger Details on Android and iOS. Verify that the information order and interactions in this task’s scope are familiar while the screen looks and behaves like Cimsense. Record intentional differences in the handoff.
 
 - [ ] Compare trips with LogTag Link, including extrema, MKT, alarm durations and markers. Invalid values and markers do not distort extrema.
 - [ ] Open each export type on both platforms. Check serial, units, timestamp basis, readings and the PDF graph when available.
