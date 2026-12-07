@@ -66,7 +66,7 @@ List relevant risks, failure paths and required approvals.
 
 ## Definition of done
 
-Specify the task's completion evidence and applicable [quality gates](verification.md#quality-gates). Confirm independent review and any authorized integration. Update the task registry and progress summary.
+Specify the task's completion evidence and applicable [quality gates](verification.md#quality-gates). Confirm code self-review and any authorized integration. Update the task registry and progress summary.
 
 ## Local handoff and evidence
 

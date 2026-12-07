@@ -1,0 +1,17 @@
+
+> cimsense-cloud-ui@1.64.0 test
+> node scripts/run-jest.js --runInBand --silent src/utils/onboardingPermissions.test.ts
+
+watchman warning:  Recrawled this watch 3 times, most recently because:
+MustScanSubDirs UserDroppedTo resolve, please review the information on
+https://facebook.github.io/watchman/docs/troubleshooting.html#recrawl
+To clear this warning, run:
+`watchman watch-del '/Users/logtag/Documents/cimsense-cloud-ui' ; watchman watch-project '/Users/logtag/Documents/cimsense-cloud-ui'`
+
+PASS src/utils/onboardingPermissions.test.ts
+
+Test Suites: 1 passed, 1 total
+Tests:       43 passed, 43 total
+Snapshots:   0 total
+Time:        0.749 s
+Force exiting Jest: Have you considered using `--detectOpenHandles` to detect async operations that kept running after all tests finished?

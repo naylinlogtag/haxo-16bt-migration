@@ -66,6 +66,12 @@ Legacy references are the behavior baseline. Target references are integration p
 - [ ] Review the diff against the [Cimsense UI coding standards](../coding-standards.md). Check types, file placement, i18n and lifecycle handling where applicable. Record the review outcome.
 - [ ] Record lint, type-check, Jest and diff-check results. Include web and Android/iOS evidence when applicable, or mark each pending check with its reason.
 
+## Physical BLE scenario checklist
+
+- [ ] With authorized disposable data, apply settings and read them back before Start.
+- [ ] Verify Start and Stop against fresh status for the same serial.
+- [ ] Check that interruption or lost replies do not cause a duplicate Start or a false success.
+
 ## Verification strategy
 
 Run simulator write/read-back and lost-reply tests. On the designated logger, retain the previous trip and verify a fresh sample and Start/Stop state on both phones. Record the expected and observed results under [verification](../verification.md).

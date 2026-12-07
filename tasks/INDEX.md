@@ -5,7 +5,7 @@ This table owns task execution status and dependencies. Priority is the existing
 | Task | Title | Milestone | Order | Dependencies | Status | Blocker or readiness input | Verification |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [M1-01](M1-01-native-ble-firmware.md) | Native BLE firmware and protocol | M1 | 1 | None | DONE | Integrated locally as `b6cfc743a`. | Both phones read firmware 15.0.A and protocol 19 from the same HAXO. Android scan worked with Location denied and recovered after Bluetooth was restored. 549 post-merge tests passed. |
-| [M1-02](M1-02-discovery.md) | Discovery and identity | M1 | 2 | M1-01 | TODO | See dependencies and task inputs | Not verified |
+| [M1-02](M1-02-discovery.md) | Discovery and identity | M1 | 2 | M1-01 | DONE | Integrated locally as `3a69e75e2`. | User confirmed hands-on acceptance; 574 post-merge tests and diff check passed. See [evidence](../test-evidence/M1-02/README.md). |
 | [M1-03](M1-03-trip-decoder.md) | Protocol-19 trip decoder | M1 | 3 | M1-01 | TODO | See dependencies and task inputs | Not verified |
 | [M1-04](M1-04-trip-view.md) | Plain-text Trip View and retry | M1 | 4 | M1-02, M1-03 | TODO | See dependencies and task inputs | Not verified |
 | [API-01](API-01-ltd-import.md) | HAXO-16BT LTD import | API | 5 | None | TODO | Real LTD fixture, local API base and authorized test environment pending | Not verified |
@@ -27,7 +27,7 @@ This table owns task execution status and dependencies. Priority is the existing
 - `IN_PROGRESS` — A named owner started the task and recorded a branch or verification location and next action.
 - `IN_REVIEW` — The diff or QA evidence is reviewable. Keep any remaining manual verification visible.
 - `BLOCKED` — A required action cannot proceed. Record the blocker, attempted work, unblocking action and any independent work that can continue. Re-evaluate eligibility when the blocker changes.
-- `DONE` — Required acceptance, gates, independent review and any authorized integration are complete, with evidence linked. A reproducible regression can reopen a task.
+- `DONE` — Required acceptance, gates, code review and any authorized integration are complete, with evidence linked. A reproducible regression can reopen a task.
 
 ## Preparation and integration
 

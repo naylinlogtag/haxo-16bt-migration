@@ -25,6 +25,8 @@ Each row links to the owning task and its **Code references** for the pinned leg
 
 ## Quality gates
 
+Follow the [phase order](workflow.md#one-task-per-run). Before self-review, run only minimal focused checks. Run full required verification after human physical acceptance. The user performs hands-on physical checks and supplies screenshot evidence; agents record the results and keep missing checks pending.
+
 Record **Pass**, **Fail**, **Blocked**, or **N/A** for each applicable gate. A pass has evidence. A fail has an observed discrepancy. A blocker names the missing input and what will unblock it. Use N/A only when the task scope makes the check irrelevant, with a reason. Pending or unavailable checks cannot pass.
 
 | Gate | Evidence required |
@@ -34,7 +36,7 @@ Record **Pass**, **Fail**, **Blocked**, or **N/A** for each applicable gate. A p
 | G3 Implementation quality | Actual static, type, unit and applicable build checks. Review against target repo standards |
 | G4 Functional verification | Expected and observed task acceptance, platform outcomes and failure/retry cases |
 | G5 Parity | Link comparison or documented approved difference, with integrity and compatibility checks |
-| G6 Independent review | Review results with file/line evidence. Critical/high findings resolved or explicitly accepted by the user |
+| G6 Code self-review | Review results with file/line evidence. Critical/high findings resolved or explicitly accepted by the user |
 | G7 Traceability | Task checkpoint, registry, progress, decisions and linked evidence agree. Authorized integration recorded where applicable |
 
 Review coding standards even when automated checks are unavailable. Record baseline failures separately and investigate any new failures. Keep superseded verification evidence with its build or branch context.
@@ -57,6 +59,26 @@ Use the task checklist for exact acceptance. Record Android and iOS separately f
 - [ ] Use an approved disposable trip for profile writes, Start and Stop. Verify read-back and fresh same-serial state, including lost replies. Preserve the previous trip when required.
 - [ ] Verify offline reopening, diagnostics and share output, and supported recovery as applicable. Obtain explicit approval before a Clear or other destructive action.
 - [ ] Verify authorized cloud import, retry, team visibility and denied cross-team access where required. Keep the actual receipt reference and upload count.
+
+## Physical BLE scenarios by goal
+
+Run the applicable scenarios on a physical Android phone and iPhone, using the same HAXO-16BT in turn unless the scenario needs more than one. Record each phone's result separately in the goal evidence folder. A fixture does not replace a required physical check. Mark unavailable scenarios pending; do not check them off. These are verification scenarios for the existing task scope, not new features.
+
+- [M1-01](tasks/M1-01-native-ble-firmware.md#physical-ble-scenario-checklist)
+- [M1-02](tasks/M1-02-discovery.md#physical-ble-scenario-checklist)
+- [M1-03](tasks/M1-03-trip-decoder.md#physical-ble-scenario-checklist)
+- [M1-04](tasks/M1-04-trip-view.md#physical-ble-scenario-checklist)
+- [M2-01](tasks/M2-01-profiles.md#physical-ble-scenario-checklist)
+- [M2-02](tasks/M2-02-deploy-start-stop.md#physical-ble-scenario-checklist)
+- [M2-03](tasks/M2-03-registration-rename.md#physical-ble-scenario-checklist)
+- [M3-01](tasks/M3-01-history.md#physical-ble-scenario-checklist)
+- [M3-02](tasks/M3-02-cloud-upload.md#physical-ble-scenario-checklist)
+- [M3-03](tasks/M3-03-details-and-sharing.md#physical-ble-scenario-checklist)
+- [M3-04](tasks/M3-04-batch-and-groups.md#physical-ble-scenario-checklist)
+- [M3-05](tasks/M3-05-fixed-assets-and-settings.md#physical-ble-scenario-checklist)
+- [M3-06](tasks/M3-06-recovery.md#physical-ble-scenario-checklist)
+- [API-01](tasks/API-01-ltd-import.md#physical-ble-scenario-checklist)
+- [QA-01](tasks/QA-01-regression.md#physical-ble-scenario-checklist)
 
 ## Evidence to record
 

@@ -1,0 +1,99 @@
+
+> cimsense-cloud-ui@1.64.0 test
+> node scripts/run-jest.js --runInBand --silent --runTestsByPath src/app/(main)/onboarding/__tests__/permissions.test.tsx src/api/assets/useRawAssetReadings.test.ts
+
+FAIL src/app/(main)/onboarding/__tests__/permissions.test.tsx
+  ● OnboardingPermissionsScreen auto-skip › passes the selected family through to the row so its copy matches the flow
+
+    Unable to find an element with text: /Bluetooth scanning/
+
+    [
+      [36m<RCTScrollView>[39m
+        [36m<View>[39m
+          [36m<View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mBefore we start[0m
+              [36m</Text>[39m
+              [36m<Text>[39m
+                [0mDevice setup needs the following from your phone:[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<View>[39m
+                [36m<View>[39m
+                  [36m<Ionicons />[39m
+                  [36m<Text>[39m
+                    [0mLocation Services[0m
+                  [36m</Text>[39m
+                  [36m<View>[39m
+                    [36m<Text>[39m
+                      [0mOff[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+                [36m<Text>[39m
+                  [0mTurn on Location Services to continue Fusion Gateway setup.[0m
+                [36m</Text>[39m
+                [36m<View[39m
+                  [33maccessibilityState[39m=[32m{
+                    {
+                      "disabled": false,
+                    }
+                  }[39m
+                  [33maccessible[39m=[32m{true}[39m
+                [36m>[39m
+                  [36m<Text>[39m
+                    [0mTurn on[0m
+                  [36m</Text>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+      [36m</RCTScrollView>[39m,
+      [36m<View>[39m
+        [36m<View>[39m
+          [36m<Text>[39m
+            [0mOnboarding won't work without the required items above. Grant them to continue.[0m
+          [36m</Text>[39m
+        [36m</View>[39m
+        [36m<View[39m
+          [33maccessibilityState[39m=[32m{
+            {
+              "disabled": true,
+            }
+          }[39m
+          [33maccessible[39m=[32m{true}[39m
+        [36m>[39m
+          [36m<Text>[39m
+            [0mContinue[0m
+          [36m</Text>[39m
+        [36m</View>[39m
+        [36m<View[39m
+          [33maccessible[39m=[32m{true}[39m
+        [36m>[39m
+          [36m<Text>[39m
+            [0mCancel[0m
+          [36m</Text>[39m
+        [36m</View>[39m
+      [36m</View>[39m,
+    ]
+
+      131 |     const { getByText } = render(<PermissionsScreen />);
+      132 |
+    > 133 |     expect(getByText(/Bluetooth scanning/)).toBeTruthy();
+          |            ^
+      134 |   });
+      135 |
+      136 |   it('renders the row and lets Continue through once every required item is granted', async () => {
+
+      at Object.getByText (/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/app/(main)../../../../../../onboarding/__tests__/permissions.test.tsx:133:12)
+
+PASS src/api/assets/useRawAssetReadings.test.ts
+
+Test Suites: 1 failed, 1 passed, 2 total
+Tests:       1 failed, 23 passed, 24 total
+Snapshots:   0 total
+Time:        2.512 s
+Force exiting Jest: Have you considered using `--detectOpenHandles` to detect async operations that kept running after all tests finished?

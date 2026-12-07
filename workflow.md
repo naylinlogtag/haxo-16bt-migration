@@ -4,68 +4,39 @@ Read [AGENTS.md](AGENTS.md) first. Use [Git workflow](git-workflow.md) for branc
 
 ## Agentic workflow overview
 
-This is a human-in-the-loop workflow. The implementation and review agents gather evidence and assess the [quality gates](verification.md#quality-gates). **Human** nodes show when you provide a missing input, make an approval decision, or help with physical verification. Routine work within the agreed scope continues through the agent.
+The human owns plan approval, physical acceptance, and local merge authorization. Those are separate decisions.
 
 ```mermaid
 flowchart TD
-    A["G1 · Agent checks task readiness"] --> B{"Inputs confirmed?"}
-    B -->|Yes| D["G2 · Agent traces Link behavior and plans the change"]
-    B -->|Human input needed| C["Human · Confirm missing access, hardware or requirements"]
-    C --> A
-    B -->|Blocked| W["Agent records blocker and resume point"]
-
-    D --> P{"Plan needs explicit approval?"}
-    P -->|No| E["Agent implements in the local task branch"]
-    P -->|Yes| Q["Human · Approve, revise or hold the proposed decision"]
-    Q -->|Approved| E
-    Q -->|Revise| D
-    Q -->|Hold| W
-
-    E --> F["G3–G5 · Agent checks code quality, function and parity"]
-    F --> G{"Required evidence ready?"}
-    G -->|Failure found| H["Agent fixes and reruns affected checks"]
-    H --> F
-    G -->|Physical check needs help| I["Human · Run or assist with the required phone and logger checks"]
-    I -->|Results available| F
-    I -->|Unavailable| W
-    G -->|Other evidence pending| W
-    G -->|Yes| J["G6 · Independent reviewer checks the diff and evidence"]
-    J -->|Findings to fix| H
-    J -->|Exception proposed| X["Human · Explicitly accept the finding or request a fix"]
-    X -->|Fix required| H
-    X -->|Accepted and recorded| K
-    J -->|Cleared| K["G7 · Agent checks traceability and presents merge evidence"]
-
-    K --> L["Human · Authorize the local merge or hold it"]
-    L -->|Approved| M["Integrate locally and verify affected regressions"]
-    L -->|Hold| W
-    M -->|Checks fail| W
-    M -->|Required checks pass| N["Agent records integration evidence and marks DONE"]
-
-    classDef human fill:#fff1cf,stroke:#8a5700,color:#2d1a00,stroke-width:2px
-    class C,Q,I,X,L human
+    A["Agent investigates and present the implementation plan"] --> B{"Human approves plan?"}
+    B -->|Revise| A
+    B -->|Approve| C["Implement locally and run minimal checks"]
+    C --> D["Agent self-reviews code and Link parity"]
+    D -->|Findings| E["Fix and rerun focused checks"]
+    E --> D
+    D -->|Clear| F{"Human tests on physical devices"}
+    F -->|Adjust| E
+    F -->|Approve| G["Agent runs full verification; human provides physical screenshots"]
+    G -->|Code changes needed| E
+    G -->|All required checks pass| H{"Human authorizes local merge?"}
+    H -->|Authorize| I["Merge locally, recheck affected regressions and update progress"]
 ```
-
-- **G1–G2 · Before implementation.** Confirm inputs the agent cannot verify. Approve any decision covered by the [project approval rules](AGENTS.md#execution-and-completion), including major scope or architecture changes, breaking API changes and destructive work.
-- **G3–G5 · During verification.** Help with physical checks when needed. The task records the actual result for each required platform. Independent review can start while hardware evidence is pending. Missing evidence keeps the affected gate open and blocks completion.
-- **G6–G7 · Before local integration.** Read the independent review and evidence summary. Explicitly accept any proposed exception you agree to, or ask for a fix. Authorize the local merge after the required evidence is available. The agent records the integration and regression results before marking `DONE`.
 
 ## One task per run
 
-1. **Select and observe.** Read [PLANS.md](PLANS.md), [PROGRESS.md](PROGRESS.md) and [tasks/INDEX.md](tasks/INDEX.md). Resume active work first by default. Otherwise recheck dependencies and inputs for relevant `TODO` and `BLOCKED` tasks. Promote newly eligible tasks to `READY` when updating progress, then choose the first eligible task in milestone order. For selection-only requests, report proposed transitions without editing. Verify applicable repo instructions. While a full-task prerequisite is pending, use only the explicitly listed preparation slice and confirm its own inputs and scope. The parent task stays TODO or BLOCKED until full readiness. Record the slice and checkpoint in its task.
-2. **Analyse legacy.** Trace the actual Link entry point, helpers, contracts, tests and edge cases using `$analyse-legacy`. Record evidenced behavior and unknowns. Load the task's pinned protocol or file reference when relevant.
-3. **Plan.** Use `$plan-migration` to map the target boundaries, reusable components, files, parity, risks and verification. Record the plan in the task. Obtain any approval required by [AGENTS.md](AGENTS.md) before dependent work.
-4. **Implement.** Use `$execute-migration` for an eligible, assigned task or an explicitly assigned preparation slice from the registry. Record the branch, base, working directory and file ownership. Use a worktree for dirty checkouts or parallel edits when needed. Apply only scoped changes and checkpoint as work proceeds.
-5. **Verify.** Use `$verify-parity` and `$regression-testing`. Discover repo commands, compare outcomes against the spec, and record quality gate results, including pending physical work. A task enters `IN_REVIEW` when the diff is reviewable and evidence is available.
-6. **Review independently.** Prefer a fresh reviewer agent or session via `$code-review`. Give the reviewer the task ID, base, same worktree, full diff and evidence. Include staged and untracked changes in the review. The implementer does not sign off their own independent review.
-7. **Repair and recheck.** Reproduce each valid finding or failed check. Fix the root cause in scope, rerun affected checks and request re-review. As a default, stop after two attempts on the same blocker without new evidence or progress. Record the failure, attempts and next action. Continue unrelated checks where safe.
-8. **Complete and hand off.** Resolve review findings, record evidence and reconcile status via `$update-progress`. With explicit approval, integrate locally and verify affected regressions. Mark `DONE` only when all required acceptance, gates and the task definition of done are satisfied. Record the next eligible task.
+1. **Investigate and present the plan (G1–G2).** Read the task, registry and progress checkpoint. Check dependencies, readiness, the actual Link behavior, pinned references, Cimsense integration points and existing tests. Present the proposed changes, parity expectations, risks, minimal checks, full verification and hands-on scenarios. **Stop and wait for explicit plan approval before implementation.**
+2. **Implement and run minimal checks.** Implement the approved scope locally. Run only a diff check and focused checks needed to catch obvious issues and make the change reviewable. Do not run the full verification pass yet.
+3. **Self-review and fix (G6).** The same agent reviews the task diff against the approved plan, Link parity and Cimsense standards. Include relevant untracked files. Fix findings and rerun only affected focused checks. Record that this was self-review, not independent review.
+4. **Hand off for human physical acceptance.** Give the user the tested build or install instructions, the physical scenario checklist and expected outcomes. The user tests on the devices, requests adjustments or approves. For code adjustments, repeat focused checks and self-review before returning the revised build to the user. **Wait for human acceptance before running full verification.**
+5. **Run full verification (G3–G5).** After human acceptance, the agent runs all required automated, build, simulator, integration and parity checks for the task. The user performs the required hands-on physical checks and captures screenshots; agents may help collect logs and organize the supplied evidence. Reuse the user's earlier physical checks if they cover the checklist on the unchanged build and have evidence. Keep any missing check pending. If verification requires a code fix, return to review and re-confirm affected physical behavior with the user.
+6. **Request local merge authorization and update progress (G7).** Present the final review and verification evidence. Obtain explicit authorization before the local merge, and before any commit not already authorized. Merge locally, rerun affected regressions, save evidence outside the task worktree, and remove the worktree according to the Git guide. Update the task, registry and progress summary. Mark `DONE` only after the required checks and integration pass.
 
-## Agent coordination
+## One agent and focused checks
 
-The primary agent assigns specialists and owns shared tracker files. Use Migration Architect and Legacy Analyst for independent design and tracing, Migration Developer for scoped implementation, Test Engineer for independent tests and Code Reviewer for read-only review. Skip extra roles when the primary agent can do the work efficiently. Share the task spec, expected result, exact working directory, relevant refs and permitted writes. Protect the same phone, logger, user account and mutable test environment from overlapping runs.
-
-Start independent tracing, test preparation or review in parallel when their inputs are ready. Give parallel writers distinct file ownership and separate worktrees. If shared components or a dependency overlap, sequence the work. Compare diffs and findings before integration. If the custom profiles are unavailable, use a fresh read-only review session and the same handoff.
+- Use one agent for investigation, planning, implementation, self-review, verification and handoff. Do not spawn sub-agents or open a separate review session for the normal workflow. Use high reasoning only during implementation and low reasoning for other phases where the setting can be changed.
+- Start from the saved checkpoint. Read only the task and directly relevant files. Batch independent reads and keep command output focused. Reuse the plan, evidence and prior results rather than repeating them.
+- Before physical acceptance, run only a diff check and the smallest targeted check needed for the change. In full verification, run task-required checks not already evidenced on the same code, build and environment. Rerun checks only if their inputs changed, a result is missing, or the task explicitly requires a post-merge run. For documentation-only changes, review the diff and run `git diff --check`; skip app tests, lint and builds.
+- Keep one checkpoint with decisions, results, evidence links and the next action. Update the task and progress tracker at handoff or when status, evidence or a blocker changes.
 
 ## Resume checkpoint
 

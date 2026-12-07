@@ -1,0 +1,1074 @@
+
+> cimsense-cloud-ui@1.64.0 test
+> node scripts/run-jest.js --runInBand --silent src/components/DeviceCard/DeviceCard.test.tsx src/components/__tests__/DatePicker.test.tsx
+
+FAIL src/components/DeviceCard/DeviceCard.test.tsx (8.732 s)
+  ● DeviceCard › probe calibration on the Summary tab › shows the expiry date beside the probe when calibration is on and still valid
+
+    Unable to find an element with text: Expires 07/24/2099
+
+    [36m<View[39m
+      [33mtestID[39m=[32m"device-card-42"[39m
+    [36m>[39m
+      [36m<View>[39m
+        [36m<View[39m
+          [33mtestID[39m=[32m"device-card-header-42"[39m
+        [36m>[39m
+          [36m<View[39m
+            [33mtestID[39m=[32m"device-card-header-lead-42"[39m
+          [36m>[39m
+            [36m<View[39m
+              [33maccessible[39m=[32m{true}[39m
+              [33mtestID[39m=[32m"device-select-42"[39m
+            [36m>[39m
+              [36m<View />[39m
+            [36m</View>[39m
+            [36m<View[39m
+              [33maccessibilityLabel[39m=[32m"Add to Favourites"[39m
+              [33maccessibilityRole[39m=[32m"button"[39m
+              [33maccessible[39m=[32m{true}[39m
+              [33mtestID[39m=[32m"device-favorite-42"[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mStar[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View[39m
+              [33mtestID[39m=[32m"device-card-header-title-42"[39m
+            [36m>[39m
+              [36m<View[39m
+                [33maccessibilityLabel[39m=[32m"Test Device"[39m
+                [33maccessible[39m=[32m{true}[39m
+                [33mtestID[39m=[32m"device-open-details-42"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mTest Device[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mArrowRight[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View>[39m
+                [36m<View[39m
+                  [33maccessibilityHint[39m=[32m"Warehouse"[39m
+                  [33maccessibilityLabel[39m=[32m"Show device area"[39m
+                  [33maccessibilityRole[39m=[32m"button"[39m
+                  [33maccessibilityState[39m=[32m{
+                    {
+                      "disabled": false,
+                    }
+                  }[39m
+                  [33maccessible[39m=[32m{true}[39m
+                [36m>[39m
+                  [36m<Text>[39m
+                    [0mWarehouse[0m
+                  [36m</Text>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+          [36m<View>[39m
+            [36m<View[39m
+              [33maccessibilityLabel[39m=[32m"Battery: full"[39m
+              [33maccessibilityRole[39m=[32m"image"[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mBatteryFull[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View[39m
+              [33maccessibilityHint[39m=[32m"WiFi: Excellent signal"[39m
+              [33maccessibilityLabel[39m=[32m"More information"[39m
+              [33maccessibilityRole[39m=[32m"button"[39m
+              [33maccessibilityState[39m=[32m{
+                {
+                  "disabled": false,
+                }
+              }[39m
+              [33maccessible[39m=[32m{true}[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mWifiFull[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+        [36m<Text>[39m
+          [0mAA:BB:CC:DD:EE:FF[0m
+          [0m | Latest @ 01/01/26, 01:00:00 PM[0m
+        [36m</Text>[39m
+      [36m</View>[39m
+      [36m<View>[39m
+        [36m<View>[39m
+          [36m<View[39m
+            [33maccessible[39m=[32m{true}[39m
+          [36m>[39m
+            [36m<Text>[39m
+              [0mChart[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+          [36m<View[39m
+            [33maccessible[39m=[32m{true}[39m
+          [36m>[39m
+            [36m<Text>[39m
+              [0mEvents[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+          [36m<View[39m
+            [33maccessible[39m=[32m{true}[39m
+          [36m>[39m
+            [36m<Text>[39m
+              [0mSummary[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+        [36m<View>[39m
+          [36m<Text[39m
+            [33mtestID[39m=[32m"device-audit-check-action-42"[39m
+          [36m>[39m
+            [0mAuditCheckAction[0m
+          [36m</Text>[39m
+          [36m<Text[39m
+            [33mtestID[39m=[32m"device-maps-action-42"[39m
+          [36m>[39m
+            [0mDeviceMapsAction[0m
+          [36m</Text>[39m
+          [36m<View>[39m
+            [36m<View[39m
+              [33maccessibilityLabel[39m=[32m"Reports and Exports"[39m
+              [33maccessibilityRole[39m=[32m"button"[39m
+              [33maccessible[39m=[32m{true}[39m
+              [33mtestID[39m=[32m"device-reports-menu-42"[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mFiles[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+      [36m</View>[39m
+      [36m<View>[39m
+        [36m<RCTScrollView>[39m
+          [36m<View>[39m
+            [36m<View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-type"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mType[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mEL-WiFi-TH[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-macAddress"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mMAC Address[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mAA:BB:CC:DD:EE:FF[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-serialNumber"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mSerial Number[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mN/A[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-area"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mArea[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mWarehouse[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-connectionStatus"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mStatus[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mLogging[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-networkName"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mNetwork Name[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mTestNet[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-wifiSignal"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mWiFi Signal[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mSignal Level -45 (Poor)[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-position"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mPosition[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mNo position available[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-power"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mPower[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mBattery[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-sampleRate"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mRecording Interval[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m1 minute[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-transmissionPeriod"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mTransmission Interval[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m5 minutes[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-readingsTaken"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mNo. of Readings Taken[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m1[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-alarmsTriggered"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mNo. of Alarms Triggered[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m0[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-auditChecks"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAudit Checks[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mEnabled[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-auditEventsRecorded"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mNo. of Audit Events Recorded[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m0[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-lastCommunication"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mLast Communication[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mN/A[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-firmwareVersion"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mFirmware Version[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m1.0.0[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-dateSetUp"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mDate Set Up[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m01/01/2026[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-configurationProfile"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mConfiguration Profile[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mCustom settings[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<View>[39m
+                [36m<View>[39m
+                  [36m<View>[39m
+                    [36m<Text>[39m
+                      [0mBellRing[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+                [36m<View>[39m
+                  [36m<Text>[39m
+                    [0mTemperature[0m
+                  [36m</Text>[39m
+                  [36m<Text>[39m
+                    [0mProbe 1[0m
+                    [0m ([0m
+                    [0mF[0m
+                    [0m)[0m
+                  [36m</Text>[39m
+                  [36m<Text[39m
+                    [33mtestID[39m=[32m"probe-serial-42-7-1"[39m
+                  [36m>[39m
+                    [0mSerial: 00EB2600[0m
+                  [36m</Text>[39m
+                  [36m<View[39m
+                    [33mtestID[39m=[32m"probe-calibration-42-7-1"[39m
+                  [36m>[39m
+                    [36m<Text>[39m
+                      [0mCalibration[0m
+                    [36m</Text>[39m
+                    [36m<Text>[39m
+                      [0mExpires 07/25/2099[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-currentReading"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mCurrent Reading[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m22.5F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-minimum"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mMinimum[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m22.0F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-maximum"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mMaximum[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m22.0F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-average"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAverage[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m22.0F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-standardDeviation"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mStandard Deviation[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m0.0F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-lowAlarm"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mLow Alarm[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mDisabled[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-highAlarm"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mHigh Alarm[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mDisabled[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-alarmDelay"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAlarm Delay[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m1 minute[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-alarmHold"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAlarm Hold[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mYes[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</RCTScrollView>[39m
+      [36m</View>[39m
+    [36m</View>[39m
+
+      817 |       const block = screen.getByTestId(`probe-calibration-${TEST_DEVICE_ID}-7-1`);
+      818 |       expect(within(block).getByText('Calibration')).toBeTruthy();
+    > 819 |       expect(within(block).getByText('Expires 07/24/2099')).toBeTruthy();
+          |                            ^
+      820 |       expect(screen.queryByTestId(`probe-calibration-${TEST_DEVICE_ID}-7-1-warning`)).toBeNull();
+      821 |     });
+      822 |
+
+      at Object.getByText (src/components/DeviceCard/DeviceCard.test.tsx:819:28)
+
+  ● DeviceCard › probe calibration on the Summary tab › uses the asset view wording for an expired probe
+
+    Unable to find an element with text: Expires 07/24/2025
+
+    [36m<View[39m
+      [33mtestID[39m=[32m"device-card-42"[39m
+    [36m>[39m
+      [36m<View>[39m
+        [36m<View[39m
+          [33mtestID[39m=[32m"device-card-header-42"[39m
+        [36m>[39m
+          [36m<View[39m
+            [33mtestID[39m=[32m"device-card-header-lead-42"[39m
+          [36m>[39m
+            [36m<View[39m
+              [33maccessible[39m=[32m{true}[39m
+              [33mtestID[39m=[32m"device-select-42"[39m
+            [36m>[39m
+              [36m<View />[39m
+            [36m</View>[39m
+            [36m<View[39m
+              [33maccessibilityLabel[39m=[32m"Add to Favourites"[39m
+              [33maccessibilityRole[39m=[32m"button"[39m
+              [33maccessible[39m=[32m{true}[39m
+              [33mtestID[39m=[32m"device-favorite-42"[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mStar[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View[39m
+              [33mtestID[39m=[32m"device-card-header-title-42"[39m
+            [36m>[39m
+              [36m<View[39m
+                [33maccessibilityLabel[39m=[32m"Test Device"[39m
+                [33maccessible[39m=[32m{true}[39m
+                [33mtestID[39m=[32m"device-open-details-42"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mTest Device[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mArrowRight[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View>[39m
+                [36m<View[39m
+                  [33maccessibilityHint[39m=[32m"Warehouse"[39m
+                  [33maccessibilityLabel[39m=[32m"Show device area"[39m
+                  [33maccessibilityRole[39m=[32m"button"[39m
+                  [33maccessibilityState[39m=[32m{
+                    {
+                      "disabled": false,
+                    }
+                  }[39m
+                  [33maccessible[39m=[32m{true}[39m
+                [36m>[39m
+                  [36m<Text>[39m
+                    [0mWarehouse[0m
+                  [36m</Text>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+          [36m<View>[39m
+            [36m<View[39m
+              [33maccessibilityLabel[39m=[32m"Battery: full"[39m
+              [33maccessibilityRole[39m=[32m"image"[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mBatteryFull[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View[39m
+              [33maccessibilityHint[39m=[32m"Calibration overdue"[39m
+              [33maccessibilityLabel[39m=[32m"More information"[39m
+              [33maccessibilityRole[39m=[32m"button"[39m
+              [33maccessibilityState[39m=[32m{
+                {
+                  "disabled": false,
+                }
+              }[39m
+              [33maccessible[39m=[32m{true}[39m
+            [36m>[39m
+              [36m<View[39m
+                [33maccessibilityLabel[39m=[32m"Calibration overdue"[39m
+                [33maccessibilityRole[39m=[32m"image"[39m
+                [33mtestID[39m=[32m"calibration-status-icon-overdue"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mTriangleAlert[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mCAL[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+            [36m<View[39m
+              [33maccessibilityHint[39m=[32m"WiFi: Excellent signal"[39m
+              [33maccessibilityLabel[39m=[32m"More information"[39m
+              [33maccessibilityRole[39m=[32m"button"[39m
+              [33maccessibilityState[39m=[32m{
+                {
+                  "disabled": false,
+                }
+              }[39m
+              [33maccessible[39m=[32m{true}[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mWifiFull[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+        [36m<Text>[39m
+          [0mAA:BB:CC:DD:EE:FF[0m
+          [0m | Latest @ 01/01/26, 01:00:00 PM[0m
+        [36m</Text>[39m
+      [36m</View>[39m
+      [36m<View>[39m
+        [36m<View>[39m
+          [36m<View[39m
+            [33maccessible[39m=[32m{true}[39m
+          [36m>[39m
+            [36m<Text>[39m
+              [0mChart[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+          [36m<View[39m
+            [33maccessible[39m=[32m{true}[39m
+          [36m>[39m
+            [36m<Text>[39m
+              [0mEvents[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+          [36m<View[39m
+            [33maccessible[39m=[32m{true}[39m
+          [36m>[39m
+            [36m<Text>[39m
+              [0mSummary[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+        [36m<View>[39m
+          [36m<Text[39m
+            [33mtestID[39m=[32m"device-audit-check-action-42"[39m
+          [36m>[39m
+            [0mAuditCheckAction[0m
+          [36m</Text>[39m
+          [36m<Text[39m
+            [33mtestID[39m=[32m"device-maps-action-42"[39m
+          [36m>[39m
+            [0mDeviceMapsAction[0m
+          [36m</Text>[39m
+          [36m<View>[39m
+            [36m<View[39m
+              [33maccessibilityLabel[39m=[32m"Reports and Exports"[39m
+              [33maccessibilityRole[39m=[32m"button"[39m
+              [33maccessible[39m=[32m{true}[39m
+              [33mtestID[39m=[32m"device-reports-menu-42"[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mFiles[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+      [36m</View>[39m
+      [36m<View>[39m
+        [36m<RCTScrollView>[39m
+          [36m<View>[39m
+            [36m<View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-type"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mType[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mEL-WiFi-TH[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-macAddress"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mMAC Address[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mAA:BB:CC:DD:EE:FF[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-serialNumber"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mSerial Number[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mN/A[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-area"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mArea[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mWarehouse[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-connectionStatus"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mStatus[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mLogging[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-networkName"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mNetwork Name[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mTestNet[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-wifiSignal"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mWiFi Signal[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mSignal Level -45 (Poor)[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-position"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mPosition[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mNo position available[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-power"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mPower[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mBattery[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-sampleRate"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mRecording Interval[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m1 minute[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-transmissionPeriod"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mTransmission Interval[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m5 minutes[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-readingsTaken"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mNo. of Readings Taken[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m1[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-alarmsTriggered"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mNo. of Alarms Triggered[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m0[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-auditChecks"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAudit Checks[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mEnabled[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-auditEventsRecorded"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mNo. of Audit Events Recorded[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m0[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-lastCommunication"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mLast Communication[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mN/A[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-firmwareVersion"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mFirmware Version[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m1.0.0[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-dateSetUp"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mDate Set Up[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m01/01/2026[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-configurationProfile"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mConfiguration Profile[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mCustom settings[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<View>[39m
+                [36m<View>[39m
+                  [36m<View>[39m
+                    [36m<Text>[39m
+                      [0mBellRing[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+                [36m<View>[39m
+                  [36m<Text>[39m
+                    [0mTemperature[0m
+                  [36m</Text>[39m
+                  [36m<Text>[39m
+                    [0mProbe 1[0m
+                    [0m ([0m
+                    [0mF[0m
+                    [0m)[0m
+                  [36m</Text>[39m
+                  [36m<Text[39m
+                    [33mtestID[39m=[32m"probe-serial-42-7-1"[39m
+                  [36m>[39m
+                    [0mSerial: 00EB2600[0m
+                  [36m</Text>[39m
+                  [36m<View[39m
+                    [33mtestID[39m=[32m"probe-calibration-42-7-1"[39m
+                  [36m>[39m
+                    [36m<Text>[39m
+                      [0mCalibration[0m
+                    [36m</Text>[39m
+                    [36m<Text>[39m
+                      [0mExpires 07/25/2025[0m
+                    [36m</Text>[39m
+                    [36m<Text[39m
+                      [33mtestID[39m=[32m"probe-calibration-42-7-1-warning"[39m
+                    [36m>[39m
+                      [0mCalibration overdue[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-currentReading"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mCurrent Reading[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m22.5F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-minimum"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mMinimum[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m22.0F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-maximum"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mMaximum[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m22.0F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-average"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAverage[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m22.0F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-standardDeviation"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mStandard Deviation[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m0.0F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-lowAlarm"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mLow Alarm[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mDisabled[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-highAlarm"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mHigh Alarm[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mDisabled[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-alarmDelay"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAlarm Delay[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m1 minute[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-alarmHold"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAlarm Hold[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mYes[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</RCTScrollView>[39m
+      [36m</View>[39m
+    [36m</View>[39m
+
+      881 |       openSummary();
+      882 |
+    > 883 |       expect(within(screen.getByTestId(`probe-calibration-${TEST_DEVICE_ID}-7-1`)).getByText('Expires 07/24/2025')).toBeTruthy();
+          |                                                                                    ^
+      884 |       expect(screen.getByTestId(`probe-calibration-${TEST_DEVICE_ID}-7-1-warning`))
+      885 |         .toHaveTextContent('Calibration overdue');
+      886 |     });
+
+      at Object.getByText (src/components/DeviceCard/DeviceCard.test.tsx:883:84)
+
+FAIL src/components/__tests__/DatePicker.test.tsx
+  ● DatePicker › timezone conversion › web › draws the trigger in the caller's dateFormat, day-first
+
+    Unable to find an element with text: 01/03/2026
+
+    [36m<View>[39m
+      [36m<View[39m
+        [33maccessibilityRole[39m=[32m"button"[39m
+        [33maccessibilityState[39m=[32m{
+          {
+            "disabled": false,
+          }
+        }[39m
+        [33maccessible[39m=[32m{true}[39m
+        [33mtestID[39m=[32m"date-picker"[39m
+      [36m>[39m
+        [36m<Text[39m
+          [33mtestID[39m=[32m"date-picker-overlay"[39m
+        [36m>[39m
+          [0m02/03/2026[0m
+        [36m</Text>[39m
+        [36m<Text>[39m
+          [0m[0m
+        [36m</Text>[39m
+      [36m</View>[39m
+    [36m</View>[39m
+
+      589 |         renderWeb({ dateFormat: 'dd/MM/yyyy' });
+      590 |
+    > 591 |         expect(screen.getByText('01/03/2026')).toBeTruthy();
+          |                       ^
+      592 |       });
+      593 |
+      594 |       it('draws the trigger in the caller\'s dateFormat, month-first (default)', () => {
+
+      at Object.getByText (src/components/__tests__/DatePicker.test.tsx:591:23)
+
+  ● DatePicker › timezone conversion › web › draws the trigger in the caller's dateFormat, month-first (default)
+
+    Unable to find an element with text: 03/01/2026
+
+    [36m<View>[39m
+      [36m<View[39m
+        [33maccessibilityRole[39m=[32m"button"[39m
+        [33maccessibilityState[39m=[32m{
+          {
+            "disabled": false,
+          }
+        }[39m
+        [33maccessible[39m=[32m{true}[39m
+        [33mtestID[39m=[32m"date-picker"[39m
+      [36m>[39m
+        [36m<Text[39m
+          [33mtestID[39m=[32m"date-picker-overlay"[39m
+        [36m>[39m
+          [0m03/02/2026[0m
+        [36m</Text>[39m
+        [36m<Text>[39m
+          [0m[0m
+        [36m</Text>[39m
+      [36m</View>[39m
+    [36m</View>[39m
+
+      595 |         renderWeb();
+      596 |
+    > 597 |         expect(screen.getByText('03/01/2026')).toBeTruthy();
+          |                       ^
+      598 |       });
+      599 |
+      600 |       it('trigger includes the time portion in the caller\'s timeFormat for datetime granularity', () => {
+
+      at Object.getByText (src/components/__tests__/DatePicker.test.tsx:597:23)
+
+Test Suites: 2 failed, 2 total
+Tests:       4 failed, 262 passed, 266 total
+Snapshots:   0 total
+Time:        10.313 s
+Force exiting Jest: Have you considered using `--detectOpenHandles` to detect async operations that kept running after all tests finished?

@@ -1,0 +1,4472 @@
+
+> cimsense-cloud-ui@1.64.0 test
+> node scripts/run-jest.js --runInBand --silent
+
+PASS src/screens/haxo/useNearbyLoggers.test.tsx
+PASS src/components/assets/settings/AssetSettingsView.test.tsx (13.081 s)
+PASS src/utils/dashboardTransformers.test.ts
+PASS src/screens/team/__tests__/TeamUsersScreen.test.tsx (9.711 s)
+PASS src/components/DeviceSettings/__tests__/DeviceTab.test.tsx (5.893 s)
+PASS src/utils/deviceSettingsTransform.test.ts
+PASS src/components/assets/AssetDetailView.test.tsx (17.715 s)
+FAIL src/components/DeviceCard/DeviceCard.test.tsx (12.272 s)
+  ● DeviceCard › probe calibration on the Summary tab › shows the expiry date beside the probe when calibration is on and still valid
+
+    Unable to find an element with text: Expires 07/24/2099
+
+    [36m<View[39m
+      [33mtestID[39m=[32m"device-card-42"[39m
+    [36m>[39m
+      [36m<View>[39m
+        [36m<View[39m
+          [33mtestID[39m=[32m"device-card-header-42"[39m
+        [36m>[39m
+          [36m<View[39m
+            [33mtestID[39m=[32m"device-card-header-lead-42"[39m
+          [36m>[39m
+            [36m<View[39m
+              [33maccessible[39m=[32m{true}[39m
+              [33mtestID[39m=[32m"device-select-42"[39m
+            [36m>[39m
+              [36m<View />[39m
+            [36m</View>[39m
+            [36m<View[39m
+              [33maccessibilityLabel[39m=[32m"Add to Favourites"[39m
+              [33maccessibilityRole[39m=[32m"button"[39m
+              [33maccessible[39m=[32m{true}[39m
+              [33mtestID[39m=[32m"device-favorite-42"[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mStar[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View[39m
+              [33mtestID[39m=[32m"device-card-header-title-42"[39m
+            [36m>[39m
+              [36m<View[39m
+                [33maccessibilityLabel[39m=[32m"Test Device"[39m
+                [33maccessible[39m=[32m{true}[39m
+                [33mtestID[39m=[32m"device-open-details-42"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mTest Device[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mArrowRight[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View>[39m
+                [36m<View[39m
+                  [33maccessibilityHint[39m=[32m"Warehouse"[39m
+                  [33maccessibilityLabel[39m=[32m"Show device area"[39m
+                  [33maccessibilityRole[39m=[32m"button"[39m
+                  [33maccessibilityState[39m=[32m{
+                    {
+                      "disabled": false,
+                    }
+                  }[39m
+                  [33maccessible[39m=[32m{true}[39m
+                [36m>[39m
+                  [36m<Text>[39m
+                    [0mWarehouse[0m
+                  [36m</Text>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+          [36m<View>[39m
+            [36m<View[39m
+              [33maccessibilityLabel[39m=[32m"Battery: full"[39m
+              [33maccessibilityRole[39m=[32m"image"[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mBatteryFull[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View[39m
+              [33maccessibilityHint[39m=[32m"WiFi: Excellent signal"[39m
+              [33maccessibilityLabel[39m=[32m"More information"[39m
+              [33maccessibilityRole[39m=[32m"button"[39m
+              [33maccessibilityState[39m=[32m{
+                {
+                  "disabled": false,
+                }
+              }[39m
+              [33maccessible[39m=[32m{true}[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mWifiFull[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+        [36m<Text>[39m
+          [0mAA:BB:CC:DD:EE:FF[0m
+          [0m | Latest @ 01/01/26, 01:00:00 PM[0m
+        [36m</Text>[39m
+      [36m</View>[39m
+      [36m<View>[39m
+        [36m<View>[39m
+          [36m<View[39m
+            [33maccessible[39m=[32m{true}[39m
+          [36m>[39m
+            [36m<Text>[39m
+              [0mChart[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+          [36m<View[39m
+            [33maccessible[39m=[32m{true}[39m
+          [36m>[39m
+            [36m<Text>[39m
+              [0mEvents[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+          [36m<View[39m
+            [33maccessible[39m=[32m{true}[39m
+          [36m>[39m
+            [36m<Text>[39m
+              [0mSummary[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+        [36m<View>[39m
+          [36m<Text[39m
+            [33mtestID[39m=[32m"device-audit-check-action-42"[39m
+          [36m>[39m
+            [0mAuditCheckAction[0m
+          [36m</Text>[39m
+          [36m<Text[39m
+            [33mtestID[39m=[32m"device-maps-action-42"[39m
+          [36m>[39m
+            [0mDeviceMapsAction[0m
+          [36m</Text>[39m
+          [36m<View>[39m
+            [36m<View[39m
+              [33maccessibilityLabel[39m=[32m"Reports and Exports"[39m
+              [33maccessibilityRole[39m=[32m"button"[39m
+              [33maccessible[39m=[32m{true}[39m
+              [33mtestID[39m=[32m"device-reports-menu-42"[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mFiles[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+      [36m</View>[39m
+      [36m<View>[39m
+        [36m<RCTScrollView>[39m
+          [36m<View>[39m
+            [36m<View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-type"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mType[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mEL-WiFi-TH[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-macAddress"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mMAC Address[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mAA:BB:CC:DD:EE:FF[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-serialNumber"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mSerial Number[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mN/A[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-area"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mArea[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mWarehouse[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-connectionStatus"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mStatus[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mLogging[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-networkName"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mNetwork Name[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mTestNet[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-wifiSignal"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mWiFi Signal[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mSignal Level -45 (Poor)[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-position"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mPosition[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mNo position available[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-power"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mPower[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mBattery[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-sampleRate"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mRecording Interval[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m1 minute[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-transmissionPeriod"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mTransmission Interval[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m5 minutes[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-readingsTaken"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mNo. of Readings Taken[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m1[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-alarmsTriggered"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mNo. of Alarms Triggered[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m0[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-auditChecks"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAudit Checks[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mEnabled[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-auditEventsRecorded"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mNo. of Audit Events Recorded[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m0[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-lastCommunication"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mLast Communication[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mN/A[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-firmwareVersion"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mFirmware Version[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m1.0.0[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-dateSetUp"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mDate Set Up[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m01/01/2026[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-configurationProfile"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mConfiguration Profile[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mCustom settings[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<View>[39m
+                [36m<View>[39m
+                  [36m<View>[39m
+                    [36m<Text>[39m
+                      [0mBellRing[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+                [36m<View>[39m
+                  [36m<Text>[39m
+                    [0mTemperature[0m
+                  [36m</Text>[39m
+                  [36m<Text>[39m
+                    [0mProbe 1[0m
+                    [0m ([0m
+                    [0mF[0m
+                    [0m)[0m
+                  [36m</Text>[39m
+                  [36m<Text[39m
+                    [33mtestID[39m=[32m"probe-serial-42-7-1"[39m
+                  [36m>[39m
+                    [0mSerial: 00EB2600[0m
+                  [36m</Text>[39m
+                  [36m<View[39m
+                    [33mtestID[39m=[32m"probe-calibration-42-7-1"[39m
+                  [36m>[39m
+                    [36m<Text>[39m
+                      [0mCalibration[0m
+                    [36m</Text>[39m
+                    [36m<Text>[39m
+                      [0mExpires 07/25/2099[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-currentReading"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mCurrent Reading[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m22.5F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-minimum"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mMinimum[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m22.0F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-maximum"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mMaximum[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m22.0F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-average"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAverage[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m22.0F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-standardDeviation"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mStandard Deviation[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m0.0F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-lowAlarm"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mLow Alarm[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mDisabled[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-highAlarm"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mHigh Alarm[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mDisabled[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-alarmDelay"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAlarm Delay[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m1 minute[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-alarmHold"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAlarm Hold[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mYes[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</RCTScrollView>[39m
+      [36m</View>[39m
+    [36m</View>[39m
+
+      817 |       const block = screen.getByTestId(`probe-calibration-${TEST_DEVICE_ID}-7-1`);
+      818 |       expect(within(block).getByText('Calibration')).toBeTruthy();
+    > 819 |       expect(within(block).getByText('Expires 07/24/2099')).toBeTruthy();
+          |                            ^
+      820 |       expect(screen.queryByTestId(`probe-calibration-${TEST_DEVICE_ID}-7-1-warning`)).toBeNull();
+      821 |     });
+      822 |
+
+      at Object.getByText (src/components/DeviceCard/DeviceCard.test.tsx:819:28)
+
+  ● DeviceCard › probe calibration on the Summary tab › uses the asset view wording for an expired probe
+
+    Unable to find an element with text: Expires 07/24/2025
+
+    [36m<View[39m
+      [33mtestID[39m=[32m"device-card-42"[39m
+    [36m>[39m
+      [36m<View>[39m
+        [36m<View[39m
+          [33mtestID[39m=[32m"device-card-header-42"[39m
+        [36m>[39m
+          [36m<View[39m
+            [33mtestID[39m=[32m"device-card-header-lead-42"[39m
+          [36m>[39m
+            [36m<View[39m
+              [33maccessible[39m=[32m{true}[39m
+              [33mtestID[39m=[32m"device-select-42"[39m
+            [36m>[39m
+              [36m<View />[39m
+            [36m</View>[39m
+            [36m<View[39m
+              [33maccessibilityLabel[39m=[32m"Add to Favourites"[39m
+              [33maccessibilityRole[39m=[32m"button"[39m
+              [33maccessible[39m=[32m{true}[39m
+              [33mtestID[39m=[32m"device-favorite-42"[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mStar[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View[39m
+              [33mtestID[39m=[32m"device-card-header-title-42"[39m
+            [36m>[39m
+              [36m<View[39m
+                [33maccessibilityLabel[39m=[32m"Test Device"[39m
+                [33maccessible[39m=[32m{true}[39m
+                [33mtestID[39m=[32m"device-open-details-42"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mTest Device[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mArrowRight[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View>[39m
+                [36m<View[39m
+                  [33maccessibilityHint[39m=[32m"Warehouse"[39m
+                  [33maccessibilityLabel[39m=[32m"Show device area"[39m
+                  [33maccessibilityRole[39m=[32m"button"[39m
+                  [33maccessibilityState[39m=[32m{
+                    {
+                      "disabled": false,
+                    }
+                  }[39m
+                  [33maccessible[39m=[32m{true}[39m
+                [36m>[39m
+                  [36m<Text>[39m
+                    [0mWarehouse[0m
+                  [36m</Text>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+          [36m<View>[39m
+            [36m<View[39m
+              [33maccessibilityLabel[39m=[32m"Battery: full"[39m
+              [33maccessibilityRole[39m=[32m"image"[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mBatteryFull[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View[39m
+              [33maccessibilityHint[39m=[32m"Calibration overdue"[39m
+              [33maccessibilityLabel[39m=[32m"More information"[39m
+              [33maccessibilityRole[39m=[32m"button"[39m
+              [33maccessibilityState[39m=[32m{
+                {
+                  "disabled": false,
+                }
+              }[39m
+              [33maccessible[39m=[32m{true}[39m
+            [36m>[39m
+              [36m<View[39m
+                [33maccessibilityLabel[39m=[32m"Calibration overdue"[39m
+                [33maccessibilityRole[39m=[32m"image"[39m
+                [33mtestID[39m=[32m"calibration-status-icon-overdue"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mTriangleAlert[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mCAL[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+            [36m<View[39m
+              [33maccessibilityHint[39m=[32m"WiFi: Excellent signal"[39m
+              [33maccessibilityLabel[39m=[32m"More information"[39m
+              [33maccessibilityRole[39m=[32m"button"[39m
+              [33maccessibilityState[39m=[32m{
+                {
+                  "disabled": false,
+                }
+              }[39m
+              [33maccessible[39m=[32m{true}[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mWifiFull[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+        [36m<Text>[39m
+          [0mAA:BB:CC:DD:EE:FF[0m
+          [0m | Latest @ 01/01/26, 01:00:00 PM[0m
+        [36m</Text>[39m
+      [36m</View>[39m
+      [36m<View>[39m
+        [36m<View>[39m
+          [36m<View[39m
+            [33maccessible[39m=[32m{true}[39m
+          [36m>[39m
+            [36m<Text>[39m
+              [0mChart[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+          [36m<View[39m
+            [33maccessible[39m=[32m{true}[39m
+          [36m>[39m
+            [36m<Text>[39m
+              [0mEvents[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+          [36m<View[39m
+            [33maccessible[39m=[32m{true}[39m
+          [36m>[39m
+            [36m<Text>[39m
+              [0mSummary[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+        [36m<View>[39m
+          [36m<Text[39m
+            [33mtestID[39m=[32m"device-audit-check-action-42"[39m
+          [36m>[39m
+            [0mAuditCheckAction[0m
+          [36m</Text>[39m
+          [36m<Text[39m
+            [33mtestID[39m=[32m"device-maps-action-42"[39m
+          [36m>[39m
+            [0mDeviceMapsAction[0m
+          [36m</Text>[39m
+          [36m<View>[39m
+            [36m<View[39m
+              [33maccessibilityLabel[39m=[32m"Reports and Exports"[39m
+              [33maccessibilityRole[39m=[32m"button"[39m
+              [33maccessible[39m=[32m{true}[39m
+              [33mtestID[39m=[32m"device-reports-menu-42"[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mFiles[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+      [36m</View>[39m
+      [36m<View>[39m
+        [36m<RCTScrollView>[39m
+          [36m<View>[39m
+            [36m<View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-type"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mType[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mEL-WiFi-TH[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-macAddress"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mMAC Address[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mAA:BB:CC:DD:EE:FF[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-serialNumber"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mSerial Number[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mN/A[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-area"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mArea[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mWarehouse[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-connectionStatus"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mStatus[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mLogging[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-networkName"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mNetwork Name[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mTestNet[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-wifiSignal"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mWiFi Signal[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mSignal Level -45 (Poor)[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-position"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mPosition[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mNo position available[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-power"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mPower[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mBattery[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-sampleRate"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mRecording Interval[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m1 minute[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-transmissionPeriod"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mTransmission Interval[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m5 minutes[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-readingsTaken"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mNo. of Readings Taken[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m1[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-alarmsTriggered"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mNo. of Alarms Triggered[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m0[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-auditChecks"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAudit Checks[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mEnabled[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-auditEventsRecorded"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mNo. of Audit Events Recorded[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m0[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-lastCommunication"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mLast Communication[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mN/A[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-firmwareVersion"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mFirmware Version[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m1.0.0[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-dateSetUp"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mDate Set Up[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m01/01/2026[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-configurationProfile"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mConfiguration Profile[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mCustom settings[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<View>[39m
+                [36m<View>[39m
+                  [36m<View>[39m
+                    [36m<Text>[39m
+                      [0mBellRing[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+                [36m<View>[39m
+                  [36m<Text>[39m
+                    [0mTemperature[0m
+                  [36m</Text>[39m
+                  [36m<Text>[39m
+                    [0mProbe 1[0m
+                    [0m ([0m
+                    [0mF[0m
+                    [0m)[0m
+                  [36m</Text>[39m
+                  [36m<Text[39m
+                    [33mtestID[39m=[32m"probe-serial-42-7-1"[39m
+                  [36m>[39m
+                    [0mSerial: 00EB2600[0m
+                  [36m</Text>[39m
+                  [36m<View[39m
+                    [33mtestID[39m=[32m"probe-calibration-42-7-1"[39m
+                  [36m>[39m
+                    [36m<Text>[39m
+                      [0mCalibration[0m
+                    [36m</Text>[39m
+                    [36m<Text>[39m
+                      [0mExpires 07/25/2025[0m
+                    [36m</Text>[39m
+                    [36m<Text[39m
+                      [33mtestID[39m=[32m"probe-calibration-42-7-1-warning"[39m
+                    [36m>[39m
+                      [0mCalibration overdue[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-currentReading"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mCurrent Reading[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m22.5F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-minimum"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mMinimum[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m22.0F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-maximum"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mMaximum[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m22.0F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-average"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAverage[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m22.0F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-standardDeviation"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mStandard Deviation[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m0.0F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-lowAlarm"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mLow Alarm[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mDisabled[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-highAlarm"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mHigh Alarm[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mDisabled[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-alarmDelay"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAlarm Delay[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m1 minute[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-alarmHold"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAlarm Hold[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mYes[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</RCTScrollView>[39m
+      [36m</View>[39m
+    [36m</View>[39m
+
+      881 |       openSummary();
+      882 |
+    > 883 |       expect(within(screen.getByTestId(`probe-calibration-${TEST_DEVICE_ID}-7-1`)).getByText('Expires 07/24/2025')).toBeTruthy();
+          |                                                                                    ^
+      884 |       expect(screen.getByTestId(`probe-calibration-${TEST_DEVICE_ID}-7-1-warning`))
+      885 |         .toHaveTextContent('Calibration overdue');
+      886 |     });
+
+      at Object.getByText (src/components/DeviceCard/DeviceCard.test.tsx:883:84)
+
+PASS src/components/shipments/ShipmentDetailView.test.tsx (9.911 s)
+PASS src/screens/__tests__/AccountSettingsScreen.test.tsx (8.948 s)
+PASS src/components/assets/assetChartSeries.test.ts
+PASS src/app/(main)/devices/[deviceId]/__tests__/settings.test.tsx
+PASS src/screens/team/__tests__/TeamFeaturesScreen.test.tsx
+PASS src/components/EventsList/EventRow.test.tsx
+PASS src/components/DeviceSettings/__tests__/MeasurementsTab.test.tsx
+PASS src/screens/team/__tests__/TeamRolesScreen.test.tsx
+PASS src/screens/drive/DriveScreen.test.tsx
+PASS src/components/calendar/CalendarMonthView.test.tsx (6.175 s)
+PASS src/screens/registration/SubscriptionScreen.test.tsx
+PASS src/components/DeviceSettings/__tests__/AlarmSettingsTable.test.tsx
+PASS src/components/AssetCard/AssetCard.test.tsx
+PASS src/screens/login/LoginScreen.test.tsx
+PASS src/screens/troubleshooting/TroubleshootingFormScreen.test.tsx
+PASS src/api/fusion/__tests__/fusionHubBleClientHardening.test.ts (25.104 s)
+PASS src/components/EventsList/EventsList.test.tsx
+PASS src/app/(main)/onboarding/__tests__/claim-serial.test.tsx (6.442 s)
+PASS src/screens/__tests__/AreasScreen.test.tsx (13.569 s)
+PASS src/components/calendar/CalendarDayCell.test.tsx
+PASS src/screens/registration/ReviewScreen.test.tsx
+PASS src/utils/deviceSettingsValidation.test.ts
+PASS src/hooks/useChartDragZoom.test.ts
+PASS src/components/DeviceCard/DeviceListCard.test.tsx
+PASS src/screens/team/__tests__/TeamAuditScreen.test.tsx
+PASS src/components/devices/DeviceDetailView.calendarTab.test.tsx (40.004 s)
+PASS src/components/devices/DeviceDetailView.summary.test.tsx (16.149 s)
+PASS src/components/devices/DeviceDetailView.sortFilter.test.tsx (24.396 s)
+PASS src/utils/charts/sharedTooltipFormatter.test.ts
+FAIL src/components/DeviceSettings/__tests__/CalibrationTab.test.tsx
+  ● CalibrationTab › user date format (LCLT-1715) › renders the editable due-date picker label in the user's dateFormat, day-first
+
+    Unable to find an element with text: 15/03/2026
+
+    [36m<View>[39m
+      [36m<View>[39m
+        [36m<View>[39m
+          [36m<View>[39m
+            [36m<Text>[39m
+              [0mCalibration[0m
+            [36m</Text>[39m
+            [36m<View[39m
+              [33mtestID[39m=[32m"device-calibration-enabled-badge"[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mEnabled[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+          [36m<View>[39m
+            [36m<RCTSwitch[39m
+              [33maccessibilityRole[39m=[32m"switch"[39m
+              [33mvalue[39m=[32m{true}[39m
+            [36m/>[39m
+            [36m<Text>[39m
+              [0mCalibration Is Active[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+        [36m<Text>[39m
+          [0mLogger calibration applies to the device itself; probe calibration applies to an attached probe, shown with its serial number.[0m
+        [36m</Text>[39m
+        [36m<View>[39m
+          [36m<Text>[39m
+            [0mDocumentation Link[0m
+          [36m</Text>[39m
+          [36m<View[39m
+            [33maccessibilityState[39m=[32m{
+              {
+                "disabled": false,
+              }
+            }[39m
+            [33maccessible[39m=[32m{true}[39m
+            [33mtestID[39m=[32m"device-calibration-doc-link-add"[39m
+          [36m>[39m
+            [36m<Text>[39m
+              [0mAdd documentation link[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+        [36m<View>[39m
+          [36m<View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mCalibration[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mCalibration date[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mDue[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+          [36m<View>[39m
+            [36m<View>[39m
+              [36m<View>[39m
+                [36m<Text[39m
+                  [33maccessibilityLabel[39m=[32m"Probe 1"[39m
+                [36m>[39m
+                  [0mProbe 1[0m
+                [36m</Text>[39m
+                [36m<View>[39m
+                  [36m<View[39m
+                    [33mtestID[39m=[32m"calibration-status-chip-1"[39m
+                  [36m>[39m
+                    [36m<Text>[39m
+                      [0mNot Calibrated[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+              [36m<View>[39m
+                [36m<View>[39m
+                  [36m<View[39m
+                    [33maccessibilityState[39m=[32m{
+                      {
+                        "disabled": false,
+                      }
+                    }[39m
+                    [33maccessible[39m=[32m{true}[39m
+                    [33mtestID[39m=[32m"calibration-start-date-1"[39m
+                  [36m>[39m
+                    [36m<Text>[39m
+                      [0mNot set[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+              [36m<View>[39m
+                [36m<View>[39m
+                  [36m<View[39m
+                    [33maccessibilityState[39m=[32m{
+                      {
+                        "disabled": false,
+                      }
+                    }[39m
+                    [33maccessible[39m=[32m{true}[39m
+                    [33mtestID[39m=[32m"calibration-date-picker-1"[39m
+                  [36m>[39m
+                    [36m<Text>[39m
+                      [0m16/03/2026[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                  [36m<View[39m
+                    [33maccessible[39m=[32m{true}[39m
+                    [33mtestID[39m=[32m"calibration-date-clear-1"[39m
+                  [36m>[39m
+                    [36m<Text>[39m
+                      [0mClear[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mProbe calibration[0m
+                [0m · SN1[0m
+              [36m</Text>[39m
+              [36m<View[39m
+                [33maccessibilityState[39m=[32m{
+                  {
+                    "disabled": false,
+                  }
+                }[39m
+                [33maccessible[39m=[32m{true}[39m
+                [33mtestID[39m=[32m"calibration-doc-link-1-add"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAdd documentation link[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+      [36m</View>[39m
+    [36m</View>[39m
+
+      513 |       render(<CalibrationTab deviceId="1" deviceDetail={logTagDetail} disabled={false} />);
+      514 |
+    > 515 |       expect(screen.getByText('15/03/2026')).toBeTruthy();
+          |                     ^
+      516 |       expect(screen.queryByText('03/15/2026')).toBeNull();
+      517 |     });
+      518 |
+
+      at Object.getByText (src/components/DeviceSettings/__tests__/CalibrationTab.test.tsx:515:21)
+
+  ● CalibrationTab › user date format (LCLT-1715) › renders the read-only due-date text in the user's dateFormat, day-first
+
+    Unable to find an element with text: 15/03/2026
+
+    [36m<View>[39m
+      [36m<View>[39m
+        [36m<View>[39m
+          [36m<View>[39m
+            [36m<Text>[39m
+              [0mCalibration[0m
+            [36m</Text>[39m
+            [36m<View[39m
+              [33mtestID[39m=[32m"device-calibration-enabled-badge"[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mEnabled[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+          [36m<View>[39m
+            [36m<RCTSwitch[39m
+              [33maccessibilityRole[39m=[32m"switch"[39m
+              [33mvalue[39m=[32m{true}[39m
+            [36m/>[39m
+            [36m<Text>[39m
+              [0mCalibration Is Active[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+        [36m<Text>[39m
+          [0mLogger calibration applies to the device itself; probe calibration applies to an attached probe, shown with its serial number.[0m
+        [36m</Text>[39m
+        [36m<View>[39m
+          [36m<Text>[39m
+            [0mDocumentation Link[0m
+          [36m</Text>[39m
+          [36m<View[39m
+            [33maccessibilityState[39m=[32m{
+              {
+                "disabled": true,
+              }
+            }[39m
+            [33maccessible[39m=[32m{true}[39m
+            [33mtestID[39m=[32m"device-calibration-doc-link-add"[39m
+          [36m>[39m
+            [36m<Text>[39m
+              [0mAdd documentation link[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+        [36m<View>[39m
+          [36m<View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mCalibration[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mCalibration date[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mDue[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+          [36m<View>[39m
+            [36m<View>[39m
+              [36m<View>[39m
+                [36m<Text[39m
+                  [33maccessibilityLabel[39m=[32m"Probe 1"[39m
+                [36m>[39m
+                  [0mProbe 1[0m
+                [36m</Text>[39m
+                [36m<View>[39m
+                  [36m<View[39m
+                    [33mtestID[39m=[32m"calibration-status-chip-1"[39m
+                  [36m>[39m
+                    [36m<Text>[39m
+                      [0mNot Calibrated[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+              [36m<View>[39m
+                [36m<View[39m
+                  [33maccessibilityState[39m=[32m{
+                    {
+                      "disabled": true,
+                    }
+                  }[39m
+                  [33mtestID[39m=[32m"calibration-start-date-1"[39m
+                [36m>[39m
+                  [36m<Text>[39m
+                    [0mNot set[0m
+                  [36m</Text>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+              [36m<View>[39m
+                [36m<View[39m
+                  [33maccessibilityState[39m=[32m{
+                    {
+                      "disabled": true,
+                    }
+                  }[39m
+                  [33mtestID[39m=[32m"calibration-date-picker-1"[39m
+                [36m>[39m
+                  [36m<Text>[39m
+                    [0m16/03/2026[0m
+                  [36m</Text>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mProbe calibration[0m
+                [0m · SN1[0m
+              [36m</Text>[39m
+              [36m<View[39m
+                [33maccessibilityState[39m=[32m{
+                  {
+                    "disabled": true,
+                  }
+                }[39m
+                [33maccessible[39m=[32m{true}[39m
+                [33mtestID[39m=[32m"calibration-doc-link-1-add"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAdd documentation link[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+      [36m</View>[39m
+    [36m</View>[39m
+
+      522 |       render(<CalibrationTab deviceId="1" disabled />);
+      523 |
+    > 524 |       expect(screen.getByText('15/03/2026')).toBeTruthy();
+          |                     ^
+      525 |       expect(screen.queryByText('03/15/2026')).toBeNull();
+      526 |     });
+      527 |
+
+      at Object.getByText (src/components/DeviceSettings/__tests__/CalibrationTab.test.tsx:524:21)
+
+PASS src/utils/dateRangeCalculations.test.ts
+PASS src/components/devices/DeviceDetailView.test.tsx (9.373 s)
+PASS src/app/(main)/onboarding/__tests__/fusion-connect.test.tsx
+PASS src/components/calendar/CalendarDaySummary.test.tsx
+PASS src/utils/deviceSummaryRows.test.ts
+PASS src/screens/assets/AssetsScreen.test.tsx
+PASS src/components/AccountSettings/__tests__/NotificationsTab.test.tsx
+PASS src/components/assets/AssetCalendarTab.test.tsx (16.283 s)
+PASS src/components/shipments/settings/ShipmentSettingsView.test.tsx (7.125 s)
+PASS src/components/shipments/shipmentChartSeries.test.ts
+PASS src/components/devices/DeviceDetailView.comparisonNav.test.tsx (11.753 s)
+FAIL src/components/__tests__/DatePicker.test.tsx
+  ● DatePicker › timezone conversion › web › draws the trigger in the caller's dateFormat, day-first
+
+    Unable to find an element with text: 01/03/2026
+
+    [36m<View>[39m
+      [36m<View[39m
+        [33maccessibilityRole[39m=[32m"button"[39m
+        [33maccessibilityState[39m=[32m{
+          {
+            "disabled": false,
+          }
+        }[39m
+        [33maccessible[39m=[32m{true}[39m
+        [33mtestID[39m=[32m"date-picker"[39m
+      [36m>[39m
+        [36m<Text[39m
+          [33mtestID[39m=[32m"date-picker-overlay"[39m
+        [36m>[39m
+          [0m02/03/2026[0m
+        [36m</Text>[39m
+        [36m<Text>[39m
+          [0m[0m
+        [36m</Text>[39m
+      [36m</View>[39m
+    [36m</View>[39m
+
+      589 |         renderWeb({ dateFormat: 'dd/MM/yyyy' });
+      590 |
+    > 591 |         expect(screen.getByText('01/03/2026')).toBeTruthy();
+          |                       ^
+      592 |       });
+      593 |
+      594 |       it('draws the trigger in the caller\'s dateFormat, month-first (default)', () => {
+
+      at Object.getByText (src/components/__tests__/DatePicker.test.tsx:591:23)
+
+  ● DatePicker › timezone conversion › web › draws the trigger in the caller's dateFormat, month-first (default)
+
+    Unable to find an element with text: 03/01/2026
+
+    [36m<View>[39m
+      [36m<View[39m
+        [33maccessibilityRole[39m=[32m"button"[39m
+        [33maccessibilityState[39m=[32m{
+          {
+            "disabled": false,
+          }
+        }[39m
+        [33maccessible[39m=[32m{true}[39m
+        [33mtestID[39m=[32m"date-picker"[39m
+      [36m>[39m
+        [36m<Text[39m
+          [33mtestID[39m=[32m"date-picker-overlay"[39m
+        [36m>[39m
+          [0m03/02/2026[0m
+        [36m</Text>[39m
+        [36m<Text>[39m
+          [0m[0m
+        [36m</Text>[39m
+      [36m</View>[39m
+    [36m</View>[39m
+
+      595 |         renderWeb();
+      596 |
+    > 597 |         expect(screen.getByText('03/01/2026')).toBeTruthy();
+          |                       ^
+      598 |       });
+      599 |
+      600 |       it('trigger includes the time portion in the caller\'s timeFormat for datetime granularity', () => {
+
+      at Object.getByText (src/components/__tests__/DatePicker.test.tsx:597:23)
+
+PASS src/components/devices/DeviceDetailView.readings.test.tsx (6.023 s)
+PASS src/components/devices/DeviceDetailView.assetSubject.test.tsx
+PASS src/api/apiClient.test.tsx
+PASS src/components/devices/readingsTable/ReadingsTable.test.tsx
+PASS src/app/(main)/monitoring-assets/new/__tests__/step-review.test.tsx
+PASS src/components/assets/AssetChannelCard.test.tsx
+PASS src/components/devices/DeviceDetailView.separateView.test.tsx (7.795 s)
+PASS src/components/assets/settings/SwapHardwareSheet.test.tsx
+PASS src/screens/team/__tests__/TeamFeaturesScreen.categories.test.tsx
+PASS src/utils/__tests__/deviceNotificationsTransform.test.ts
+PASS src/screens/shipments/ShipmentConfigurationScreen.test.tsx
+PASS src/components/maps/MapCanvas.test.tsx
+PASS src/components/DeviceSettings/__tests__/DeviceTeamsPanel.test.tsx
+PASS src/screens/quickview/quickViewChartOptions.test.ts
+PASS src/api/main-layout-terms-gate.test.tsx
+PASS src/utils/readingsTableEvents.test.ts
+PASS src/components/Attachments/AttachmentsPanel.test.tsx
+PASS src/components/AssetCard/AssetListCard.test.tsx
+PASS src/stores/__tests__/deviceSettingsStore.notifications.test.ts
+PASS src/components/devices/DeviceDetailView.comparisonLegend.test.tsx
+PASS src/utils/charts/webViewTooltip.test.ts
+PASS src/screens/sharedLink/SharedLinkScreen.test.tsx
+PASS src/components/shipmentMap/utils/mapModel.test.ts
+PASS src/components/devices/DeviceDetailView.comparisonZoomReset.test.tsx (7.665 s)
+PASS src/app/(main)/shipments/new/__tests__/loggers.test.tsx
+PASS src/components/devices/DeviceDetailView.multiDeviceReadingsTable.test.tsx
+PASS src/components/devices/DeviceDetailView.comparativeExport.test.tsx
+PASS src/screens/troubleshooting/TroubleshootingListScreen.test.tsx
+PASS src/screens/registration/BillingScreen.test.tsx
+PASS src/screens/account-settings/__tests__/PrivacyTab.test.tsx
+PASS src/screens/team/__tests__/TeamDetailsScreen.test.tsx
+PASS src/app/(main)/onboarding/__tests__/resume-or-reonboard.test.tsx
+PASS src/components/devices/DeviceDetailView.comparisonAlignment.test.tsx
+PASS src/screens/excursion/__tests__/ExcursionReportScreen.test.tsx
+PASS src/components/calendar/CalendarDayDetails.test.tsx
+PASS src/app/(main)/monitoring-assets/new/__tests__/step-device.test.tsx
+PASS src/utils/onboardingPermissions.test.ts
+PASS src/hooks/useVisibleChannels.test.ts
+FAIL src/utils/dateTimeUtils.test.ts
+  ● dateTimeUtils › formatUtcToLocal › should use custom format string
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "2024-01-15"
+    Received: "2024-01-16"
+
+      85 |       const utcString = '2024-01-15T14:30:00Z';
+      86 |       const formatted = formatUtcToLocal(utcString, 'yyyy-MM-dd');
+    > 87 |       expect(formatted).toBe('2024-01-15');
+         |                         ^
+      88 |     });
+      89 |
+      90 |     it('should return original string when passed "N/A"', () => {
+
+      at Object.toBe (src/utils/dateTimeUtils.test.ts:87:25)
+
+  ● dateTimeUtils › formatUtcTimestamp › should use custom format string
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "2024-01-15"
+    Received: "2024-01-16"
+
+      138 |       const timestamp = 1705330200000;
+      139 |       const formatted = formatUtcTimestamp(timestamp, 'yyyy-MM-dd');
+    > 140 |       expect(formatted).toBe('2024-01-15');
+          |                         ^
+      141 |     });
+      142 |
+      143 |     it('returns an empty string for invalid timestamps', () => {
+
+      at Object.toBe (src/utils/dateTimeUtils.test.ts:140:25)
+
+PASS src/components/devices/DeviceDetailView.comparisonSummary.test.tsx
+PASS src/components/devices/DeviceDetailView.archivedSummary.test.tsx
+PASS src/components/devices/DeviceDetailView.invalidReadings.test.tsx
+PASS src/screens/team/__tests__/TeamConfigProfileCreateScreen.test.tsx
+PASS src/stores/__tests__/assetOnboardingStore.test.ts
+PASS src/components/devices/DeviceDetailView.rangePersistence.test.tsx
+PASS src/components/devices/DeviceDetailView.fileMode.test.tsx
+PASS src/components/devices/DeviceCalendarTab.test.tsx
+PASS src/components/devices/DeviceDetailView.legendRestore.test.tsx (7.487 s)
+PASS src/utils/permissionCategories.test.ts
+PASS src/components/ConfigProfileListItem/__tests__/ConfigProfileDetailTable.test.tsx
+PASS src/screens/login/MfaSetupScreen.test.tsx
+PASS src/components/shipments/ShipmentComparisonView.test.tsx
+PASS src/components/DeviceSettings/__tests__/AlarmSettingsTable.logTagTrigger.test.tsx
+PASS src/components/devices/DeviceDetailView.tableWindow.test.tsx
+PASS src/app/(main)/team/__tests__/team-permissions.test.tsx
+PASS src/app/(main)/onboarding/__tests__/connecting-ecdh-cloud-verify.test.tsx
+PASS src/components/assetCreation/__tests__/AssetDetailsForm.test.tsx
+PASS src/components/devices/DeviceDetailView.alarmActions.test.tsx
+PASS src/components/ApplyConfigProfileModal/ApplyConfigProfileModal.test.tsx
+PASS src/components/devices/DeviceDetailView.sharedTooltip.test.tsx
+PASS src/components/indicators/FusionConnectivityIcons.test.tsx
+PASS src/screens/login/MfaVerifyChallengeScreen.test.tsx
+PASS src/components/devices/InspectStackView.chart.test.tsx
+PASS src/components/devices/DeviceDetailView.probeDisconnectZoom.test.tsx
+PASS src/components/shipments/ShipmentExportModal.test.tsx
+PASS src/components/calendar/useCalendarInspectionAction.test.tsx
+PASS src/utils/charts/shipmentElapsedSeries.test.ts
+PASS src/app/__tests__/root-layout.test.tsx
+PASS src/components/DeviceSettings/__tests__/AreaTab.test.tsx
+PASS src/utils/charts/thresholdSegments.test.ts
+PASS src/app/(main)/onboarding/__tests__/device-type-web-serial-first.test.tsx
+PASS src/api/onboarding/deviceTypeMap.test.ts
+PASS src/components/charts/ChartDateRangeControls.test.tsx
+PASS src/api/readings/useDeviceReadings.test.ts
+PASS src/utils/charts/resolveChannelReadings.test.ts
+PASS src/utils/charts/seriesBuilder.test.ts
+PASS src/components/devices/DeviceUploadsTab.test.tsx
+PASS src/components/devices/DeviceDetailView.axisIdentity.test.tsx (8.272 s)
+PASS src/components/AccountSettings/NotificationHistoryTab.test.tsx
+PASS src/types/deviceCapabilities.test.ts
+PASS src/api/logtag/__tests__/provisionWifi.test.ts
+PASS src/screens/registration/__tests__/registrationGuards.test.tsx
+PASS src/components/devices/DeviceDetailView.comparisonLateSubject.test.tsx
+PASS src/hooks/useInactivityLogout.test.tsx
+PASS src/components/calendar/calendarDayState.test.ts
+PASS src/utils/areaTreeUtils.test.ts
+PASS src/screens/team/__tests__/TeamSignatureMeaningsScreen.test.tsx
+PASS src/components/devices/DeviceDetailView.backNavigation.test.tsx
+PASS src/components/devices/DeviceDetailView.comparisonNoRecentData.test.tsx
+PASS src/utils/__tests__/bluetoothFaultCopy.test.ts
+PASS src/stores/useDashboard.test.ts
+PASS src/components/devices/DeviceDetailView.comparisonAxes.test.tsx (5.378 s)
+PASS src/app/(main)/onboarding/__tests__/claim-serial-readd-choice.test.tsx
+PASS src/screens/reports/components/ScheduleSection.test.tsx
+PASS src/components/deviceWizard/__tests__/useDeviceWizardSave.test.tsx
+PASS src/app/(main)/onboarding/__tests__/assign-location-new-devices.test.tsx
+PASS src/components/deviceWizard/__tests__/reviewAndSaveSteps.test.tsx
+PASS src/components/calendar/calendarInspection.test.ts
+PASS src/components/devices/DeviceDetailView.tableExport.test.tsx
+PASS src/components/devices/DeviceDetailView.deleteDevice.test.tsx
+PASS src/components/assetCreation/__tests__/AssetAlarmConfigForm.test.tsx
+PASS src/app/(main)/onboarding/__tests__/connect-ap.test.tsx
+PASS src/screens/team/__tests__/TeamNotificationsScreen.test.tsx
+PASS src/api/team/useRegulatedAudits.test.tsx
+PASS src/components/devices/DeviceDetailView.eventsWindow.test.tsx
+PASS src/app/(main)/devices/[deviceId]/__tests__/nfc-read.test.tsx
+PASS src/components/devices/DeviceDetailView.comparisonDewPoint.test.tsx
+PASS src/components/devices/DeviceDetailView.comparisonNoDataTable.test.tsx
+PASS src/screens/team/__tests__/TeamEscalationRulesScreen.test.tsx
+PASS src/components/calendar/CalendarDayCell.phone.test.tsx
+PASS src/screens/shipments/ShipmentsScreen.test.tsx
+PASS src/components/devices/DeviceDetailView.simInfo.test.tsx
+PASS src/stores/mapEditorStore.test.ts
+PASS src/components/assetCreation/__tests__/AssetHardwareBindingPicker.test.tsx
+PASS src/api/logtag/__tests__/connectClassification.test.ts (12.482 s)
+PASS src/components/devices/DeviceDetailView.archiveAssetConflict.test.tsx
+PASS src/components/calendar/calendarGrid.test.ts
+PASS src/components/devices/DeviceDetailView.chartEventWindow.test.tsx
+PASS src/components/maps/MapCanvas.drag.test.tsx
+PASS src/components/devices/DeviceDetailView.navigatorVisibility.test.tsx
+PASS src/components/DeviceCard/ReportGenerationMenu.comparative.test.tsx
+PASS src/components/devices/DeviceDetailView.removeFromTeam.test.tsx
+PASS src/components/devices/DeviceDetailView.downloadMarks.test.tsx
+PASS src/screens/reports/components/RecipientSection.test.tsx
+PASS src/utils/charts/navigatorHandleBands.test.ts
+PASS src/api/readings/useRawDeviceReadings.test.tsx
+PASS src/components/team/PaymentSection.test.tsx
+PASS src/utils/deviceWizardSteps.test.ts
+PASS src/components/devices/InspectStackView.pickerWindow.test.tsx
+PASS src/components/devices/DeviceDetailView.comparisonFirstDraw.test.tsx
+PASS src/app/(main)/onboarding/__tests__/fusion-connect-choose-area.test.tsx
+PASS src/components/devices/DeviceDetailView.comparisonDateRow.test.tsx
+PASS src/components/shipments/ShipmentDetailView.timeZone.test.tsx
+PASS src/screens/quickview/QuickViewScreen.test.tsx
+PASS src/components/devices/DeviceDetailView.earliestReadingTime.test.tsx
+PASS src/components/devices/DeviceDetailView.status.test.tsx
+PASS src/app/(main)/monitoring-assets/new/__tests__/step-alarms.test.tsx
+PASS src/app/(main)/onboarding/__tests__/device-family.test.tsx
+PASS src/app/(main)/maps/__tests__/mapDetail.test.tsx
+PASS src/screens/team/__tests__/TeamMessagingLogScreen.test.tsx
+PASS src/app/(main)/shipments/new/__tests__/review.test.tsx
+PASS src/components/DeviceCard/DeviceCard.aqiBands.test.tsx
+PASS src/components/fusion/__tests__/HubConnectionViewWifiJoinRefresh.test.tsx
+PASS src/components/devices/DeviceDetailView.thresholdAxis.test.tsx
+PASS src/components/devices/DeviceDetailView.cloudSyncWiring.test.tsx
+PASS src/api/assets/useRawAssetReadings.test.ts
+PASS src/components/DeviceCard/DeviceCard.noCurrentReading.test.tsx
+PASS src/components/devices/DeviceDetailView.focusDeepLink.test.tsx
+PASS src/components/devices/DeviceDetailView.lightState.test.tsx
+PASS src/components/DeviceCard/ReportGenerationMenu.test.tsx
+PASS src/utils/readingsFaultIntervals.test.ts
+PASS src/app/(main)/monitoring-assets/new/__tests__/step-device-settings.test.tsx
+PASS src/components/SwitchAccountModal/SwitchTeamModal.test.tsx
+PASS src/components/calendar/CalendarDayPanel.test.tsx
+PASS src/components/fusion/__tests__/HubConnectionView.test.tsx
+PASS src/api/shared-links/publicSharedLink.test.tsx
+PASS src/screens/drive/DriveScreen.assign.test.tsx
+PASS src/screens/events/TeamEventsScreen.test.tsx
+PASS src/screens/team/__tests__/TeamSharedLinksScreen.test.tsx
+PASS src/components/areas/AreaDefaultDeviceProfilesSection.test.tsx
+PASS src/stores/__tests__/brandingStore.test.ts
+PASS src/components/assets/useAssetReadingsTable.test.ts
+PASS src/app/(main)/onboarding/__tests__/logger-pairing-fault-mapping.test.tsx
+PASS src/components/charts/HighchartsWebView.bridge.test.ts
+PASS src/components/devices/DeviceDetailView.touchTargets.test.tsx
+PASS src/components/assetCreation/__tests__/AssetDevicePicker.test.tsx
+PASS src/components/devices/DeviceDetailView.clearDevice.test.tsx
+PASS src/components/devices/DeviceDetailView.assetLink.test.tsx
+PASS src/components/FilterSidebar/FilterSidebar.test.tsx
+PASS src/components/DeviceCard/DeviceCard.chartOptions.test.tsx
+PASS src/app/(main)/shipments/new/__tests__/name-areas.test.tsx
+PASS src/components/shipmentMap/ShipmentMap.test.tsx
+FAIL src/i18n/resources.test.ts
+  ● i18n resources › de adds no new English-valued keys
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 4
+
+      Object {
+    -   "added": Array [],
+    +   "added": Array [
+    +     "screens.nearbyLoggers.celsius",
+    +     "screens.nearbyLoggers.status",
+    +   ],
+        "nowTranslatedRemoveFromBaseline": Array [],
+      }
+
+      237 |     const translated = sortKeys([...baseline].filter((key) => !stillEnglish.includes(key)));
+      238 |
+    > 239 |     expect({ added, nowTranslatedRemoveFromBaseline: translated }).toEqual({
+          |                                                                    ^
+      240 |       added: [],
+      241 |       nowTranslatedRemoveFromBaseline: [],
+      242 |     });
+
+      at toEqual (src/i18n/resources.test.ts:239:68)
+
+  ● i18n resources › fr adds no new English-valued keys
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 3
+
+      Object {
+    -   "added": Array [],
+    +   "added": Array [
+    +     "screens.nearbyLoggers.celsius",
+    +   ],
+        "nowTranslatedRemoveFromBaseline": Array [],
+      }
+
+      237 |     const translated = sortKeys([...baseline].filter((key) => !stillEnglish.includes(key)));
+      238 |
+    > 239 |     expect({ added, nowTranslatedRemoveFromBaseline: translated }).toEqual({
+          |                                                                    ^
+      240 |       added: [],
+      241 |       nowTranslatedRemoveFromBaseline: [],
+      242 |     });
+
+      at toEqual (src/i18n/resources.test.ts:239:68)
+
+  ● i18n resources › nl adds no new English-valued keys
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 4
+
+      Object {
+    -   "added": Array [],
+    +   "added": Array [
+    +     "screens.nearbyLoggers.celsius",
+    +     "screens.nearbyLoggers.status",
+    +   ],
+        "nowTranslatedRemoveFromBaseline": Array [],
+      }
+
+      237 |     const translated = sortKeys([...baseline].filter((key) => !stillEnglish.includes(key)));
+      238 |
+    > 239 |     expect({ added, nowTranslatedRemoveFromBaseline: translated }).toEqual({
+          |                                                                    ^
+      240 |       added: [],
+      241 |       nowTranslatedRemoveFromBaseline: [],
+      242 |     });
+
+      at toEqual (src/i18n/resources.test.ts:239:68)
+
+PASS src/components/ConfigProfileListItem/__tests__/ConfigProfileListItem.test.tsx
+PASS src/components/LocationTreeMultiSelect/LocationTreeMultiSelect.test.tsx
+PASS src/utils/deviceSettingsTransform.internalProbeLabel.test.ts
+PASS src/components/team/SmsBundleSection.test.tsx
+PASS src/components/team/UploadUnitsCard.test.tsx
+PASS src/components/devices/DeviceDetailView.archiveGatewayBacklogWarning.test.tsx
+PASS src/components/devices/DeviceDetailView.separateViewAsset.test.tsx
+PASS src/screens/assets/AssetsScreen.assetComparison.test.tsx
+PASS src/components/devices/DeviceDetailView.inspectionReportGate.test.tsx
+PASS src/app/(main)/onboarding/__tests__/select-network.test.tsx
+PASS src/components/EntityNotificationSubscriptionsSection/ShipmentNotificationSubscriptionsSection.test.tsx
+PASS src/components/devices/DeviceDetailView.clearedAndDeleted.test.tsx
+PASS src/screens/team/__tests__/TeamFeatureSettingsScreen.test.tsx
+PASS src/utils/mapAlarmState.test.ts
+PASS src/components/devices/DeviceDetailView.critical.test.tsx
+PASS src/components/devices/DeviceDetailView.disconnectedProbeLine.test.tsx
+PASS src/components/devices/readingsTable/buildReadingsTableDataset.test.ts
+PASS src/components/EntityNotificationSubscriptionsSection/AssetNotificationSubscriptionsSection.test.tsx
+PASS src/components/shipments/settings/shipmentSettingsForm.test.ts
+PASS src/components/devices/InspectStackView.test.tsx
+PASS src/components/shipments/useShipmentReadingsTable.test.ts
+PASS src/components/AssetCard/AssetReportGenerationMenu.test.tsx
+PASS src/app/(main)/onboarding/__tests__/register-as-asset.test.tsx
+PASS src/components/devices/DeviceDetailView.tableExportGate.test.tsx
+PASS src/components/assets/assetDeviceStatus.test.ts
+PASS src/screens/reports/components/DeviceSection.test.tsx
+PASS scripts/__tests__/catalog-drift.test.ts
+PASS src/screens/reports/ReportListScreen.test.tsx
+PASS src/app/(main)/monitoring-assets/new/__tests__/step-name-area.test.tsx
+PASS src/utils/reportSchedule.test.ts
+PASS src/components/DeviceCard/DeviceCard.renderStorm.test.tsx
+PASS src/components/Attachments/AttachmentUploadZone.test.tsx
+PASS src/api/assets/useAssetsReadings.test.tsx
+PASS src/components/DeviceCard/DeviceCard.connectivity.test.tsx
+PASS src/utils/boundingBoxZoom.test.ts
+PASS src/utils/navigateBack.test.ts
+PASS src/app/(main)/shipments/new/__tests__/bulk.test.tsx
+PASS src/screens/drive/useLtdUploadQueue.test.ts
+PASS src/components/devices/DeviceDetailView.archiveBillingBlocked.test.tsx
+PASS src/components/sharedLinks/__tests__/SharedLinksPanel.test.tsx
+PASS src/components/assets/AssetBindingHistoryList.test.tsx
+PASS src/components/ShipmentSettings/ShipmentNotificationsView.test.tsx
+PASS src/components/team/ActivationCodeSection.test.tsx
+PASS src/components/EventsList/EventStateBadge.test.tsx
+PASS src/components/dashboard/AreaSummaryTable.test.tsx
+PASS src/components/dashboard/DashboardSummaryWidgets.test.tsx
+PASS src/components/calendar/useCalendarDayEventActions.test.tsx
+PASS src/components/shipments/ShipmentChartTab.test.tsx
+PASS src/components/devices/DeviceDetailView.monitoredIn.test.tsx
+PASS src/components/fusion/__tests__/HubWifiCredentialsFields.test.tsx
+PASS src/app/(main)/onboarding/__tests__/manual-network.test.tsx
+PASS src/app/(main)/onboarding/__tests__/success.test.tsx
+PASS src/components/DeviceSettings/__tests__/NotificationsTab.test.tsx
+PASS src/screens/reports/__tests__/ReportFormScreen.coordinators.test.tsx
+PASS src/screens/AccountDeleteConfirmScreen.test.tsx
+PASS src/screens/maps/editor/MapEditorScreen.wizard.test.tsx
+PASS src/components/DeviceCard/DeviceCard.cloudSyncTick.test.tsx
+PASS src/api/devices/useDeviceCalendar.test.tsx
+PASS src/screens/reports/__tests__/ReportFormScreen.bounds.test.tsx
+PASS src/components/team/NotificationUnitsCard.test.tsx
+PASS src/screens/reports/__tests__/ReportFormScreen.shipment.test.tsx
+PASS src/utils/charts/cardThresholdSeries.test.ts
+PASS src/api/readings/useRawChannelReadings.test.ts
+PASS src/screens/reports/__tests__/ReportFormScreen.edit.test.tsx
+PASS src/api/auth/useMfa.test.tsx
+PASS src/api/readings/useTimeSeriesReadings.test.ts
+PASS src/components/assets/assetReadingsTable.test.ts
+PASS src/api/auth/authRemediation.test.ts
+FAIL src/utils/charts/dateRangeUtils.test.ts
+  ● clampToVisibilityWindow › clamps to the range-months floor when the span would be too wide — fixed to date
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 2
+
+      41 |     expect(result.getFullYear()).toBe(2024);
+      42 |     expect(result.getMonth()).toBe(2); // March (0-indexed)
+    > 43 |     expect(result.getDate()).toBe(1);
+         |                              ^
+      44 |   });
+      45 |
+      46 |   it('picks the later floor when both limits apply — range-months wins when range is tighter', () => {
+
+      at Object.toBe (src/utils/charts/dateRangeUtils.test.ts:43:30)
+
+  ● clampToVisibilityWindow › prevents month-end overflow — subtracting 3 months from May 31 must land on Mar 1, not Mar 2
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 2
+
+      71 |     expect(result.getFullYear()).toBe(2024);
+      72 |     expect(result.getMonth()).toBe(2); // March (0-indexed)
+    > 73 |     expect(result.getDate()).toBe(1);
+         |                              ^
+      74 |   });
+      75 |
+      76 |   it('prevents month-end overflow in non-leap-year — Oct 31 minus 1 month must not skip to Nov', () => {
+
+      at Object.toBe (src/utils/charts/dateRangeUtils.test.ts:73:30)
+
+PASS src/config/charts/chartDefaults.test.ts
+PASS src/api/assets/useAssetCalendar.test.tsx
+PASS src/components/calendar/useCalendarDayTroubleshooting.test.tsx
+PASS src/app/(main)/onboarding/__tests__/assign-location-unsupported-rate.test.tsx
+PASS src/app/(main)/onboarding/__tests__/assign-location-guard.test.tsx
+PASS src/components/fusion/__tests__/getLinkStatus.test.ts
+PASS src/components/ui/table/TablePaginationBar.test.tsx
+PASS src/screens/reports/__tests__/ReportFormScreen.semiMonthly.test.tsx
+PASS src/api/onboarding/useCreateOnboardedAsset.test.tsx
+PASS src/components/shipments/ShipmentReportTab.test.tsx
+PASS src/api/logtag/__tests__/ltmFraming.test.ts
+PASS src/components/EventsList/ExportEventsMenu.test.tsx
+PASS src/screens/maps/editor/DevicePicker.test.tsx
+PASS src/components/shipments/ShipmentReadingsTable.test.tsx
+PASS src/screens/team/TeamLockedScreen.test.tsx
+PASS src/utils/__tests__/assetWizardPrefill.test.ts
+PASS src/screens/registration/EmailEntryScreen.test.tsx
+PASS src/app/(main)/onboarding/__tests__/assign-location-register-as-asset.test.tsx
+PASS src/app/(main)/onboarding/__tests__/assign-location-custom-rates.test.tsx
+PASS src/components/devices/InspectStackView.comparativeExport.test.tsx
+PASS src/app/(main)/onboarding/__tests__/logtag-bt-prompt.test.tsx
+PASS src/utils/charts/navigatorData.test.ts
+PASS src/app/(main)/onboarding/__tests__/claim-serial-own-attempt-resume-choice.test.tsx
+PASS src/components/VerticalTabs/VerticalTabs.test.tsx
+PASS src/components/deviceWizard/__tests__/profileChoiceSteps.test.tsx
+PASS src/components/DeviceCard/InspectionReportModal.test.tsx
+PASS src/screens/drive/DriveFileView.test.tsx
+PASS src/components/assetCreation/__tests__/AssetNotificationsForm.test.tsx
+PASS src/api/assets/useAssetsEvents.test.tsx
+PASS src/utils/__tests__/assetCreatePayload.test.ts
+PASS src/utils/pushNotificationNavigation.test.ts
+PASS src/screens/team/__tests__/PermittedCountriesCard.test.tsx
+PASS src/api/team/useAccountClosure.test.tsx
+PASS src/screens/quickview/QuickViewUploadScreen.test.tsx
+PASS src/api/ltd-imports/index.test.ts
+PASS src/app/(main)/onboarding/__tests__/claim-serial-resume-retry.test.tsx
+PASS src/utils/charts/sharedTooltipHitTest.test.ts
+PASS src/components/DeviceCard/DeviceCardEventsSummary.test.tsx
+PASS src/utils/mapEditorShapes.test.ts
+PASS src/components/shipmentMap/shipmentMapHtml.test.ts
+PASS src/app/(main)/onboarding/__tests__/assign-location-wizard-entry.test.tsx
+PASS src/components/DeviceSettings/__tests__/CoordinatorSection.test.tsx
+PASS src/api/logtag/__tests__/writeClassification.test.ts
+PASS src/screens/reports/components/BasicDetailsSection.test.tsx
+PASS src/utils/deviceWizardReview.test.ts
+PASS src/components/ShipmentSettings/ShipmentNotificationsTab.test.tsx
+PASS src/utils/fusionSummary.test.ts
+PASS src/utils/color/palette.test.ts
+PASS src/screens/login/AcceptCurrentTermsScreen.test.tsx
+PASS src/app/(main)/monitoring-assets/new/__tests__/step-notifications.test.tsx
+PASS src/components/ImpersonationBanner.test.tsx
+PASS src/components/RegulatedReauthenticationModal/RegulatedReauthenticationModalHost.test.tsx
+PASS src/screens/registration/__tests__/accountDetailsAddressGate.test.tsx
+PASS src/app/(main)/onboarding/__tests__/pair-logger-existing-check-failure-backstop.test.tsx
+PASS src/types/components/__tests__/NotificationsForm.test.ts
+PASS src/api/device-interaction/__tests__/mapDeviceDetailToRead.test.ts
+PASS src/screens/reports/__tests__/ReportFormScreen.subjectClearing.test.tsx
+PASS src/components/PublicLanguagePicker/PublicLanguagePicker.test.tsx
+PASS src/components/devices/RemoveFromTeamAction.test.tsx
+PASS src/components/calendar/useCalendarMonthState.test.ts
+PASS src/app/(main)/onboarding/__tests__/claim-serial-native-typed-readd-choice.test.tsx
+PASS src/api/logtag/__tests__/scanStreaming.test.ts
+PASS src/screens/registration/MonitoringScreen.test.tsx
+PASS src/hooks/useUserDateTimeFormatters.test.ts
+PASS src/app/(main)/onboarding/__tests__/resume-or-reonboard-resume-retry.test.tsx
+PASS src/screens/maps/editor/MapEditorScreen.editControls.test.tsx
+PASS src/components/__tests__/TimeZoneDropdown.test.tsx
+PASS src/stores/__tests__/deviceSettingsStore.saveGate.test.ts
+PASS src/app/(main)/onboarding/__tests__/utred30-audit-register-once.test.tsx
+PASS src/screens/team/__tests__/TeamSupportAccessScreen.test.tsx
+PASS src/stores/comparativeNavStore.test.ts
+PASS src/components/indicators/DeviceCloudSyncStatus.test.tsx
+PASS src/utils/__tests__/onboarding-nav.test.ts
+PASS src/components/DeviceSettings/__tests__/NotificationGrid.i18n.test.tsx
+PASS src/api/reports/index.test.ts
+PASS src/screens/shipments/shipmentListParams.test.ts
+PASS src/app/__tests__/register-layout.test.tsx
+PASS src/utils/readingsTableSortFilter.test.ts
+PASS src/app/(main)/onboarding/__tests__/assign-location-pending-gate.test.tsx
+PASS src/app/(main)/onboarding/__tests__/utred30-single-registration.test.tsx
+PASS src/api/auth/useLogout.test.ts
+PASS src/screens/registration/__tests__/accountDetailsGeocodePopulate.test.tsx
+PASS src/utils/profileAlarmConfig.test.ts
+PASS src/utils/auditFieldResolvers.test.ts
+PASS src/screens/team/TeamRouteLayout.test.tsx
+PASS src/utils/calibrationSummary.test.ts
+PASS src/utils/charts/honestHeight.test.ts
+PASS src/screens/maps/editor/MapEditorScreen.pan.test.tsx
+PASS src/app/(main)/onboarding/__tests__/pair-logger-serial-upgrade.test.tsx
+PASS src/app/(main)/shipments/new/__tests__/index.test.tsx
+PASS src/screens/reports/__tests__/ReportFormScreen.timeZoneChange.test.tsx
+PASS src/components/fusion/__tests__/HubConnectionView.btInteractionAudit.test.tsx
+PASS src/screens/login/QuickViewSerialEntry.test.tsx
+PASS src/components/UserNotificationSubscriptionsSummary/UserNotificationSubscriptionsSummary.test.tsx
+PASS src/components/shipments/shipmentReadingsTableData.test.ts
+PASS src/components/ReportedConfiguration/ReportedConfigurationPanel.test.tsx
+PASS src/api/devices/useArchiveDevice.test.tsx
+PASS src/stores/__tests__/assetSettingsStore.test.ts
+PASS src/api/logtag/__tests__/serverUrl.test.ts
+PASS src/hooks/useDetailChartReadings.test.ts
+PASS src/screens/reports/__tests__/ReportFormScreen.deliveryDay.test.tsx
+PASS src/app/(main)/monitoring-assets/new/__tests__/step-probes.test.tsx
+PASS src/app/(main)/onboarding/__tests__/assign-location-place-retry.test.tsx
+PASS src/app/(main)/onboarding/__tests__/pair-logger-own-attempt.test.tsx
+PASS src/components/devices/DeviceSimInfo.test.tsx
+PASS src/api/auth/useRequestUserDeletion.test.tsx
+PASS src/components/shipmentMap/ShipmentMapSidePanel.test.tsx
+PASS src/utils/__tests__/urlParams.test.ts
+PASS src/app/(main)/onboarding/__tests__/model-confirm.test.tsx
+PASS src/components/AssetCard/AssetCardEventsSummary.test.tsx
+PASS src/screens/reports/components/SubjectSection.test.tsx
+PASS src/api/devices/useUpdateDeviceConfiguration.test.tsx
+PASS src/components/onboarding/claim/ClaimSerialForm.scan.test.tsx
+PASS src/hooks/useDetailChartReadings.integration.test.tsx
+PASS src/app/(main)/monitoring-assets/new/__tests__/step-history.test.tsx
+PASS src/stores/registrationStore.test.ts
+PASS src/components/devices/InspectStackView.unavailableSubject.test.tsx
+PASS src/utils/sharedDeviceSettingsConflict.test.ts
+PASS src/app/(main)/onboarding/__tests__/pair-logger-ble-support.test.tsx
+PASS src/hooks/useInvisibleRecaptcha.web.test.tsx
+PASS src/screens/PhoneChangeConfirmScreen.test.tsx
+PASS src/components/ListControls/NarrowListControls.test.tsx
+PASS src/api/team/useAccountUsers.test.tsx
+PASS src/components/shipments/ShipmentRangeControl.test.tsx
+PASS src/api/maps/useDeviceMapCount.test.tsx
+PASS src/app/(main)/(tabs)/areas.delete.test.tsx
+PASS src/app/(main)/onboarding/__tests__/claim-serial-family-route-sequence.test.tsx
+PASS src/components/assetCreation/__tests__/AssetChannelsEditor.test.tsx
+PASS src/components/assetCreation/__tests__/AssetHistoryPicker.test.tsx
+PASS src/components/devices/InspectStackView.assetPanels.test.tsx
+PASS src/app/(main)/onboarding/__tests__/fusion-connect-empty-scan.test.tsx
+PASS src/components/layout/navItems.test.ts
+PASS src/components/MeterCard/MeterCard.test.tsx
+PASS src/api/device-config-profiles/useApplyDeviceConfigurationProfile.test.ts
+PASS src/app/(main)/onboarding/__tests__/configure-probe-rules-lookup.test.tsx
+PASS src/components/ShipmentCard/ShipmentCard.test.tsx
+PASS src/components/signatures/SignatureDialog.test.tsx
+PASS src/utils/fabricJsonToSvgProps.test.ts
+PASS src/app/(main)/onboarding/__tests__/fresh-entry-network-prefill.test.tsx
+PASS src/app/(main)/onboarding/__tests__/configure-eliot-probe.test.tsx
+PASS src/api/devices/useSetDeviceFavorite.test.tsx
+PASS src/api/auth/useGuardedPreregister.test.ts
+PASS src/components/MenuList/MenuList.test.tsx
+PASS src/app/(main)/devices/[deviceId]/__tests__/settings.permissionGate.test.tsx
+PASS src/components/fusion/__tests__/HubConnectionViewWifiFormLock.test.tsx
+PASS src/utils/charts/tooltipPositioner.test.ts
+PASS src/stores/__tests__/deviceSettingsStore.alarmThreshold.test.ts
+PASS src/components/devices/DeviceDocumentationSection.test.tsx
+PASS src/screens/team/TeamClosureConfirmScreen.test.tsx
+PASS src/components/devices/InspectStackView.exportWindow.test.tsx
+PASS src/app/(main)/onboarding/__tests__/assign-location-applied-default.test.tsx
+PASS src/components/shipmentMap/utils/bounds.test.ts
+PASS src/components/AreaGroupedDevicePicker/__tests__/areaGroupedDevicePicker.helpers.test.ts
+PASS src/stores/__tests__/impersonationStore.test.ts
+PASS src/utils/rateOptions.test.ts
+PASS src/utils/charts/bucketEdgeGaps.test.ts
+PASS src/api/devices/useDeviceAvatar.test.ts
+PASS src/app/(main)/onboarding/__tests__/assign-location-preselect.test.tsx
+PASS src/api/shared-links/sharedLinks.test.tsx
+PASS src/components/deviceWizard/__tests__/useWizardAssetCreate.test.tsx
+PASS src/api/shipments/useShipmentDeviceMutations.test.tsx
+PASS src/components/DeviceSettings/DeviceChannelsControl.test.tsx
+PASS src/screens/reports/components/ReportListItem.test.tsx
+PASS src/screens/maps/editor/buildSavePayload.test.ts
+PASS src/api/team/useSignatureMeanings.test.ts
+PASS src/api/notifications/useNotificationLog.test.tsx
+PASS src/components/DeviceCard/DeviceListCard.probeDisconnected.test.tsx
+PASS src/screens/registration/__tests__/accountDetailsLengthCaps.test.tsx
+PASS src/hooks/useAuthBootstrap.test.ts
+PASS src/components/AreaGroupedDevicePicker/__tests__/AreaGroupedDevicePicker.test.tsx
+PASS src/app/(main)/onboarding/__tests__/pair-logger-order.test.tsx
+PASS src/stores/__tests__/useDashboardStore.perRoute.test.ts
+PASS src/screens/login/SsoCallbackScreen.test.tsx
+PASS src/app/(main)/onboarding/__tests__/claim-serial-reactivate.test.tsx
+PASS src/screens/team/TeamConfigDefaultsScreen.test.tsx
+PASS src/api/auth/useConfirmUserDeletion.test.tsx
+PASS src/app/(main)/onboarding/__tests__/claim-serial-retry-cache.test.tsx
+FAIL src/app/(main)/onboarding/__tests__/permissions.test.tsx
+  ● OnboardingPermissionsScreen auto-skip › passes the selected family through to the row so its copy matches the flow
+
+    Unable to find an element with text: /Bluetooth scanning/
+
+    [
+      [36m<RCTScrollView>[39m
+        [36m<View>[39m
+          [36m<View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mBefore we start[0m
+              [36m</Text>[39m
+              [36m<Text>[39m
+                [0mDevice setup needs the following from your phone:[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<View>[39m
+                [36m<View>[39m
+                  [36m<Ionicons />[39m
+                  [36m<Text>[39m
+                    [0mLocation Services[0m
+                  [36m</Text>[39m
+                  [36m<View>[39m
+                    [36m<Text>[39m
+                      [0mOff[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+                [36m<Text>[39m
+                  [0mTurn on Location Services to continue Fusion Gateway setup.[0m
+                [36m</Text>[39m
+                [36m<View[39m
+                  [33maccessibilityState[39m=[32m{
+                    {
+                      "disabled": false,
+                    }
+                  }[39m
+                  [33maccessible[39m=[32m{true}[39m
+                [36m>[39m
+                  [36m<Text>[39m
+                    [0mTurn on[0m
+                  [36m</Text>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+      [36m</RCTScrollView>[39m,
+      [36m<View>[39m
+        [36m<View>[39m
+          [36m<Text>[39m
+            [0mOnboarding won't work without the required items above. Grant them to continue.[0m
+          [36m</Text>[39m
+        [36m</View>[39m
+        [36m<View[39m
+          [33maccessibilityState[39m=[32m{
+            {
+              "disabled": true,
+            }
+          }[39m
+          [33maccessible[39m=[32m{true}[39m
+        [36m>[39m
+          [36m<Text>[39m
+            [0mContinue[0m
+          [36m</Text>[39m
+        [36m</View>[39m
+        [36m<View[39m
+          [33maccessible[39m=[32m{true}[39m
+        [36m>[39m
+          [36m<Text>[39m
+            [0mCancel[0m
+          [36m</Text>[39m
+        [36m</View>[39m
+      [36m</View>[39m,
+    ]
+
+      131 |     const { getByText } = render(<PermissionsScreen />);
+      132 |
+    > 133 |     expect(getByText(/Bluetooth scanning/)).toBeTruthy();
+          |            ^
+      134 |   });
+      135 |
+      136 |   it('renders the row and lets Continue through once every required item is granted', async () => {
+
+      at Object.getByText (/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/app/(main)../../../../../../onboarding/__tests__/permissions.test.tsx:133:12)
+
+PASS src/stores/__tests__/deviceSettingsStore.channelUnit.test.ts
+PASS src/components/team/MonitoringTypeSection.test.tsx
+PASS src/components/calendar/calendarDayActions.test.ts
+PASS src/utils/onboarding/__tests__/logtagWriteFailure.test.ts
+PASS src/api/device-config-profiles/useDeviceConfigurationProfiles.test.ts
+PASS src/components/shipmentCreation/__tests__/AreaAutocompleteField.test.tsx
+PASS src/components/calendar/CalendarMonthPicker.test.tsx
+PASS src/components/shipments/ShipmentDestinationAreaSelector.test.tsx
+PASS src/components/ConfigProfileListItem/__tests__/ChannelAlarmGlance.test.tsx
+PASS src/app/(main)/onboarding/__tests__/wifi-password-credential-cache.test.tsx
+PASS src/screens/registration/AccountDetailsScreen.test.tsx
+PASS src/screens/AcceptInvitationScreen.test.tsx
+PASS src/components/DeviceSettings/__tests__/ConnectivitySettingsSection.test.tsx
+PASS src/utils/__tests__/notificationRulesReducer.test.ts
+PASS src/screens/login/SsoEntryScreen.test.tsx
+PASS src/components/ModelDefaultProfilesSection/ModelDefaultProfilesSection.test.tsx
+PASS src/components/DeviceSettings/__tests__/ProbePanel.internalProbeLabel.test.tsx
+PASS src/components/DeviceCard/DeviceListCard.renderStorm.test.tsx
+PASS src/config/charts/aqiBands.test.ts
+PASS src/hooks/useClearSelectionOnPageChange.test.tsx
+PASS src/utils/dateTimeUtils.calendarDayBounds.test.ts
+PASS src/components/deviceWizard/__tests__/configurationSteps.test.tsx
+PASS src/api/team/useLeaveTeam.test.tsx
+PASS src/components/address/AddressAutocomplete.test.tsx
+PASS src/components/assetCreation/__tests__/WizardStepScaffold.test.tsx
+PASS src/api/auth/useLogin.test.ts
+PASS src/components/assets/settings/AssetNotificationsTab.test.tsx
+PASS src/app/(main)/onboarding/__tests__/pair-logger-already-registered-retap.test.tsx
+PASS src/components/assetCreation/__tests__/AssetProbePicker.test.tsx
+PASS src/utils/charts/probeDisconnectBands.test.ts
+PASS src/api/auth/useSsoInitiate.test.tsx
+PASS src/components/DeviceCard/DeviceListCard.cloudSyncTick.test.tsx
+PASS src/screens/reports/__tests__/ReportFormScreen.billing.test.tsx
+PASS src/utils/charts/aqiAxis.test.ts
+PASS src/components/layout/Sidebar.test.tsx
+PASS src/components/DeviceSettings/__tests__/CalibrationDocumentsSection.test.tsx
+PASS src/api/team/useUpdateAccountGeneralSettings.test.ts
+PASS src/api/device-interaction/__tests__/nfcProvider.test.ts
+PASS src/components/devices/__tests__/ChannelStatistics.cumulative.test.ts
+PASS src/app/(main)/onboarding/__tests__/configure-mote-probe.test.tsx
+PASS src/api/quickview/useQuickViewChart.test.tsx
+PASS src/app/(main)/onboarding/__tests__/resume-or-reonboard-family-route-sequence.test.tsx
+PASS src/usecase/profileOrdering.test.ts
+PASS src/components/DeviceSettings/__tests__/RateSelectField.test.tsx
+PASS src/utils/sensorTypeDisplay.test.ts
+PASS src/utils/channelTypeIcon.test.tsx
+PASS src/hooks/useCrossTabSessionSync.test.ts
+PASS src/components/deviceWizard/__tests__/DeviceWizardRoute.close.test.tsx
+PASS src/components/Attachments/AttachmentsList.test.tsx
+PASS src/components/AssetMultiSelectPicker/AssetMultiSelectPicker.test.tsx
+PASS src/app/(main)/onboarding/__tests__/pair-logger-readd-choice.test.tsx
+PASS src/app/(main)/__tests__/main-layout-selection.test.tsx
+PASS src/components/ConfirmationModal/ConfirmationModal.test.tsx
+PASS src/components/AreaSidebar/AreaSidebar.test.tsx
+PASS src/utils/dewPoint.test.ts
+PASS src/api/assets/__tests__/assetContract.test.ts
+PASS src/components/shipments/comparisonPrint.test.ts
+PASS src/hooks/useInvisibleRecaptcha.test.tsx
+PASS src/api/notifications/useAccountNotificationLog.test.tsx
+PASS src/utils/charts/zoomAnchor.test.ts
+PASS src/utils/hubArchiveGate.test.ts
+PASS src/components/assetCreation/__tests__/HardwareIdentifiers.test.tsx
+PASS src/components/__tests__/PermissionGate.test.tsx
+PASS src/components/deviceInteraction/__tests__/DeviceInteractionReadCard.test.tsx
+PASS src/app/(main)/onboarding/__tests__/pair-logger-own-attempt-resume-choice.test.tsx
+PASS src/app/(main)/onboarding/__tests__/failure.test.tsx
+PASS src/screens/reports/components/FormatSection.test.tsx
+PASS src/screens/team/__tests__/CustomNotificationTextCard.test.tsx
+PASS src/api/user/useResetEmailSuppression.test.tsx
+PASS src/utils/validation.test.ts
+PASS src/hooks/useSetExtremesOnRangeChange.test.ts
+PASS src/app/(main)/maps/__tests__/mapDetailChartTimes.test.tsx
+PASS src/components/team/PaymentCardForm.test.tsx
+PASS src/components/devices/BulkDeleteDevicesController.test.tsx
+PASS src/app/(main)/onboarding/__tests__/configure-screen.test.tsx
+PASS src/api/user-notifications/useUserNotificationSubscriptions.test.tsx
+PASS src/hooks/useDeviceCapStatus.test.ts
+PASS src/screens/reports/__tests__/ReportFormScreen.lastFailure.test.tsx
+PASS src/api/readings/useTimeSeriesReadings.alignment.test.tsx
+PASS src/components/Checkbox/Checkbox.test.tsx
+PASS src/screens/team/__tests__/TeamConfigProfilesScreen.test.tsx
+PASS src/stores/__tests__/quickViewStore.test.ts
+PASS src/app/(main)/onboarding/__tests__/fusion-connect-cancel.test.tsx
+PASS src/screens/reports/components/ShipmentSection.test.tsx
+PASS src/screens/maps/MapsOverviewScreen.sensorFilter.test.tsx
+PASS src/api/reports/parseReportErrorMessage.test.ts
+PASS src/usecase/usecaseUiConfig.test.ts
+PASS src/components/devices/BulkClearDevicesController.test.tsx
+PASS src/utils/charts/alarmScatter.test.ts
+PASS src/app/(main)/(tabs)/areas.archive.test.tsx
+PASS src/app/(main)/onboarding/__tests__/assign-location-resume.test.tsx
+PASS src/api/onboarding/useSubmitNetworkConfig.test.ts
+PASS src/api/uploads/useAssignLtdUploadToShipment.test.tsx
+PASS src/screens/maps/components/MapThumbnailCanvas.test.tsx
+PASS src/components/ActivationCodeInput.test.tsx
+PASS src/app/(main)/onboarding/__tests__/wifi-password-advanced.test.tsx
+PASS src/utils/reportDeliveryDay.test.ts
+PASS src/usecase/dashboardWidgetDefaults.test.ts
+PASS src/components/maps/MapCanvas.canvasPress.test.tsx
+PASS src/utils/charts/alarmLineAnchor.test.ts
+PASS src/app/(main)/shipments/new/__tests__/notifications.test.tsx
+PASS src/components/assets/useAssetBulkActions.test.tsx
+PASS src/components/assets/settings/lostConnectionTimeoutLabel.test.ts
+PASS src/components/shipmentMap/utils/eventMarkers.test.ts
+PASS src/api/fusion/__tests__/useHubWifiConfigValidationI18n.test.tsx
+PASS src/components/layout/BillingStatusBanner.test.tsx
+PASS src/api/devices/useDeleteDevice.test.tsx
+PASS src/utils/charts/assetSubjectSeries.test.ts
+PASS src/api/onboarding/checkGainSpanResponse.test.ts
+PASS src/components/deviceWizard/__tests__/portalDetailSteps.test.tsx
+PASS src/utils/logTagSerial.test.ts
+PASS src/components/DeviceSettings/__tests__/NotificationCheckbox.test.tsx
+PASS src/screens/login/PaymentIncompleteScreen.test.tsx
+PASS src/components/DeviceCard/DeviceListCard.aqiQuality.test.tsx
+PASS src/api/shipments/useExportShipment.test.tsx
+PASS src/utils/channelAlarmVisibility.test.ts
+PASS src/components/assets/settings/AddChannelModal.test.tsx
+PASS src/components/AccountDefaultProfilePickerModal/AccountDefaultProfilePickerModal.test.tsx
+PASS infra/test/csp.test.ts
+PASS src/app/(main)/onboarding/__tests__/wifi-password-ble-order.test.tsx
+PASS src/app/(main)/onboarding/__tests__/logger-pairing-diagnostics-payload.test.tsx
+PASS src/api/accounts/useSupportAccess.test.tsx
+PASS src/components/AddFavoritesModal/AddFavoritesModal.test.tsx
+PASS src/components/shipments/ShipmentDeviceSettings.test.tsx
+PASS src/utils/registrationResume.test.ts
+PASS src/api/auth/regulatedReauthentication.test.ts
+PASS src/utils/activationCodeFormat.test.ts
+PASS src/api/ble/__tests__/adapterReady.test.ts
+PASS src/api/billing/billingBlockedMessage.test.ts
+PASS src/app/(main)/onboarding/__tests__/logger-pairing-fcd-readback-report.test.tsx
+PASS src/app/(main)/onboarding/__tests__/model-confirm-reactivate.test.tsx
+PASS src/screens/reports/__tests__/ReportFormScreen.enabled.test.tsx
+PASS src/hooks/useNavigateToDeviceMaps.test.tsx
+PASS src/components/ui/__tests__/TruncatedText.test.tsx
+PASS src/app/(main)/onboarding/__tests__/pair-logger-reactivate.test.tsx
+PASS src/screens/team/__tests__/teamTabs.test.ts
+PASS src/components/AccountSettings/__tests__/NotificationsTab.whatsAppInactive.test.tsx
+PASS src/screens/team/teamDetailsValidation.test.ts
+PASS src/app/(main)/onboarding/__tests__/wifi-password-security-readonly.test.tsx
+PASS src/api/devices/useDeviceDetails.subscriptions.test.tsx
+PASS src/screens/shipments/mergeShipmentMapPayloads.test.ts
+PASS src/app/(main)/onboarding/__tests__/configure-variant-picker.test.tsx
+PASS src/stores/__tests__/deviceSettingsStore.resetFields.test.ts
+PASS src/components/shipmentCreation/__tests__/ConfigurationProfileSearch.test.tsx
+PASS src/screens/shipments/useShipmentSummaryCard.test.tsx
+PASS src/screens/maps/editor/EditorToolbar.test.tsx
+PASS src/app/(main)/onboarding/__tests__/assign-location-resume-name-guard.test.tsx
+PASS src/stores/__tests__/wifiCredentialCache.test.ts
+PASS src/screens/VerifyInvitationScreen.test.tsx
+PASS src/app/(main)/onboarding/__tests__/instructions-family-route-sequence.test.tsx
+PASS src/app/(main)/onboarding/__tests__/permissions-family-route-sequence.test.tsx
+PASS src/screens/sharedLink/SharedLinkChart.test.tsx
+PASS src/utils/bulkShipmentInput.test.ts
+PASS src/app/(main)/fusion/hub/[hubGuid]/__tests__/connection.test.tsx
+PASS src/utils/eventClassification.test.ts
+PASS src/hooks/useTeamFromLink.test.ts
+PASS src/components/devices/BulkRemoveDevicesFromTeamController.test.tsx
+PASS src/api/auth/useUpdateUserProfile.test.tsx
+PASS src/screens/maps/editor/MapEditorScreen.drag.test.tsx
+PASS src/stores/__tests__/deviceOnboardingStore.advanceToModel.test.ts
+PASS src/components/shipmentCreation/__tests__/AreaZoneDialog.test.tsx
+PASS src/utils/charts/thresholdLegendSymbol.test.ts
+PASS src/api/calendar/calendarInspectionFields.test.ts
+PASS src/api/areas/useSetLocationDefaultDeviceProfile.test.ts
+PASS src/api/events/useEvents.teamScope.test.tsx
+PASS src/screens/maps/editor/assetPicker.helpers.test.ts
+PASS src/api/auth/useMfaSetup.test.ts
+PASS src/utils/localeQueryCache.test.ts
+PASS src/app/(main)/onboarding/__tests__/wifi-password-family-route-sequence.test.tsx
+PASS src/app/(main)/onboarding/__tests__/instructions.test.tsx
+PASS src/api/assets/useAvailableHardware.test.tsx
+PASS src/app/(main)/onboarding/__tests__/pair-logger-auto-scan.test.tsx
+PASS src/components/devices/ReadingCommentButton.test.tsx
+PASS src/components/assets/AssetDeviceStatusIcons.test.tsx
+PASS src/utils/deviceWizardEndUse.test.ts
+PASS src/components/shipments/ShipmentEventsList.test.tsx
+PASS src/api/attachments/useUploadAttachment.test.ts
+PASS src/utils/formatters/channelDecimalPlaces.test.ts
+PASS src/app/(main)/(tabs)/areas.test.ts
+PASS src/components/DeviceCard/ReportGenerationMenu.exportChart.test.tsx
+PASS src/components/shipmentMap/utils/popupText.test.ts
+PASS src/screens/maps/editor/MapEditorScreen.leaveEditor.test.tsx
+PASS src/screens/quickview/useQuickViewExpiry.test.ts
+PASS src/components/ShipmentMultiSelectPicker/ShipmentMultiSelectPicker.test.tsx
+PASS src/app/(main)/(tabs)/areas.billing.test.tsx
+PASS src/api/planCapErrors.test.ts
+PASS src/hooks/useDeferredChartMount.test.ts
+PASS src/components/devices/DeviceChannelsInfo.test.tsx
+PASS src/hooks/useAuditCheckAction.test.ts
+PASS src/i18n/index.test.ts
+PASS src/utils/shipmentCreatePayload.test.ts
+PASS src/components/onboarding/claim/__tests__/LogTagSerialFirst.scan.test.tsx
+PASS src/components/onboarding/__tests__/OnboardingStepper.test.tsx
+PASS src/api/device-interaction/__tests__/bleProvider.test.ts
+PASS src/utils/chartHelpers.test.ts
+PASS src/utils/base64.test.ts
+PASS src/api/excursion/index.test.ts
+PASS src/components/DeviceSettings/__tests__/ConfigStateBadge.test.tsx
+PASS src/components/ShipmentSettings/ShipmentNotificationsTab.shipmentChange.test.tsx
+PASS src/api/logtag/__tests__/logtagProtocol.test.ts
+PASS src/components/shipments/ShipmentOriginAreaSelector.test.tsx
+PASS src/api/devices/useUpdateDeviceChannels.test.tsx
+PASS src/components/AssetCard/AssetLtdExport.test.tsx
+PASS src/utils/shipmentNotificationDefaults.test.ts
+PASS src/api/billing/paymentRequiresAction.test.ts
+PASS src/screens/maps/mapsOverview.test.ts
+PASS src/utils/eliotChannelUnits.test.ts
+PASS src/utils/channelStatistics.test.ts
+PASS src/utils/permissionPrerequisites.test.ts
+PASS src/screens/registration/EmailSentScreen.test.tsx
+PASS src/usecase/useMonitoringType.test.tsx
+PASS src/components/devices/deviceChartSeries.test.ts
+PASS src/api/areas/useDeleteLocationDefaultDeviceProfile.test.ts
+PASS src/app/(main)/onboarding/__tests__/assign-location-double-submit.test.tsx
+PASS src/api/device-config-profiles/useModelDefaultConfigurationProfiles.test.ts
+PASS src/components/devices/ReadingsFiltersModal.test.tsx
+PASS src/components/DeviceSettings/__tests__/ProbePanel.showHold.test.tsx
+PASS scripts/__tests__/generate-branding-defaults.test.ts
+PASS src/screens/sharedLink/SharedLinkReadingsTable.test.tsx
+PASS src/screens/excursion/__tests__/excursionFilters.test.ts
+PASS src/api/shipments/useShipmentLifecycle.test.tsx
+PASS src/utils/deviceRouteIds.test.ts
+PASS src/api/onboarding/deviceApClient.test.ts
+PASS src/utils/userSearch.test.ts
+PASS src/i18n/languages.test.ts
+PASS src/components/Attachments/AttachmentViewerContent.test.tsx
+PASS src/components/layout/BottomNav.usecase.test.tsx
+PASS src/app/(main)/onboarding/__tests__/logger-paired.test.tsx
+PASS src/components/DeviceSettings/__tests__/ClearAccumulationAction.test.tsx
+PASS src/utils/deviceSearch.test.ts
+PASS src/utils/shipmentWizardNotifications.test.ts
+PASS src/hooks/onboarding/useOnboardingBack.test.ts
+PASS src/hooks/useMonitoringTypeLandingRedirect.test.ts
+PASS src/api/devices/useRemoveDeviceFromTeam.test.tsx
+PASS src/api/auth/useAcceptLatestTerms.test.tsx
+PASS src/screens/sharedLink/SharedLinkShipmentView.test.tsx
+PASS src/components/LocationTreeMultiSelect/AreasSidebarPanel.test.tsx
+PASS src/app/(main)/fusion/gateway/[deviceId]/__tests__/connection.test.tsx
+PASS src/components/deviceWizard/__tests__/useDeviceWizardExcursionReturn.test.ts
+PASS src/screens/reports/components/CoveredPeriodSection.test.tsx
+PASS src/screens/quickview/quickViewDownload.test.ts
+PASS src/components/Attachments/AttachmentViewer.test.tsx
+PASS src/utils/charts/standaloneNavigatorSeries.test.ts
+PASS src/app/(main)/onboarding/__tests__/logger-pairing-ble-unsupported.test.tsx
+PASS src/api/assets/overdueSettingRefresh.test.tsx
+PASS src/api/quickview/useQuickViewUpload.test.tsx
+PASS src/components/shipmentMap/ShipmentMap.teardown.test.tsx
+PASS src/app/(main)/onboarding/__tests__/instructions-ble-routing.test.tsx
+PASS src/components/onboarding/DeviceCapReachedPrompt.test.tsx
+PASS src/api/devices/useClearDevice.test.tsx
+PASS src/api/events/useEvents.classification.test.tsx
+PASS src/app/(main)/onboarding/__tests__/permissions-ble-routing.test.tsx
+PASS src/api/onboarding/__tests__/useCurrentWifiSsid.test.ts
+PASS src/api/events/chartEventSubscriptions.test.tsx
+PASS src/components/charts/useVisibilityOnlyUpdate.test.ts
+PASS src/app/(main)/onboarding/__tests__/configure-sample-rate.test.tsx
+PASS src/utils/metadataLabels.test.ts
+PASS src/components/SearchableMultiSelect/SearchableMultiSelect.test.tsx
+PASS src/api/events/useRecordInspection.test.tsx
+PASS src/i18n/productTerms.test.ts
+PASS src/components/DeviceCard/ReportGenerationMenu.inspectionReport.test.tsx
+PASS src/components/shipments/ShipmentOriginalFiles.test.tsx
+PASS src/api/device-config-profiles/useApplyDeviceConfigurationProfileBulk.test.ts
+PASS src/components/signatures/SignaturesButton.test.tsx
+PASS src/screens/troubleshooting/components/TroubleshootingIncidentRow.test.tsx
+PASS src/components/calendar/CalendarLegend.test.tsx
+PASS src/api/dashboard/dashboardSummaryHooks.test.ts
+PASS src/screens/maps/MapsOverviewScreen.createButton.test.tsx
+PASS src/components/deviceWizard/__tests__/useStandardProfileResolution.test.ts
+PASS src/api/uploads/useDeleteLtdUpload.test.tsx
+PASS src/components/onboarding/claim/__tests__/LogTagSerialFirst.notMyDevice.test.tsx
+PASS src/utils/formatters/formatChannelValue.test.ts
+PASS src/app/(main)/onboarding/__tests__/_layout.test.tsx
+PASS src/components/shipments/shipmentMeasurementLabels.test.ts
+PASS src/utils/charts/exportChartConfig.test.ts
+PASS src/api/auth/requestTokenRefresh.test.ts
+PASS src/components/DeviceSettings/__tests__/ProbePanel.lightState.test.tsx
+PASS src/api/shipments/useShipments.test.ts
+PASS src/api/assets/useAssetImage.test.ts
+PASS src/api/attachments/useDownloadAttachment.test.ts
+PASS src/utils/charts/webViewLayout.test.ts
+PASS src/utils/apiErrors.test.ts
+PASS src/api/auth/userDeletionBlockedMessage.test.ts
+PASS src/api/accounts/payment-method/useGetBundlePurchases.test.tsx
+PASS src/api/assets/useAssetNotificationsTeam.test.tsx
+PASS src/utils/alarmDelayReadings.test.ts
+PASS src/api/auth/tokenClaims.test.ts
+PASS src/api/devices/deviceCalendarEligibility.test.ts
+PASS src/components/onboarding/claim/SerialBarcodeScanner.test.tsx
+PASS src/components/charts/HighchartsWebView.teardown.test.tsx
+PASS src/utils/charts/cardThresholdSeries.cascade.test.ts
+PASS src/api/logtag/__tests__/bluetoothOff.test.ts
+PASS src/app/(main)/onboarding/__tests__/enter-pairing-mode.test.tsx
+PASS src/app/(main)/(tabs)/areas.newDevices.test.tsx
+PASS src/api/accounts/usePermittedCountries.test.tsx
+PASS src/components/ShipmentCard/__tests__/ShipmentCardLoggers.test.tsx
+PASS src/components/DeviceSettings/__tests__/NotesTab.test.tsx
+PASS src/hooks/useIsTeamLocked.test.ts
+PASS src/components/DeviceSettings/__tests__/DeviceEditabilityNotice.test.tsx
+PASS src/utils/__tests__/configSettingDiff.test.ts
+PASS src/hooks/__tests__/useDeviceSettlingWindow.test.tsx
+PASS src/api/notifications/useNotificationMutes.test.tsx
+PASS src/screens/shipments/ShipmentsMapView.render.test.tsx
+PASS src/api/shipments/useBulkCreateShipments.test.tsx
+PASS src/app/(main)/troubleshooting/__tests__/[recordId].guard.test.tsx
+PASS src/api/onboarding/useLogTagModel.test.tsx
+PASS src/utils/__tests__/asset-creation-nav.test.ts
+PASS src/api/logtag/__tests__/responseTimeoutOperation.test.ts
+PASS src/api/team/useUpdateMonitoringType.test.tsx
+PASS src/components/DeviceCard/AuditCheckAction.test.tsx
+PASS src/utils/lightStateChannel.test.ts
+PASS src/components/ConfigProfileListItem/__tests__/ConfigProfileDeviceList.test.tsx
+PASS src/components/DeviceCard/ReportGenerationMenu.placement.test.tsx
+PASS src/utils/charts/dragZoom.test.ts
+PASS src/api/devices/useDeviceSim.test.tsx
+PASS src/api/team/useActivationCode.test.tsx
+PASS src/components/DeviceCard/ReportGenerationMenu.exporting.test.tsx
+PASS src/api/system-roles/useGetSystemRoles.test.ts
+PASS src/components/assetCreation/__tests__/AssetOnboardingStepper.test.tsx
+PASS src/api/shared-links/usePublicSharedDisconnectedSlots.test.tsx
+PASS src/api/fusion/__tests__/useHubWifiConfigStaticIp.test.tsx
+PASS src/components/team/NotificationUnitPriceTable.test.tsx
+PASS src/app/(main)/onboarding/__tests__/pair-logger-instructions-repeat.test.tsx
+PASS src/components/Attachments/AttachmentViewerContent.web.test.tsx
+PASS src/utils/deviceViewState.test.ts
+PASS src/components/DeviceCard/DeviceLtdExport.test.tsx
+PASS src/components/deviceWizard/__tests__/useWizardSettingsHydration.test.ts
+PASS src/components/DeviceSettings/__tests__/DeviceRateSettingsSection.test.tsx
+PASS src/api/attachments/useSubjectAttachments.test.ts
+PASS src/app/(main)/shipments/[shipmentId]/__tests__/notifications-route.test.tsx
+PASS src/stores/__tests__/useRouteMemory.test.ts
+PASS src/api/types/mapsTypes.test.ts
+PASS src/screens/shipments/ShipmentsFeatureGate.test.tsx
+PASS src/components/ui/table/TableStateView.test.tsx
+PASS src/components/devices/FirmwareUpdateBanner.test.tsx
+PASS src/api/quickview/quickViewApiClient.test.ts
+PASS src/api/logtag/__tests__/provisionLogging.test.ts
+PASS src/api/fusion/__tests__/useHubWifiConfigDroppedSession.test.tsx
+PASS src/hooks/useBillingGate.test.ts
+PASS src/utils/charts/downloadMarkSeries.test.ts
+PASS src/utils/normalizeTimeZoneId.test.ts
+PASS src/screens/account-settings/__tests__/BasicMfaCard.test.tsx
+PASS src/api/logtag/__tests__/checkBleConfigSupport.test.ts
+PASS src/app/(main)/onboarding/__tests__/instructions-web-serial-copy.test.tsx
+PASS src/components/onboarding/PermissionIssueCard.test.tsx
+PASS src/utils/charts/probeSerial.test.ts
+PASS src/components/devices/ReadingCommentsModal.test.tsx
+PASS src/screens/maps/editor/EditorToolbar.shapeTools.test.tsx
+PASS src/api/device-interaction/__tests__/interactionAuditApi.test.tsx
+PASS src/api/user/useUserDndSettings.test.tsx
+PASS src/utils/geocodedAddress.test.ts
+PASS infra/test/frontend-stack.test.ts
+PASS src/api/readings/useReadingComments.test.tsx
+PASS src/stores/__tests__/deviceWizardStore.test.ts
+PASS src/api/auth/useConfigureMfaBasic.test.ts
+PASS src/api/fusion/__tests__/wifiJoinPoll.test.ts
+PASS src/components/shipmentMap/utils/loggerActivity.test.ts
+PASS src/utils/charts/alarmLevelSeries.test.ts
+PASS src/utils/__tests__/insertNullGaps.test.ts
+PASS src/api/shipment-notifications/useShipmentNotificationsForUser.test.tsx
+PASS src/utils/registration.test.ts
+PASS src/api/attachments/useViewAttachment.test.ts
+PASS src/utils/charts/alarmLineSpike.test.ts
+PASS src/api/assets/useAssetNotificationsForUser.test.tsx
+PASS src/utils/deviceWizardStandard.test.ts
+PASS src/screens/maps/MapsOverviewScreen.assetCards.test.tsx
+PASS src/utils/channelProfileStatus.test.ts
+PASS src/utils/roleGrouping.test.ts
+PASS src/api/accounts/useNotificationTexts.test.tsx
+PASS src/screens/registration/RequestLinkScreen.test.tsx
+PASS src/api/shipments/useCreateShipmentDestinationArea.test.ts
+PASS src/utils/passwordRules.test.ts
+PASS src/utils/__tests__/siteFavicon.test.ts
+PASS src/components/DeviceCard/DeviceMapsAction.test.tsx
+PASS src/api/troubleshooting/index.test.tsx
+PASS src/components/areaZoneMap/areaZoneMapHtml.test.ts
+PASS src/utils/__tests__/buildOnboardingAssetRequest.test.ts
+PASS src/hooks/useNowTick.test.ts
+PASS src/components/EntityNotificationSubscriptionsSection/EntityNotificationSubscriptionsSection.test.tsx
+PASS src/components/devices/InspectStackPanel.test.tsx
+PASS src/screens/quickview/QuickViewActions.test.tsx
+PASS src/components/shipmentMap/utils/markerStyles.test.ts
+PASS src/api/events/useDeviceEventsState.test.tsx
+PASS src/components/layout/MainLayout.test.tsx
+PASS src/components/assetCreation/__tests__/HistoricalAttachChoice.test.tsx
+PASS src/api/device-config-profiles/useSetAccountDefaultConfigurationProfile.test.ts
+PASS src/utils/charts/channelTypeOrder.test.ts
+PASS src/components/assets/AssetNotesTab.test.tsx
+PASS src/utils/appliedChannelValues.test.ts
+PASS src/components/billing/CategoryCountInput.test.tsx
+PASS src/utils/__tests__/assetNameValidation.test.ts
+PASS src/app/(main)/(tabs)/areas.tree.test.tsx
+PASS src/utils/eventsWindow.test.ts
+PASS src/api/readings/useDeviceDisconnectedSlots.test.tsx
+PASS src/utils/__tests__/billingCategoryCounts.test.ts
+PASS src/utils/assignmentErrors.test.ts
+PASS src/app/(main)/onboarding/__tests__/still-setting-up.test.tsx
+PASS src/app/(main)/fusion/__tests__/_layout.test.tsx
+PASS src/api/auth/usePhoneChange.test.tsx
+PASS src/api/fusion/__tests__/useHubWifiConfigEnterpriseRetry.test.tsx
+PASS src/utils/charts/mapPopupChartOptions.test.ts
+PASS src/api/quickview/useQuickViewAuth.test.tsx
+PASS src/app/(main)/onboarding/__tests__/pair-logger-permissions.test.tsx
+PASS src/api/device-capabilities/useDeviceCapabilities.test.tsx
+PASS src/utils/ownUrlWrites.test.ts
+PASS src/stores/__tests__/useDashboardStore.assets.test.ts
+PASS src/api/accounts/useUpdateAccountFeatureSettings.test.tsx
+PASS src/components/layout/navItems.shipments.test.tsx
+PASS src/utils/charts/sessionLineCap.test.ts
+PASS src/api/devices/useDevices.test.ts
+PASS src/components/shipmentCreation/__tests__/ShipmentStopsField.test.tsx
+PASS src/api/logtag/__tests__/scanMatching.test.ts
+PASS src/components/devices/__tests__/ChannelStatistics.alarmHold.test.ts
+PASS src/components/upload/FileDropZone.test.tsx
+PASS src/types/auth.test.ts
+PASS src/stores/__tests__/deviceOnboardingStore.probeType.test.ts
+PASS src/components/DeviceCard/AllReadingsReportModal.test.tsx
+PASS src/api/shipments/useShipmentTimeSeries.test.tsx
+PASS src/components/calendar/calendarWideSizes.test.ts
+PASS src/utils/color/contrast.test.ts
+PASS src/utils/exportDateRange.test.ts
+PASS src/components/DeviceCard/ReportModals.subjectType.test.tsx
+PASS src/components/AssignmentChecklist.test.tsx
+PASS src/components/shipments/ShipmentReportMenu.test.tsx
+PASS src/api/devices/useDeviceConfigurations.test.tsx
+PASS src/api/maps/useCreateMap.test.tsx
+PASS src/components/shipments/shipmentPermissions.test.tsx
+PASS src/components/layout/navItems.drive.test.tsx
+PASS src/screens/VerifyEmailChangeScreen.test.tsx
+PASS src/utils/comparisonChannels.test.ts
+PASS src/api/device-interaction/__tests__/nfcTagParser.test.ts
+PASS src/utils/deviceBackTarget.test.ts
+PASS src/components/charts/HighchartsWebView.memo.test.tsx
+PASS src/utils/temperatureConversion.test.ts
+PASS src/components/ui/__tests__/InfoTooltip.test.tsx
+PASS src/screens/maps/components/MapOverviewCard.test.tsx
+PASS src/config/__tests__/debugLogsFlag.test.ts
+PASS src/components/DeviceSettings/__tests__/MeasurementsTab.section.test.tsx
+PASS src/utils/mapGeometry.test.ts
+PASS src/utils/deviceWizardSaveError.test.ts
+PASS src/components/shipmentMap/utils/geo.test.ts
+PASS src/config/charts/chartLocale.test.ts
+PASS src/api/fusion/__tests__/parseWifiScanResponse.test.ts
+PASS src/api/devices/useDeviceNotes.test.tsx
+PASS src/api/events/useChartAlarmEventsMulti.test.ts
+PASS src/api/devices/useDevicesByHub.test.ts
+PASS src/screens/passwordReset/ResetPasswordScreen.test.tsx
+PASS src/utils/onboarding/__tests__/bleLegRouting.credentialsReview.test.ts
+PASS src/stores/__tests__/deviceSettingsStore.externallyConfigured.test.ts
+PASS src/components/devices/GatewayConnectedSensorsPanel.test.tsx
+PASS src/hooks/usePlanFeatures.test.ts
+PASS src/api/auth/useSsoCallback.test.tsx
+PASS src/hooks/useDeviceEditability.test.tsx
+PASS src/components/EventsList/RecordInspectionModal.test.tsx
+PASS src/app/(main)/onboarding/__tests__/pair-logger-scan-error-message.test.ts
+PASS src/components/layout/navItems.support.test.ts
+PASS src/utils/lt5geoUploadInterval.test.ts
+PASS src/components/layout/ReadOnlyBanner.test.tsx
+PASS src/screens/maps/MapsOverviewScreen.offlineStartup.test.tsx
+PASS src/utils/roleDisplayLabels.test.ts
+PASS src/api/lookups/useSiteMetadata.refresh.test.tsx
+PASS src/api/shipment-notifications/useShipmentNotifications.test.tsx
+PASS src/api/assets/__tests__/useAssetChannelBinding.test.tsx
+PASS src/hooks/useShipmentAreaSelectors.test.ts
+PASS src/components/indicators/AlarmStateBadge.test.tsx
+PASS src/screens/maps/editor/deviceMapPinSeed.test.ts
+PASS src/api/logtag/__tests__/serviceSupport.test.ts
+PASS src/components/charts/ChartEmptyState.test.tsx
+PASS src/api/system-roles/useDeleteSystemRole.test.ts
+PASS src/app/(main)/fusion/hub/__tests__/hubGuid.test.tsx
+PASS src/api/shipments/useShipmentAreaOptions.test.ts
+PASS src/screens/excursion/__tests__/excursionFormatting.test.ts
+PASS src/utils/charts/setExtremesGate.test.ts
+PASS src/components/EventsList/EventFiltersModal.test.tsx
+PASS scripts/__tests__/ota-build-check.test.ts
+PASS src/api/auth/useSsoSlugInfo.test.tsx
+PASS src/stores/__tests__/deviceSettingsStore.expandedProbes.test.ts
+PASS src/app/(main)/onboarding/__tests__/ble-stepper-stages.test.tsx
+PASS src/screens/reports/components/CollapsibleSection.test.tsx
+PASS src/hooks/useKeepAwakeSafe.test.tsx
+PASS src/screens/registration/ThankYouScreen.test.tsx
+PASS src/api/locations/useLocations.test.tsx
+PASS src/components/ErrorBoundary.test.tsx
+PASS src/utils/deviceSettingsTransform.sharedTemperatureUnit.test.ts
+PASS src/api/shipment-notifications/useUpdateShipmentNotifications.test.tsx
+PASS src/api/device-config-profiles/useDeleteAccountDefaultConfigurationProfile.test.ts
+PASS src/components/DeviceSettings/__tests__/AssetLockedNotice.test.tsx
+PASS plugins/__tests__/withCimSenseLegacyBluetoothPermissions.test.js
+PASS src/api/shipments/useShipmentLtdFiles.test.tsx
+PASS src/components/onboarding/__tests__/RetryOnboardingButton.test.tsx
+PASS src/api/shipments/shipmentAccessErrors.test.ts
+PASS src/api/onboarding/useDeviceApSensorInfo.test.ts
+PASS src/api/device-notifications/useUpdateDeviceNotifications.test.ts
+PASS src/api/onboarding/__tests__/reportOnboardingOutcome.test.ts
+PASS src/stores/__tests__/deviceSettingsStore.rescaleAlarmDelays.test.ts
+PASS src/api/areas/useLocationDefaultDeviceProfiles.test.ts
+PASS src/utils/__tests__/shipmentStops.test.ts
+PASS src/hooks/useAccountMigrated.test.ts
+PASS src/app/__tests__/quick-view-guard.test.tsx
+PASS src/stores/__tests__/deviceSettingsStore.calibrationStartDate.test.ts
+PASS src/stores/__tests__/groupMemberSaveFlow.test.ts
+PASS src/api/assets/useAssetSummary.test.ts
+PASS src/hooks/useAssetStorageClassificationAvailable.test.ts
+PASS src/app/(main)/shipments/new/__tests__/stepGates.test.ts
+PASS src/app/(main)/shipments/new/__tests__/_layout.test.tsx
+PASS src/utils/__tests__/gatewayConnectivityStatus.test.ts
+PASS src/screens/quickview/QuickViewToggles.test.tsx
+PASS src/utils/charts/visibilityOnlyChange.test.ts
+PASS src/components/SortDropdown/SortDropdown.test.tsx
+PASS src/api/shipments/useShipmentLt5geoRates.test.ts
+PASS src/api/logtag/__tests__/readLoggerState.test.ts
+PASS src/api/attachments/useDeleteAttachment.test.ts
+PASS src/utils/deviceChannels.test.ts
+PASS src/api/device-config-profiles/useDeviceConfigurationProfileDevices.test.ts
+PASS src/components/InstallAppBadges/InstallAppBadges.test.tsx
+PASS src/stores/__tests__/deviceSettingsStore.seeds.test.ts
+PASS src/components/DeviceCard/DeviceMonitoredInBadge.test.tsx
+PASS src/api/system-roles/useUpdateSystemRole.test.ts
+PASS src/api/fusion/__tests__/fusionAdapterFaults.test.ts
+PASS src/components/DeviceSettings/__tests__/ConfigSettingDiffBadge.test.tsx
+PASS src/api/auth/ssoErrors.test.ts
+PASS src/components/onboarding/__tests__/IntentChooser.test.tsx
+PASS src/components/devices/__tests__/ChannelStatistics.lowDelay.test.ts
+PASS src/components/shipments/ShipmentEventsRangeControl.test.tsx
+PASS src/types/onboarding.test.ts
+PASS src/api/device-notifications/useDeviceNotifications.test.tsx
+PASS src/api/shipments/useShipmentDisconnectedSlots.test.tsx
+PASS src/components/shipments/shipmentDeviceBadges.test.ts
+PASS src/api/onboarding/__tests__/reportOnboardingDiagnostics.test.ts
+PASS src/hooks/useCardGrid.test.ts
+PASS src/utils/deviceName.test.ts
+PASS src/utils/onboarding/__tests__/calloutGeometry.test.ts
+PASS src/hooks/useOfferedPhoneChannels.test.ts
+PASS src/api/onboarding/__tests__/alreadyRegistered.test.ts
+PASS src/components/sharedLinks/__tests__/ShareLinkButton.test.tsx
+PASS modules/local-network/index.test.ts
+PASS src/hooks/useBoundDeviceDetails.test.ts
+PASS src/components/indicators/BatteryIndicator.test.tsx
+PASS src/app/__tests__/shared-access-route.test.tsx
+PASS src/utils/ltdFailureCopy.test.ts
+PASS src/utils/onboarding/__tests__/bleLegRouting.wifiPassword.test.ts
+PASS src/utils/charts/comparisonReadingsWindow.test.ts
+PASS src/api/assets/useAssetDisconnectedSlots.test.tsx
+PASS src/utils/assetChannelReadings.test.ts
+PASS src/hooks/useEditBlockedText.test.ts
+PASS src/utils/paidNotifications.test.ts
+PASS src/i18n/applyDbBundle.test.ts
+PASS src/components/LocationTreeMultiSelect/areasSidebarWidth.test.ts
+PASS src/components/shipments/ShipmentPdfPreview.test.tsx
+PASS src/app/(main)/monitoring-assets/new/__tests__/_layout.test.tsx
+PASS src/api/auth/loginLockoutStatus.test.ts
+PASS src/stores/__tests__/deviceOnboardingStore.noStorage.test.ts
+PASS src/api/billing/billingLockedResponse.test.ts
+PASS src/api/devices/useDeviceSummary.test.ts
+PASS src/hooks/useOfflineConfiguredSensorIds.test.ts
+PASS src/api/auth/useSettingsMfa.test.tsx
+PASS src/components/ConsentCheckboxRow/ConsentCheckboxRow.test.tsx
+PASS src/components/shipments/shipmentMembership.test.ts
+PASS src/api/devices/useScheduleFirmwareUpdate.test.tsx
+PASS src/api/device-config-profiles/useAccountDefaultConfigurationProfiles.test.ts
+PASS src/components/layout/Sidebar.comparisonExit.test.tsx
+PASS src/utils/onboardingJoinFailure.test.ts
+PASS src/utils/deviceSettingsHydration.test.ts
+PASS src/api/devices/applyWizardDeviceProfiles.test.ts
+PASS src/api/system-roles/useCreateSystemRole.test.ts
+PASS src/components/AqiQualityLabel/AqiQualityLabel.test.tsx
+PASS src/components/indicators/PowerIndicator.test.tsx
+PASS src/utils/erasedUser.test.ts
+PASS src/api/shipments/useShipmentDetail.test.ts
+PASS src/app/(main)/monitoring-assets/[assetId]/__tests__/asset-calendar-route.test.tsx
+PASS src/components/indicators/CriticalDeviceWarningBadge.test.tsx
+PASS src/utils/fileUpload.test.ts
+PASS src/api/shipments/useShipmentEvents.test.ts
+PASS src/api/events/useAcknowledgeEvent.test.tsx
+PASS src/components/TermsHtml/TermsHtml.test.tsx
+PASS src/utils/__tests__/onboardingErrorCopy.test.ts
+PASS src/api/team/useGetSystemRoles.test.tsx
+PASS src/components/deviceWizard/__tests__/WizardConfigNotice.test.tsx
+PASS src/api/shipment-notifications/useUpdateShipmentNotificationsForUser.test.tsx
+PASS src/api/lookups/useTranslationBundle.test.ts
+PASS src/api/onboarding/__tests__/deviceApCrypto.test.ts
+PASS src/stores/__tests__/deviceOnboardingStore.anotherDevice.test.ts
+PASS src/api/quickview/quickViewDenial.test.ts
+PASS src/components/indicators/FusionSensorSignalIcon.test.tsx
+PASS src/utils/__tests__/deviceCommLog.test.ts
+PASS src/api/assets/useUpdateAssetNotificationsForUser.test.tsx
+PASS src/app/(main)/onboarding/__tests__/fusion-welcome.test.tsx
+PASS src/screens/drive/DriveFeatureGate.test.tsx
+PASS src/app/(main)/reports/__tests__/reportDetailRoute.test.tsx
+PASS src/screens/account-settings/__tests__/SharedSettingsScopeNotice.test.tsx
+PASS src/utils/__tests__/assetDateOnly.test.ts
+PASS src/components/SuccessModal/SuccessModal.test.tsx
+PASS src/api/quickview/quickViewUploadError.test.ts
+PASS src/components/Checkbox/checkboxHtml.test.ts
+PASS src/components/TestNotificationModal/__tests__/TestNotificationModal.test.tsx
+PASS src/components/shipments/shipmentAreaTree.test.ts
+PASS src/components/fusion/__tests__/HubWifiNetworkList.test.tsx
+PASS src/hooks/useAssetsBoundDeviceStatuses.test.ts
+PASS src/components/maps/canvasPointerPoint.test.ts
+PASS src/hooks/useShipmentAreaName.test.ts
+PASS src/utils/distributorVisibility.test.ts
+PASS src/components/devices/ProbeCalibrationSummary.test.tsx
+PASS src/api/team/useMonitoringType.test.tsx
+PASS src/utils/comparisonSubjectIds.test.ts
+PASS src/components/devices/__tests__/ChannelStatistics.fixedAlarm.test.ts
+PASS src/components/onboarding/claim/ClaimSerialForm.counter.test.tsx
+PASS src/api/onboarding/useDeviceApWifi.test.ts
+PASS src/api/onboarding/isResumeAlreadyConsumedError.test.ts
+PASS src/utils/__tests__/registration.test.ts
+PASS src/components/deviceWizard/__tests__/useWizardStepContext.test.ts
+PASS src/api/onboarding/usePollNewDevice.test.ts
+PASS src/api/onboarding/eliot/withEcdhRetry.test.ts
+PASS src/components/layout/TeamChangedNotice.test.tsx
+PASS src/utils/profileCreateValidation.test.ts
+PASS src/api/onboarding/submitHooks.responseValidation.test.ts
+PASS src/app/(main)/shipments/__tests__/compare-route.test.tsx
+PASS src/components/deviceWizard/__tests__/DeviceWizardStepper.test.tsx
+PASS src/screens/shipments/ShipmentsMapView.test.tsx
+PASS src/components/signatures/SignatureHistoryList.test.tsx
+PASS src/utils/supportSessionReturnUrl.test.ts
+PASS src/utils/__tests__/genericProfileFields.test.ts
+PASS src/utils/charts/prestartRanges.test.ts
+PASS src/api/auth/useRegulatedReauthentication.test.ts
+PASS src/api/assets/__tests__/useAssetAlarms.test.tsx
+PASS src/api/devices/applyWizardDeviceSettings.test.ts
+PASS src/api/assets/__tests__/normalizeAsset.test.ts
+PASS src/components/shipmentMap/useMapTileConfig.test.ts
+PASS src/utils/probeLabel.test.ts
+PASS src/api/user/useChangePassword.test.ts
+PASS src/components/assets/assetChannelLabel.test.ts
+PASS src/components/shipments/shipmentDuration.test.ts
+PASS src/api/planHistoryLimitError.test.ts
+PASS src/utils/deviceFirstPayload.test.ts
+PASS src/utils/onboarding/__tests__/bleLegRouting.anotherDevice.test.ts
+PASS src/utils/workingPeriodOverlap.test.ts
+PASS src/app/(main)/devices/wizard/__tests__/_layout.test.tsx
+PASS src/utils/__tests__/fusionGatewayVariant.test.ts
+PASS src/screens/login/AccountLockedScreen.test.tsx
+PASS src/api/events/eventsLimit.test.ts (7.14 s)
+PASS src/api/onboarding/__tests__/parseSecurity.test.ts
+PASS src/utils/mapDeviceIcons.test.tsx
+PASS src/app/(main)/onboarding/__tests__/still-setting-up-claim.test.tsx
+PASS src/utils/__tests__/deviceHasNotificationRules.test.ts
+PASS src/app/(main)/onboarding/__tests__/serial-entry.test.tsx
+PASS src/app/(main)/troubleshooting/__tests__/index.permissionGate.test.tsx
+PASS src/utils/onboardingValidation.test.ts
+PASS src/components/DeviceSettings/__tests__/DeviceSettingsTabBar.test.tsx
+PASS src/stores/__tests__/shipmentWizardStore.test.ts
+PASS src/components/onboarding/KeyboardSafeForm.test.tsx
+PASS src/components/indicators/CloudSyncIndicator.test.tsx
+PASS src/utils/onboarding/__tests__/deviceBrands.test.ts
+PASS src/utils/__tests__/preloadOnboardingAssets.test.ts
+PASS src/components/Attachments/AttachmentViewer.imageError.test.tsx
+PASS src/api/notifications/notificationLogRange.test.ts
+PASS src/api/shipments/useLt5geoUploadIntervals.test.ts
+PASS src/hooks/useCanResubscribe.test.ts
+PASS src/api/onboarding/__tests__/elwifi-imagery.test.ts
+PASS src/stores/__tests__/ownBleAttemptsStore.test.ts
+PASS src/i18n/productTerms.wiring.test.ts
+PASS src/utils/areaRestriction.test.ts
+PASS src/stores/assetChartPrefsStore.test.ts
+PASS src/components/onboarding/LabeledField.test.tsx
+PASS src/app/(main)/onboarding/__tests__/configure.test.ts
+PASS src/components/shipmentCreation/__tests__/AreaZoneViewDialog.test.tsx
+PASS src/components/charts/HighchartsWebView.sharedTooltipHook.test.ts
+PASS src/utils/parseTimeOfDay.test.ts
+PASS plugins/__tests__/withCimSenseNfcUsesFeature.test.js
+PASS src/app/(main)/onboarding/__tests__/pair-logger-subtitle.test.tsx (5.07 s)
+PASS src/api/events/useChartFaultEventsMulti.test.ts
+PASS src/components/assets/assetChartSeries.highcharts.test.ts
+PASS src/i18n/mapEditorShapeLabels.test.ts
+PASS src/api/auth/rememberedSsoPartner.test.ts
+PASS src/api/shared-links/sharedLinkAccessCode.test.ts
+PASS src/api/device-interaction/__tests__/nfcAvailability.test.ts
+PASS src/components/Attachments/viewableTypes.test.ts
+PASS src/api/lookups/useSiteMetadata.test.ts
+PASS src/components/indicators/CellularSignalIcon.test.tsx
+PASS src/stores/__tests__/deviceOnboardingStore.setupResolved.test.ts
+PASS src/stores/useSession.impersonation.test.ts (9.846 s)
+PASS src/app/__tests__/login-layout.test.tsx
+PASS src/utils/monitoredIn.test.ts
+PASS src/app/__tests__/shared-route.test.tsx
+PASS src/api/devices/useDeviceConfiguration.test.ts
+PASS src/components/layout/BottomNav.test.tsx
+PASS src/utils/deviceWizardNav.test.ts
+PASS src/components/devices/__tests__/ChannelStatistics.externallyConfigured.test.ts (81.237 s)
+PASS src/screens/team/featureSettingsValidation.test.ts (9.766 s)
+PASS src/stores/__tests__/assetWizardExcursionStore.test.ts (11.282 s)
+PASS src/utils/charts/shortRecentDataRange.test.ts
+PASS src/components/shipmentCreation/__tests__/ShipmentWizardStepper.test.tsx (20.639 s)
+PASS src/hooks/useInactivityScroll.test.ts
+PASS src/api/onboarding/__tests__/isNotOnTeamError.test.ts (5.365 s)
+PASS src/components/onboarding/CachedImage.test.tsx (7.616 s)
+PASS src/api/auth/usePreregister.test.ts
+PASS src/utils/testLocale.test.ts
+PASS src/components/ui/__tests__/StatusPill.test.tsx
+PASS src/components/devices/__tests__/ChannelStatistics.probeDisconnected.test.ts
+PASS src/usecase/dashboardViewDefault.test.ts
+PASS src/stores/useSession.auth.test.ts
+PASS src/hooks/useLiveNow.test.tsx
+PASS src/stores/useCounter.test.ts
+PASS src/api/assets/__tests__/isAssetUnassigned.test.ts
+PASS src/utils/onboarding/__tests__/describeRegisterError.test.ts
+PASS src/utils/deviceIdentity.test.ts
+PASS src/api/devices/deviceTimezoneChangeConflict.test.ts
+PASS src/components/__tests__/DateTimePickerPopover.test.tsx
+PASS src/api/uploads/useTeamLtdUploads.test.ts
+PASS src/screens/quickview/quickViewFeatureLabel.test.ts
+PASS src/api/lookups/useEnabledLanguages.test.ts
+PASS src/utils/configurationSource.test.ts
+PASS src/components/AboutModal/AboutModal.test.tsx
+PASS src/utils/__tests__/deviceFactoryReset.test.ts
+PASS src/api/billing/billingStatusHeader.test.ts
+PASS src/components/DeviceSettings/__tests__/DocumentationTab.test.tsx
+PASS src/components/shipmentMap/tileConfig.test.ts
+PASS src/api/auth/useViewLatestTerms.test.ts
+PASS src/utils/dateTimeUtils.calendarMonthWindow.test.ts
+PASS src/api/lookups/useChannelTypes.test.ts
+PASS src/stores/pendingLandingRedirectStore.test.ts
+PASS src/components/DeviceSettings/__tests__/CalibrationStatusChip.test.tsx
+PASS src/utils/systemPathRedirect.test.ts
+PASS src/api/accounts/__tests__/useRefreshPlanDataOnOpen.test.tsx
+PASS src/api/auth/retryAfter.test.ts
+PASS src/stores/__tests__/inactivitySuspendStore.test.ts
+PASS src/components/charts/ChartLineSwatch.test.tsx
+PASS src/utils/charts/plottedReadingPointCount.test.ts
+PASS src/lib/zod.test.ts
+PASS src/types/components/__tests__/DeviceSettings.test.ts
+PASS src/utils/__tests__/formatDuration.test.ts
+PASS src/types/components/DeviceSettings.test.ts
+PASS src/utils/withoutInspectSubject.test.ts
+PASS src/api/readings/previousWalkData.test.ts
+PASS src/api/lookups/useTransmissionPeriods.test.ts
+PASS src/components/KeyboardSafeModal.test.tsx
+PASS src/utils/formatMinorCurrency.test.ts
+PASS src/hooks/useNarrowViewport.test.ts
+PASS src/utils/monitoringType.test.ts
+PASS src/utils/wifiNetworkList.test.ts
+PASS src/api/auth/registrationPaymentTarget.test.ts
+PASS src/utils/wifiTooltip.test.ts
+PASS src/utils/insertNullGapsAtLocalCadence.test.ts
+PASS src/api/lookups/useSampleRates.test.ts
+PASS src/utils/eventCatalogTranslations.test.ts
+PASS src/lib/stripe/appearance.test.ts
+PASS src/utils/deviceOperationalStatus.test.ts
+PASS src/components/icons/index.test.ts
+PASS src/api/auth/useGetRegistrationDraft.test.ts
+PASS src/stores/__tests__/areasSidebarWidthStore.test.ts
+PASS src/app/__tests__/html-shell.test.tsx
+PASS src/utils/formatElapsedHours.test.ts
+PASS src/components/indicators/CalibrationStatusIcon.test.tsx
+PASS src/components/calendar/useCalendarShortTime.test.ts
+PASS src/utils/charts/dashStylePattern.test.ts
+PASS src/api/lookups/useTimezones.test.ts
+PASS src/components/AccountDefaultBadge/AccountDefaultBadge.test.tsx
+PASS src/utils/impossibleReading.test.ts
+PASS src/lib/cspQrScanner.test.ts
+PASS src/screens/troubleshooting/useOpenSourceEvent.test.ts
+PASS src/utils/assetChannelSettingsHref.test.ts
+PASS src/utils/personInitials.test.ts
+PASS src/components/SharedProfileBadge/SharedProfileBadge.test.tsx
+PASS src/utils/automaticReporting.test.ts
+PASS src/api/accounts/sharedLinksPageSize.test.ts
+PASS src/screens/dashboard/Dashboard.test.tsx (8.303 s)
+PASS src/components/Header/Header.test.tsx
+PASS src/api/haxo/discovery.test.ts
+PASS src/screens/haxo/NearbyLoggersEntry.test.tsx
+PASS src/api/haxo/versionProtocol.test.ts
+PASS src/api/haxo/HaxoBleClient.test.ts
+
+Summary of all failing tests
+FAIL src/components/DeviceCard/DeviceCard.test.tsx (12.272 s)
+  ● DeviceCard › probe calibration on the Summary tab › shows the expiry date beside the probe when calibration is on and still valid
+
+    Unable to find an element with text: Expires 07/24/2099
+
+    [36m<View[39m
+      [33mtestID[39m=[32m"device-card-42"[39m
+    [36m>[39m
+      [36m<View>[39m
+        [36m<View[39m
+          [33mtestID[39m=[32m"device-card-header-42"[39m
+        [36m>[39m
+          [36m<View[39m
+            [33mtestID[39m=[32m"device-card-header-lead-42"[39m
+          [36m>[39m
+            [36m<View[39m
+              [33maccessible[39m=[32m{true}[39m
+              [33mtestID[39m=[32m"device-select-42"[39m
+            [36m>[39m
+              [36m<View />[39m
+            [36m</View>[39m
+            [36m<View[39m
+              [33maccessibilityLabel[39m=[32m"Add to Favourites"[39m
+              [33maccessibilityRole[39m=[32m"button"[39m
+              [33maccessible[39m=[32m{true}[39m
+              [33mtestID[39m=[32m"device-favorite-42"[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mStar[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View[39m
+              [33mtestID[39m=[32m"device-card-header-title-42"[39m
+            [36m>[39m
+              [36m<View[39m
+                [33maccessibilityLabel[39m=[32m"Test Device"[39m
+                [33maccessible[39m=[32m{true}[39m
+                [33mtestID[39m=[32m"device-open-details-42"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mTest Device[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mArrowRight[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View>[39m
+                [36m<View[39m
+                  [33maccessibilityHint[39m=[32m"Warehouse"[39m
+                  [33maccessibilityLabel[39m=[32m"Show device area"[39m
+                  [33maccessibilityRole[39m=[32m"button"[39m
+                  [33maccessibilityState[39m=[32m{
+                    {
+                      "disabled": false,
+                    }
+                  }[39m
+                  [33maccessible[39m=[32m{true}[39m
+                [36m>[39m
+                  [36m<Text>[39m
+                    [0mWarehouse[0m
+                  [36m</Text>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+          [36m<View>[39m
+            [36m<View[39m
+              [33maccessibilityLabel[39m=[32m"Battery: full"[39m
+              [33maccessibilityRole[39m=[32m"image"[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mBatteryFull[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View[39m
+              [33maccessibilityHint[39m=[32m"WiFi: Excellent signal"[39m
+              [33maccessibilityLabel[39m=[32m"More information"[39m
+              [33maccessibilityRole[39m=[32m"button"[39m
+              [33maccessibilityState[39m=[32m{
+                {
+                  "disabled": false,
+                }
+              }[39m
+              [33maccessible[39m=[32m{true}[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mWifiFull[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+        [36m<Text>[39m
+          [0mAA:BB:CC:DD:EE:FF[0m
+          [0m | Latest @ 01/01/26, 01:00:00 PM[0m
+        [36m</Text>[39m
+      [36m</View>[39m
+      [36m<View>[39m
+        [36m<View>[39m
+          [36m<View[39m
+            [33maccessible[39m=[32m{true}[39m
+          [36m>[39m
+            [36m<Text>[39m
+              [0mChart[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+          [36m<View[39m
+            [33maccessible[39m=[32m{true}[39m
+          [36m>[39m
+            [36m<Text>[39m
+              [0mEvents[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+          [36m<View[39m
+            [33maccessible[39m=[32m{true}[39m
+          [36m>[39m
+            [36m<Text>[39m
+              [0mSummary[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+        [36m<View>[39m
+          [36m<Text[39m
+            [33mtestID[39m=[32m"device-audit-check-action-42"[39m
+          [36m>[39m
+            [0mAuditCheckAction[0m
+          [36m</Text>[39m
+          [36m<Text[39m
+            [33mtestID[39m=[32m"device-maps-action-42"[39m
+          [36m>[39m
+            [0mDeviceMapsAction[0m
+          [36m</Text>[39m
+          [36m<View>[39m
+            [36m<View[39m
+              [33maccessibilityLabel[39m=[32m"Reports and Exports"[39m
+              [33maccessibilityRole[39m=[32m"button"[39m
+              [33maccessible[39m=[32m{true}[39m
+              [33mtestID[39m=[32m"device-reports-menu-42"[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mFiles[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+      [36m</View>[39m
+      [36m<View>[39m
+        [36m<RCTScrollView>[39m
+          [36m<View>[39m
+            [36m<View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-type"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mType[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mEL-WiFi-TH[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-macAddress"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mMAC Address[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mAA:BB:CC:DD:EE:FF[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-serialNumber"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mSerial Number[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mN/A[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-area"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mArea[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mWarehouse[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-connectionStatus"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mStatus[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mLogging[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-networkName"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mNetwork Name[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mTestNet[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-wifiSignal"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mWiFi Signal[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mSignal Level -45 (Poor)[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-position"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mPosition[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mNo position available[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-power"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mPower[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mBattery[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-sampleRate"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mRecording Interval[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m1 minute[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-transmissionPeriod"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mTransmission Interval[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m5 minutes[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-readingsTaken"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mNo. of Readings Taken[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m1[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-alarmsTriggered"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mNo. of Alarms Triggered[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m0[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-auditChecks"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAudit Checks[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mEnabled[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-auditEventsRecorded"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mNo. of Audit Events Recorded[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m0[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-lastCommunication"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mLast Communication[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mN/A[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-firmwareVersion"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mFirmware Version[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m1.0.0[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-dateSetUp"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mDate Set Up[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m01/01/2026[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-configurationProfile"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mConfiguration Profile[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mCustom settings[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<View>[39m
+                [36m<View>[39m
+                  [36m<View>[39m
+                    [36m<Text>[39m
+                      [0mBellRing[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+                [36m<View>[39m
+                  [36m<Text>[39m
+                    [0mTemperature[0m
+                  [36m</Text>[39m
+                  [36m<Text>[39m
+                    [0mProbe 1[0m
+                    [0m ([0m
+                    [0mF[0m
+                    [0m)[0m
+                  [36m</Text>[39m
+                  [36m<Text[39m
+                    [33mtestID[39m=[32m"probe-serial-42-7-1"[39m
+                  [36m>[39m
+                    [0mSerial: 00EB2600[0m
+                  [36m</Text>[39m
+                  [36m<View[39m
+                    [33mtestID[39m=[32m"probe-calibration-42-7-1"[39m
+                  [36m>[39m
+                    [36m<Text>[39m
+                      [0mCalibration[0m
+                    [36m</Text>[39m
+                    [36m<Text>[39m
+                      [0mExpires 07/25/2099[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-currentReading"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mCurrent Reading[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m22.5F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-minimum"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mMinimum[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m22.0F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-maximum"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mMaximum[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m22.0F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-average"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAverage[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m22.0F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-standardDeviation"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mStandard Deviation[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m0.0F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-lowAlarm"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mLow Alarm[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mDisabled[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-highAlarm"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mHigh Alarm[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mDisabled[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-alarmDelay"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAlarm Delay[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m1 minute[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-alarmHold"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAlarm Hold[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mYes[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</RCTScrollView>[39m
+      [36m</View>[39m
+    [36m</View>[39m
+
+      817 |       const block = screen.getByTestId(`probe-calibration-${TEST_DEVICE_ID}-7-1`);
+      818 |       expect(within(block).getByText('Calibration')).toBeTruthy();
+    > 819 |       expect(within(block).getByText('Expires 07/24/2099')).toBeTruthy();
+          |                            ^
+      820 |       expect(screen.queryByTestId(`probe-calibration-${TEST_DEVICE_ID}-7-1-warning`)).toBeNull();
+      821 |     });
+      822 |
+
+      at Object.getByText (src/components/DeviceCard/DeviceCard.test.tsx:819:28)
+
+  ● DeviceCard › probe calibration on the Summary tab › uses the asset view wording for an expired probe
+
+    Unable to find an element with text: Expires 07/24/2025
+
+    [36m<View[39m
+      [33mtestID[39m=[32m"device-card-42"[39m
+    [36m>[39m
+      [36m<View>[39m
+        [36m<View[39m
+          [33mtestID[39m=[32m"device-card-header-42"[39m
+        [36m>[39m
+          [36m<View[39m
+            [33mtestID[39m=[32m"device-card-header-lead-42"[39m
+          [36m>[39m
+            [36m<View[39m
+              [33maccessible[39m=[32m{true}[39m
+              [33mtestID[39m=[32m"device-select-42"[39m
+            [36m>[39m
+              [36m<View />[39m
+            [36m</View>[39m
+            [36m<View[39m
+              [33maccessibilityLabel[39m=[32m"Add to Favourites"[39m
+              [33maccessibilityRole[39m=[32m"button"[39m
+              [33maccessible[39m=[32m{true}[39m
+              [33mtestID[39m=[32m"device-favorite-42"[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mStar[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View[39m
+              [33mtestID[39m=[32m"device-card-header-title-42"[39m
+            [36m>[39m
+              [36m<View[39m
+                [33maccessibilityLabel[39m=[32m"Test Device"[39m
+                [33maccessible[39m=[32m{true}[39m
+                [33mtestID[39m=[32m"device-open-details-42"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mTest Device[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mArrowRight[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View>[39m
+                [36m<View[39m
+                  [33maccessibilityHint[39m=[32m"Warehouse"[39m
+                  [33maccessibilityLabel[39m=[32m"Show device area"[39m
+                  [33maccessibilityRole[39m=[32m"button"[39m
+                  [33maccessibilityState[39m=[32m{
+                    {
+                      "disabled": false,
+                    }
+                  }[39m
+                  [33maccessible[39m=[32m{true}[39m
+                [36m>[39m
+                  [36m<Text>[39m
+                    [0mWarehouse[0m
+                  [36m</Text>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+          [36m<View>[39m
+            [36m<View[39m
+              [33maccessibilityLabel[39m=[32m"Battery: full"[39m
+              [33maccessibilityRole[39m=[32m"image"[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mBatteryFull[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View[39m
+              [33maccessibilityHint[39m=[32m"Calibration overdue"[39m
+              [33maccessibilityLabel[39m=[32m"More information"[39m
+              [33maccessibilityRole[39m=[32m"button"[39m
+              [33maccessibilityState[39m=[32m{
+                {
+                  "disabled": false,
+                }
+              }[39m
+              [33maccessible[39m=[32m{true}[39m
+            [36m>[39m
+              [36m<View[39m
+                [33maccessibilityLabel[39m=[32m"Calibration overdue"[39m
+                [33maccessibilityRole[39m=[32m"image"[39m
+                [33mtestID[39m=[32m"calibration-status-icon-overdue"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mTriangleAlert[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mCAL[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+            [36m<View[39m
+              [33maccessibilityHint[39m=[32m"WiFi: Excellent signal"[39m
+              [33maccessibilityLabel[39m=[32m"More information"[39m
+              [33maccessibilityRole[39m=[32m"button"[39m
+              [33maccessibilityState[39m=[32m{
+                {
+                  "disabled": false,
+                }
+              }[39m
+              [33maccessible[39m=[32m{true}[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mWifiFull[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+        [36m<Text>[39m
+          [0mAA:BB:CC:DD:EE:FF[0m
+          [0m | Latest @ 01/01/26, 01:00:00 PM[0m
+        [36m</Text>[39m
+      [36m</View>[39m
+      [36m<View>[39m
+        [36m<View>[39m
+          [36m<View[39m
+            [33maccessible[39m=[32m{true}[39m
+          [36m>[39m
+            [36m<Text>[39m
+              [0mChart[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+          [36m<View[39m
+            [33maccessible[39m=[32m{true}[39m
+          [36m>[39m
+            [36m<Text>[39m
+              [0mEvents[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+          [36m<View[39m
+            [33maccessible[39m=[32m{true}[39m
+          [36m>[39m
+            [36m<Text>[39m
+              [0mSummary[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+        [36m<View>[39m
+          [36m<Text[39m
+            [33mtestID[39m=[32m"device-audit-check-action-42"[39m
+          [36m>[39m
+            [0mAuditCheckAction[0m
+          [36m</Text>[39m
+          [36m<Text[39m
+            [33mtestID[39m=[32m"device-maps-action-42"[39m
+          [36m>[39m
+            [0mDeviceMapsAction[0m
+          [36m</Text>[39m
+          [36m<View>[39m
+            [36m<View[39m
+              [33maccessibilityLabel[39m=[32m"Reports and Exports"[39m
+              [33maccessibilityRole[39m=[32m"button"[39m
+              [33maccessible[39m=[32m{true}[39m
+              [33mtestID[39m=[32m"device-reports-menu-42"[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mFiles[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+      [36m</View>[39m
+      [36m<View>[39m
+        [36m<RCTScrollView>[39m
+          [36m<View>[39m
+            [36m<View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-type"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mType[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mEL-WiFi-TH[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-macAddress"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mMAC Address[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mAA:BB:CC:DD:EE:FF[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-serialNumber"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mSerial Number[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mN/A[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-area"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mArea[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mWarehouse[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-connectionStatus"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mStatus[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mLogging[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-networkName"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mNetwork Name[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mTestNet[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-wifiSignal"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mWiFi Signal[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mSignal Level -45 (Poor)[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-position"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mPosition[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mNo position available[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-power"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mPower[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mBattery[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-sampleRate"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mRecording Interval[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m1 minute[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-transmissionPeriod"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mTransmission Interval[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m5 minutes[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-readingsTaken"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mNo. of Readings Taken[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m1[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-alarmsTriggered"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mNo. of Alarms Triggered[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m0[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-auditChecks"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAudit Checks[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mEnabled[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-auditEventsRecorded"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mNo. of Audit Events Recorded[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m0[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-lastCommunication"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mLast Communication[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mN/A[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-firmwareVersion"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mFirmware Version[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m1.0.0[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-dateSetUp"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mDate Set Up[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m01/01/2026[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"summary-row-configurationProfile"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mConfiguration Profile[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mCustom settings[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<View>[39m
+                [36m<View>[39m
+                  [36m<View>[39m
+                    [36m<Text>[39m
+                      [0mBellRing[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+                [36m<View>[39m
+                  [36m<Text>[39m
+                    [0mTemperature[0m
+                  [36m</Text>[39m
+                  [36m<Text>[39m
+                    [0mProbe 1[0m
+                    [0m ([0m
+                    [0mF[0m
+                    [0m)[0m
+                  [36m</Text>[39m
+                  [36m<Text[39m
+                    [33mtestID[39m=[32m"probe-serial-42-7-1"[39m
+                  [36m>[39m
+                    [0mSerial: 00EB2600[0m
+                  [36m</Text>[39m
+                  [36m<View[39m
+                    [33mtestID[39m=[32m"probe-calibration-42-7-1"[39m
+                  [36m>[39m
+                    [36m<Text>[39m
+                      [0mCalibration[0m
+                    [36m</Text>[39m
+                    [36m<Text>[39m
+                      [0mExpires 07/25/2025[0m
+                    [36m</Text>[39m
+                    [36m<Text[39m
+                      [33mtestID[39m=[32m"probe-calibration-42-7-1-warning"[39m
+                    [36m>[39m
+                      [0mCalibration overdue[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-currentReading"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mCurrent Reading[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m22.5F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-minimum"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mMinimum[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m22.0F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-maximum"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mMaximum[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m22.0F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-average"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAverage[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m22.0F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-standardDeviation"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mStandard Deviation[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m0.0F[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-lowAlarm"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mLow Alarm[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mDisabled[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-highAlarm"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mHigh Alarm[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mDisabled[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-alarmDelay"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAlarm Delay[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0m1 minute[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+              [36m<View[39m
+                [33mtestID[39m=[32m"channel-stat-42-1-alarmHold"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAlarm Hold[0m
+                [36m</Text>[39m
+                [36m<Text>[39m
+                  [0mYes[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</RCTScrollView>[39m
+      [36m</View>[39m
+    [36m</View>[39m
+
+      881 |       openSummary();
+      882 |
+    > 883 |       expect(within(screen.getByTestId(`probe-calibration-${TEST_DEVICE_ID}-7-1`)).getByText('Expires 07/24/2025')).toBeTruthy();
+          |                                                                                    ^
+      884 |       expect(screen.getByTestId(`probe-calibration-${TEST_DEVICE_ID}-7-1-warning`))
+      885 |         .toHaveTextContent('Calibration overdue');
+      886 |     });
+
+      at Object.getByText (src/components/DeviceCard/DeviceCard.test.tsx:883:84)
+
+FAIL src/components/DeviceSettings/__tests__/CalibrationTab.test.tsx
+  ● CalibrationTab › user date format (LCLT-1715) › renders the editable due-date picker label in the user's dateFormat, day-first
+
+    Unable to find an element with text: 15/03/2026
+
+    [36m<View>[39m
+      [36m<View>[39m
+        [36m<View>[39m
+          [36m<View>[39m
+            [36m<Text>[39m
+              [0mCalibration[0m
+            [36m</Text>[39m
+            [36m<View[39m
+              [33mtestID[39m=[32m"device-calibration-enabled-badge"[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mEnabled[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+          [36m<View>[39m
+            [36m<RCTSwitch[39m
+              [33maccessibilityRole[39m=[32m"switch"[39m
+              [33mvalue[39m=[32m{true}[39m
+            [36m/>[39m
+            [36m<Text>[39m
+              [0mCalibration Is Active[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+        [36m<Text>[39m
+          [0mLogger calibration applies to the device itself; probe calibration applies to an attached probe, shown with its serial number.[0m
+        [36m</Text>[39m
+        [36m<View>[39m
+          [36m<Text>[39m
+            [0mDocumentation Link[0m
+          [36m</Text>[39m
+          [36m<View[39m
+            [33maccessibilityState[39m=[32m{
+              {
+                "disabled": false,
+              }
+            }[39m
+            [33maccessible[39m=[32m{true}[39m
+            [33mtestID[39m=[32m"device-calibration-doc-link-add"[39m
+          [36m>[39m
+            [36m<Text>[39m
+              [0mAdd documentation link[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+        [36m<View>[39m
+          [36m<View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mCalibration[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mCalibration date[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mDue[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+          [36m<View>[39m
+            [36m<View>[39m
+              [36m<View>[39m
+                [36m<Text[39m
+                  [33maccessibilityLabel[39m=[32m"Probe 1"[39m
+                [36m>[39m
+                  [0mProbe 1[0m
+                [36m</Text>[39m
+                [36m<View>[39m
+                  [36m<View[39m
+                    [33mtestID[39m=[32m"calibration-status-chip-1"[39m
+                  [36m>[39m
+                    [36m<Text>[39m
+                      [0mNot Calibrated[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+              [36m<View>[39m
+                [36m<View>[39m
+                  [36m<View[39m
+                    [33maccessibilityState[39m=[32m{
+                      {
+                        "disabled": false,
+                      }
+                    }[39m
+                    [33maccessible[39m=[32m{true}[39m
+                    [33mtestID[39m=[32m"calibration-start-date-1"[39m
+                  [36m>[39m
+                    [36m<Text>[39m
+                      [0mNot set[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+              [36m<View>[39m
+                [36m<View>[39m
+                  [36m<View[39m
+                    [33maccessibilityState[39m=[32m{
+                      {
+                        "disabled": false,
+                      }
+                    }[39m
+                    [33maccessible[39m=[32m{true}[39m
+                    [33mtestID[39m=[32m"calibration-date-picker-1"[39m
+                  [36m>[39m
+                    [36m<Text>[39m
+                      [0m16/03/2026[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                  [36m<View[39m
+                    [33maccessible[39m=[32m{true}[39m
+                    [33mtestID[39m=[32m"calibration-date-clear-1"[39m
+                  [36m>[39m
+                    [36m<Text>[39m
+                      [0mClear[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mProbe calibration[0m
+                [0m · SN1[0m
+              [36m</Text>[39m
+              [36m<View[39m
+                [33maccessibilityState[39m=[32m{
+                  {
+                    "disabled": false,
+                  }
+                }[39m
+                [33maccessible[39m=[32m{true}[39m
+                [33mtestID[39m=[32m"calibration-doc-link-1-add"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAdd documentation link[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+      [36m</View>[39m
+    [36m</View>[39m
+
+      513 |       render(<CalibrationTab deviceId="1" deviceDetail={logTagDetail} disabled={false} />);
+      514 |
+    > 515 |       expect(screen.getByText('15/03/2026')).toBeTruthy();
+          |                     ^
+      516 |       expect(screen.queryByText('03/15/2026')).toBeNull();
+      517 |     });
+      518 |
+
+      at Object.getByText (src/components/DeviceSettings/__tests__/CalibrationTab.test.tsx:515:21)
+
+  ● CalibrationTab › user date format (LCLT-1715) › renders the read-only due-date text in the user's dateFormat, day-first
+
+    Unable to find an element with text: 15/03/2026
+
+    [36m<View>[39m
+      [36m<View>[39m
+        [36m<View>[39m
+          [36m<View>[39m
+            [36m<Text>[39m
+              [0mCalibration[0m
+            [36m</Text>[39m
+            [36m<View[39m
+              [33mtestID[39m=[32m"device-calibration-enabled-badge"[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mEnabled[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+          [36m<View>[39m
+            [36m<RCTSwitch[39m
+              [33maccessibilityRole[39m=[32m"switch"[39m
+              [33mvalue[39m=[32m{true}[39m
+            [36m/>[39m
+            [36m<Text>[39m
+              [0mCalibration Is Active[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+        [36m<Text>[39m
+          [0mLogger calibration applies to the device itself; probe calibration applies to an attached probe, shown with its serial number.[0m
+        [36m</Text>[39m
+        [36m<View>[39m
+          [36m<Text>[39m
+            [0mDocumentation Link[0m
+          [36m</Text>[39m
+          [36m<View[39m
+            [33maccessibilityState[39m=[32m{
+              {
+                "disabled": true,
+              }
+            }[39m
+            [33maccessible[39m=[32m{true}[39m
+            [33mtestID[39m=[32m"device-calibration-doc-link-add"[39m
+          [36m>[39m
+            [36m<Text>[39m
+              [0mAdd documentation link[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+        [36m<View>[39m
+          [36m<View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mCalibration[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mCalibration date[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mDue[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+          [36m<View>[39m
+            [36m<View>[39m
+              [36m<View>[39m
+                [36m<Text[39m
+                  [33maccessibilityLabel[39m=[32m"Probe 1"[39m
+                [36m>[39m
+                  [0mProbe 1[0m
+                [36m</Text>[39m
+                [36m<View>[39m
+                  [36m<View[39m
+                    [33mtestID[39m=[32m"calibration-status-chip-1"[39m
+                  [36m>[39m
+                    [36m<Text>[39m
+                      [0mNot Calibrated[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+              [36m<View>[39m
+                [36m<View[39m
+                  [33maccessibilityState[39m=[32m{
+                    {
+                      "disabled": true,
+                    }
+                  }[39m
+                  [33mtestID[39m=[32m"calibration-start-date-1"[39m
+                [36m>[39m
+                  [36m<Text>[39m
+                    [0mNot set[0m
+                  [36m</Text>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+              [36m<View>[39m
+                [36m<View[39m
+                  [33maccessibilityState[39m=[32m{
+                    {
+                      "disabled": true,
+                    }
+                  }[39m
+                  [33mtestID[39m=[32m"calibration-date-picker-1"[39m
+                [36m>[39m
+                  [36m<Text>[39m
+                    [0m16/03/2026[0m
+                  [36m</Text>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mProbe calibration[0m
+                [0m · SN1[0m
+              [36m</Text>[39m
+              [36m<View[39m
+                [33maccessibilityState[39m=[32m{
+                  {
+                    "disabled": true,
+                  }
+                }[39m
+                [33maccessible[39m=[32m{true}[39m
+                [33mtestID[39m=[32m"calibration-doc-link-1-add"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAdd documentation link[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+      [36m</View>[39m
+    [36m</View>[39m
+
+      522 |       render(<CalibrationTab deviceId="1" disabled />);
+      523 |
+    > 524 |       expect(screen.getByText('15/03/2026')).toBeTruthy();
+          |                     ^
+      525 |       expect(screen.queryByText('03/15/2026')).toBeNull();
+      526 |     });
+      527 |
+
+      at Object.getByText (src/components/DeviceSettings/__tests__/CalibrationTab.test.tsx:524:21)
+
+FAIL src/components/__tests__/DatePicker.test.tsx
+  ● DatePicker › timezone conversion › web › draws the trigger in the caller's dateFormat, day-first
+
+    Unable to find an element with text: 01/03/2026
+
+    [36m<View>[39m
+      [36m<View[39m
+        [33maccessibilityRole[39m=[32m"button"[39m
+        [33maccessibilityState[39m=[32m{
+          {
+            "disabled": false,
+          }
+        }[39m
+        [33maccessible[39m=[32m{true}[39m
+        [33mtestID[39m=[32m"date-picker"[39m
+      [36m>[39m
+        [36m<Text[39m
+          [33mtestID[39m=[32m"date-picker-overlay"[39m
+        [36m>[39m
+          [0m02/03/2026[0m
+        [36m</Text>[39m
+        [36m<Text>[39m
+          [0m[0m
+        [36m</Text>[39m
+      [36m</View>[39m
+    [36m</View>[39m
+
+      589 |         renderWeb({ dateFormat: 'dd/MM/yyyy' });
+      590 |
+    > 591 |         expect(screen.getByText('01/03/2026')).toBeTruthy();
+          |                       ^
+      592 |       });
+      593 |
+      594 |       it('draws the trigger in the caller\'s dateFormat, month-first (default)', () => {
+
+      at Object.getByText (src/components/__tests__/DatePicker.test.tsx:591:23)
+
+  ● DatePicker › timezone conversion › web › draws the trigger in the caller's dateFormat, month-first (default)
+
+    Unable to find an element with text: 03/01/2026
+
+    [36m<View>[39m
+      [36m<View[39m
+        [33maccessibilityRole[39m=[32m"button"[39m
+        [33maccessibilityState[39m=[32m{
+          {
+            "disabled": false,
+          }
+        }[39m
+        [33maccessible[39m=[32m{true}[39m
+        [33mtestID[39m=[32m"date-picker"[39m
+      [36m>[39m
+        [36m<Text[39m
+          [33mtestID[39m=[32m"date-picker-overlay"[39m
+        [36m>[39m
+          [0m03/02/2026[0m
+        [36m</Text>[39m
+        [36m<Text>[39m
+          [0m[0m
+        [36m</Text>[39m
+      [36m</View>[39m
+    [36m</View>[39m
+
+      595 |         renderWeb();
+      596 |
+    > 597 |         expect(screen.getByText('03/01/2026')).toBeTruthy();
+          |                       ^
+      598 |       });
+      599 |
+      600 |       it('trigger includes the time portion in the caller\'s timeFormat for datetime granularity', () => {
+
+      at Object.getByText (src/components/__tests__/DatePicker.test.tsx:597:23)
+
+FAIL src/utils/dateTimeUtils.test.ts
+  ● dateTimeUtils › formatUtcToLocal › should use custom format string
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "2024-01-15"
+    Received: "2024-01-16"
+
+      85 |       const utcString = '2024-01-15T14:30:00Z';
+      86 |       const formatted = formatUtcToLocal(utcString, 'yyyy-MM-dd');
+    > 87 |       expect(formatted).toBe('2024-01-15');
+         |                         ^
+      88 |     });
+      89 |
+      90 |     it('should return original string when passed "N/A"', () => {
+
+      at Object.toBe (src/utils/dateTimeUtils.test.ts:87:25)
+
+  ● dateTimeUtils › formatUtcTimestamp › should use custom format string
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "2024-01-15"
+    Received: "2024-01-16"
+
+      138 |       const timestamp = 1705330200000;
+      139 |       const formatted = formatUtcTimestamp(timestamp, 'yyyy-MM-dd');
+    > 140 |       expect(formatted).toBe('2024-01-15');
+          |                         ^
+      141 |     });
+      142 |
+      143 |     it('returns an empty string for invalid timestamps', () => {
+
+      at Object.toBe (src/utils/dateTimeUtils.test.ts:140:25)
+
+FAIL src/i18n/resources.test.ts
+  ● i18n resources › de adds no new English-valued keys
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 4
+
+      Object {
+    -   "added": Array [],
+    +   "added": Array [
+    +     "screens.nearbyLoggers.celsius",
+    +     "screens.nearbyLoggers.status",
+    +   ],
+        "nowTranslatedRemoveFromBaseline": Array [],
+      }
+
+      237 |     const translated = sortKeys([...baseline].filter((key) => !stillEnglish.includes(key)));
+      238 |
+    > 239 |     expect({ added, nowTranslatedRemoveFromBaseline: translated }).toEqual({
+          |                                                                    ^
+      240 |       added: [],
+      241 |       nowTranslatedRemoveFromBaseline: [],
+      242 |     });
+
+      at toEqual (src/i18n/resources.test.ts:239:68)
+
+  ● i18n resources › fr adds no new English-valued keys
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 3
+
+      Object {
+    -   "added": Array [],
+    +   "added": Array [
+    +     "screens.nearbyLoggers.celsius",
+    +   ],
+        "nowTranslatedRemoveFromBaseline": Array [],
+      }
+
+      237 |     const translated = sortKeys([...baseline].filter((key) => !stillEnglish.includes(key)));
+      238 |
+    > 239 |     expect({ added, nowTranslatedRemoveFromBaseline: translated }).toEqual({
+          |                                                                    ^
+      240 |       added: [],
+      241 |       nowTranslatedRemoveFromBaseline: [],
+      242 |     });
+
+      at toEqual (src/i18n/resources.test.ts:239:68)
+
+  ● i18n resources › nl adds no new English-valued keys
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 4
+
+      Object {
+    -   "added": Array [],
+    +   "added": Array [
+    +     "screens.nearbyLoggers.celsius",
+    +     "screens.nearbyLoggers.status",
+    +   ],
+        "nowTranslatedRemoveFromBaseline": Array [],
+      }
+
+      237 |     const translated = sortKeys([...baseline].filter((key) => !stillEnglish.includes(key)));
+      238 |
+    > 239 |     expect({ added, nowTranslatedRemoveFromBaseline: translated }).toEqual({
+          |                                                                    ^
+      240 |       added: [],
+      241 |       nowTranslatedRemoveFromBaseline: [],
+      242 |     });
+
+      at toEqual (src/i18n/resources.test.ts:239:68)
+
+FAIL src/utils/charts/dateRangeUtils.test.ts
+  ● clampToVisibilityWindow › clamps to the range-months floor when the span would be too wide — fixed to date
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 2
+
+      41 |     expect(result.getFullYear()).toBe(2024);
+      42 |     expect(result.getMonth()).toBe(2); // March (0-indexed)
+    > 43 |     expect(result.getDate()).toBe(1);
+         |                              ^
+      44 |   });
+      45 |
+      46 |   it('picks the later floor when both limits apply — range-months wins when range is tighter', () => {
+
+      at Object.toBe (src/utils/charts/dateRangeUtils.test.ts:43:30)
+
+  ● clampToVisibilityWindow › prevents month-end overflow — subtracting 3 months from May 31 must land on Mar 1, not Mar 2
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 2
+
+      71 |     expect(result.getFullYear()).toBe(2024);
+      72 |     expect(result.getMonth()).toBe(2); // March (0-indexed)
+    > 73 |     expect(result.getDate()).toBe(1);
+         |                              ^
+      74 |   });
+      75 |
+      76 |   it('prevents month-end overflow in non-leap-year — Oct 31 minus 1 month must not skip to Nov', () => {
+
+      at Object.toBe (src/utils/charts/dateRangeUtils.test.ts:73:30)
+
+FAIL src/app/(main)/onboarding/__tests__/permissions.test.tsx
+  ● OnboardingPermissionsScreen auto-skip › passes the selected family through to the row so its copy matches the flow
+
+    Unable to find an element with text: /Bluetooth scanning/
+
+    [
+      [36m<RCTScrollView>[39m
+        [36m<View>[39m
+          [36m<View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mBefore we start[0m
+              [36m</Text>[39m
+              [36m<Text>[39m
+                [0mDevice setup needs the following from your phone:[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<View>[39m
+                [36m<View>[39m
+                  [36m<Ionicons />[39m
+                  [36m<Text>[39m
+                    [0mLocation Services[0m
+                  [36m</Text>[39m
+                  [36m<View>[39m
+                    [36m<Text>[39m
+                      [0mOff[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+                [36m<Text>[39m
+                  [0mTurn on Location Services to continue Fusion Gateway setup.[0m
+                [36m</Text>[39m
+                [36m<View[39m
+                  [33maccessibilityState[39m=[32m{
+                    {
+                      "disabled": false,
+                    }
+                  }[39m
+                  [33maccessible[39m=[32m{true}[39m
+                [36m>[39m
+                  [36m<Text>[39m
+                    [0mTurn on[0m
+                  [36m</Text>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+      [36m</RCTScrollView>[39m,
+      [36m<View>[39m
+        [36m<View>[39m
+          [36m<Text>[39m
+            [0mOnboarding won't work without the required items above. Grant them to continue.[0m
+          [36m</Text>[39m
+        [36m</View>[39m
+        [36m<View[39m
+          [33maccessibilityState[39m=[32m{
+            {
+              "disabled": true,
+            }
+          }[39m
+          [33maccessible[39m=[32m{true}[39m
+        [36m>[39m
+          [36m<Text>[39m
+            [0mContinue[0m
+          [36m</Text>[39m
+        [36m</View>[39m
+        [36m<View[39m
+          [33maccessible[39m=[32m{true}[39m
+        [36m>[39m
+          [36m<Text>[39m
+            [0mCancel[0m
+          [36m</Text>[39m
+        [36m</View>[39m
+      [36m</View>[39m,
+    ]
+
+      131 |     const { getByText } = render(<PermissionsScreen />);
+      132 |
+    > 133 |     expect(getByText(/Bluetooth scanning/)).toBeTruthy();
+          |            ^
+      134 |   });
+      135 |
+      136 |   it('renders the row and lets Continue through once every required item is granted', async () => {
+
+      at Object.getByText (/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/app/(main)../../../../../../onboarding/__tests__/permissions.test.tsx:133:12)
+
+
+Test Suites: 7 failed, 1232 passed, 1239 total
+Tests:       14 failed, 3 todo, 18360 passed, 18377 total
+Snapshots:   3 passed, 3 total
+Time:        1218.894 s
+Force exiting Jest: Have you considered using `--detectOpenHandles` to detect async operations that kept running after all tests finished?

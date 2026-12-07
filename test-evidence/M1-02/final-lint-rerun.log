@@ -1,0 +1,184 @@
+[BABEL] Note: The code generator has deoptimised the styling of /Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/i18n/resources/de.ts as it exceeds the max of 500KB.
+[BABEL] Note: The code generator has deoptimised the styling of /Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/i18n/resources/nl.ts as it exceeds the max of 500KB.
+[BABEL] Note: The code generator has deoptimised the styling of /Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/i18n/resources/fr.ts as it exceeds the max of 500KB.
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/api/auth/useSsoInitiate.ts
+  57:8  warning  Caution: `axios` also has a named export `isAxiosError`. Check if you meant to write `import {isAxiosError} from 'axios'` instead  import/no-named-as-default-member
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/app/(main)/devices/[deviceId]/settings.tsx
+  370:9  warning  The 'commitSave' function makes the dependencies of useCallback Hook (at line 647) change on every render. To fix this, wrap the definition of 'commitSave' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/app/(main)/onboarding/connect-ap.tsx
+  368:6  warning  React Hook useEffect has missing dependencies: 'autoJoinAndContinue' and 'isBusy'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/app/(main)/onboarding/connecting.tsx
+   287:6  warning  React Hook useEffect has missing dependencies: 'onboardingData.deviceMacAddress', 'onboardingData.registeredDeviceId', and 'recordRun'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+   342:6  warning  React Hook useEffect has a missing dependency: 'recordRun'. Either include it or remove the dependency array                                                                                react-hooks/exhaustive-deps
+  1088:6  warning  React Hook useEffect has missing dependencies: 'onboardingData.wepKeyIndex' and 'recordRun'. Either include them or remove the dependency array                                             react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/app/(main)/onboarding/fusion-connect.tsx
+  499:6  warning  React Hook useCallback has a missing dependency: 'toMessage'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+  677:6  warning  React Hook useCallback has a missing dependency: 'toMessage'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+  723:6  warning  React Hook useCallback has a missing dependency: 'toMessage'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/app/(main)/onboarding/pair-logger.tsx
+  149:6  warning  React Hook useCallback has a missing dependency: 'translate'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/assetCreation/AssetHardwareBindingPicker.tsx
+  56:9  warning  The 'available' array makes the dependencies of useMemo Hook (at line 156) change on every render. To fix this, wrap the initialization of 'available' in its own useMemo() Hook  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.alarmActions.test.tsx
+  23:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.archiveAssetConflict.test.tsx
+  30:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.archiveBillingBlocked.test.tsx
+  27:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.archiveGatewayBacklogWarning.test.tsx
+  21:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.archivedSummary.test.tsx
+  33:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.assetLink.test.tsx
+  21:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.axisIdentity.test.tsx
+  23:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.backNavigation.test.tsx
+  38:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.calendarTab.test.tsx
+  23:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.chartEventWindow.test.tsx
+  23:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.clearDevice.test.tsx
+  32:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.clearedAndDeleted.test.tsx
+  30:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.comparativeExport.test.tsx
+  18:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.comparisonAlignment.test.tsx
+  28:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.comparisonAxes.test.tsx
+  22:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.comparisonDateRow.test.tsx
+  22:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.comparisonFirstDraw.test.tsx
+  32:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.comparisonLateSubject.test.tsx
+  29:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.comparisonNav.test.tsx
+  32:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.comparisonNoDataTable.test.tsx
+  32:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.comparisonNoRecentData.test.tsx
+  29:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.comparisonZoomReset.test.tsx
+  29:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.critical.test.tsx
+  24:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.deleteDevice.test.tsx
+  38:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.disconnectedProbeLine.test.tsx
+  22:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.downloadMarks.test.tsx
+  22:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.earliestReadingTime.test.tsx
+  31:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.eventsWindow.test.tsx
+  25:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.focusDeepLink.test.tsx
+  22:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.invalidReadings.test.tsx
+  22:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.legendRestore.test.tsx
+  23:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.lightState.test.tsx
+  24:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.monitoredIn.test.tsx
+  20:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.multiDeviceReadingsTable.test.tsx
+  30:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.navigatorVisibility.test.tsx
+  22:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.rangePersistence.test.tsx
+  41:35  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.readings.test.tsx
+  26:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.removeFromTeam.test.tsx
+  38:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.separateView.test.tsx
+  36:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.sharedTooltip.test.tsx
+  29:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.sortFilter.test.tsx
+  22:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.tableExport.test.tsx
+  40:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.test.tsx
+  44:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/DeviceDetailView.tsx
+  4009:6  warning  React Hook useMemo has a missing dependency: 'zoomAnchorRef'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/InspectStackView.chart.test.tsx
+  23:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/devices/InspectStackView.pickerWindow.test.tsx
+  23:33  warning  React Hook useEffect has a missing dependency: 'callback'. Either include it or remove the dependency array. If 'callback' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/components/fusion/HubConnectionView.tsx
+  187:6  warning  React Hook useCallback has a missing dependency: 'toMessage'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/hooks/useVisibleChannels.ts
+  206:6  warning  React Hook useEffect has missing dependencies: 'alwaysVisibleIds' and 'initiallyVisibleIds'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/screens/reports/__tests__/ReportFormScreen.enabled.test.tsx
+  64:32  warning  'options' is defined but never used. Allowed unused args must match /^_/u  unused-imports/no-unused-vars
+
+/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-02/src/screens/team/TeamNotificationSubscriptionsScreen.tsx
+  34:9  warning  The 'users' logical expression could make the dependencies of useEffect Hook (at line 42) change on every render. To fix this, wrap the initialization of 'users' in its own useMemo() Hook  react-hooks/exhaustive-deps
+  34:9  warning  The 'users' logical expression could make the dependencies of useMemo Hook (at line 52) change on every render. To fix this, wrap the initialization of 'users' in its own useMemo() Hook    react-hooks/exhaustive-deps
+
+✖ 62 problems (0 errors, 62 warnings)
+
+
+Exit: 0

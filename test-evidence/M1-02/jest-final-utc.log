@@ -1,0 +1,420 @@
+
+> cimsense-cloud-ui@1.64.0 test
+> node scripts/run-jest.js --maxWorkers=4 --silent
+
+PASS src/utils/dashboardTransformers.test.ts
+PASS src/utils/deviceSettingsTransform.test.ts
+PASS src/components/DeviceSettings/__tests__/DeviceTab.test.tsx (9.764 s)
+PASS src/components/assets/AssetDetailView.test.tsx (11.122 s)
+PASS src/components/shipments/ShipmentDetailView.test.tsx
+PASS src/components/assets/assetChartSeries.test.ts
+PASS src/screens/team/__tests__/TeamUsersScreen.test.tsx (15.314 s)
+PASS src/app/(main)/devices/[deviceId]/__tests__/settings.test.tsx (5.158 s)
+PASS src/components/assets/settings/AssetSettingsView.test.tsx (20.263 s)
+PASS src/screens/team/__tests__/TeamFeaturesScreen.test.tsx (5.949 s)
+PASS src/components/EventsList/EventRow.test.tsx
+PASS src/screens/__tests__/AccountSettingsScreen.test.tsx (10.118 s)
+PASS src/components/DeviceSettings/__tests__/MeasurementsTab.test.tsx
+PASS src/screens/drive/DriveScreen.test.tsx
+PASS src/screens/registration/SubscriptionScreen.test.tsx
+PASS src/screens/team/__tests__/TeamRolesScreen.test.tsx (5.707 s)
+PASS src/components/DeviceSettings/__tests__/AlarmSettingsTable.test.tsx
+PASS src/components/AssetCard/AssetCard.test.tsx
+PASS src/screens/login/LoginScreen.test.tsx
+PASS src/screens/troubleshooting/TroubleshootingFormScreen.test.tsx
+PASS src/components/EventsList/EventsList.test.tsx
+PASS src/components/calendar/CalendarMonthView.test.tsx (10.189 s)
+PASS src/components/calendar/CalendarDayCell.test.tsx
+PASS src/app/(main)/onboarding/__tests__/claim-serial.test.tsx (5.071 s)
+PASS src/screens/__tests__/AreasScreen.test.tsx
+PASS src/utils/deviceSettingsValidation.test.ts
+PASS src/screens/registration/ReviewScreen.test.tsx
+PASS src/hooks/useChartDragZoom.test.ts
+PASS src/components/DeviceCard/DeviceListCard.test.tsx
+PASS src/screens/team/__tests__/TeamAuditScreen.test.tsx
+PASS src/components/devices/DeviceDetailView.summary.test.tsx (7.168 s)
+PASS src/utils/charts/sharedTooltipFormatter.test.ts
+PASS src/utils/dateRangeCalculations.test.ts
+PASS src/components/devices/DeviceDetailView.sortFilter.test.tsx (9.364 s)
+PASS src/components/devices/DeviceDetailView.test.tsx
+PASS src/components/calendar/CalendarDaySummary.test.tsx
+PASS src/utils/deviceSummaryRows.test.ts
+PASS src/app/(main)/onboarding/__tests__/fusion-connect.test.tsx
+PASS src/screens/assets/AssetsScreen.test.tsx
+PASS src/components/AccountSettings/__tests__/NotificationsTab.test.tsx
+PASS src/components/shipments/settings/ShipmentSettingsView.test.tsx
+PASS src/api/fusion/__tests__/fusionHubBleClientHardening.test.ts (25.285 s)
+PASS src/components/assets/AssetCalendarTab.test.tsx
+PASS src/components/devices/DeviceDetailView.calendarTab.test.tsx (19.114 s)
+PASS src/components/shipments/shipmentChartSeries.test.ts
+PASS src/api/apiClient.test.tsx
+PASS src/components/devices/DeviceDetailView.assetSubject.test.tsx (6.056 s)
+PASS src/app/(main)/monitoring-assets/new/__tests__/step-review.test.tsx
+PASS src/components/assets/AssetChannelCard.test.tsx
+PASS src/components/devices/DeviceDetailView.readings.test.tsx (8.644 s)
+PASS src/components/devices/readingsTable/ReadingsTable.test.tsx (7.643 s)
+PASS src/components/assets/settings/SwapHardwareSheet.test.tsx
+PASS src/utils/__tests__/deviceNotificationsTransform.test.ts
+PASS src/components/devices/DeviceDetailView.comparisonNav.test.tsx (12.11 s)
+PASS src/components/maps/MapCanvas.test.tsx
+PASS src/screens/team/__tests__/TeamFeaturesScreen.categories.test.tsx
+PASS src/screens/quickview/quickViewChartOptions.test.ts
+PASS src/components/DeviceSettings/__tests__/DeviceTeamsPanel.test.tsx
+PASS src/utils/readingsTableEvents.test.ts
+PASS src/screens/shipments/ShipmentConfigurationScreen.test.tsx
+PASS src/api/main-layout-terms-gate.test.tsx
+PASS src/stores/__tests__/deviceSettingsStore.notifications.test.ts
+PASS src/components/Attachments/AttachmentsPanel.test.tsx
+PASS src/components/AssetCard/AssetListCard.test.tsx
+PASS src/utils/charts/webViewTooltip.test.ts
+PASS src/components/shipmentMap/utils/mapModel.test.ts
+PASS src/screens/sharedLink/SharedLinkScreen.test.tsx
+PASS src/app/(main)/shipments/new/__tests__/loggers.test.tsx
+PASS src/components/devices/DeviceDetailView.comparisonLegend.test.tsx (6.065 s)
+PASS src/components/devices/DeviceDetailView.separateView.test.tsx (16.639 s)
+PASS src/components/devices/DeviceDetailView.multiDeviceReadingsTable.test.tsx (5.726 s)
+PASS src/screens/troubleshooting/TroubleshootingListScreen.test.tsx
+PASS src/components/devices/DeviceDetailView.comparativeExport.test.tsx (5.383 s)
+PASS src/screens/registration/BillingScreen.test.tsx
+PASS src/screens/account-settings/__tests__/PrivacyTab.test.tsx
+PASS src/screens/team/__tests__/TeamDetailsScreen.test.tsx
+PASS src/app/(main)/onboarding/__tests__/resume-or-reonboard.test.tsx
+PASS src/components/calendar/CalendarDayDetails.test.tsx
+PASS src/components/devices/DeviceDetailView.comparisonZoomReset.test.tsx (14.25 s)
+PASS src/utils/onboardingPermissions.test.ts
+PASS src/app/(main)/monitoring-assets/new/__tests__/step-device.test.tsx
+PASS src/hooks/useVisibleChannels.test.ts
+PASS src/screens/excursion/__tests__/ExcursionReportScreen.test.tsx
+PASS src/components/devices/DeviceDetailView.comparisonAlignment.test.tsx (5.303 s)
+PASS src/screens/team/__tests__/TeamConfigProfileCreateScreen.test.tsx
+PASS src/stores/__tests__/assetOnboardingStore.test.ts
+PASS src/components/devices/DeviceDetailView.archivedSummary.test.tsx
+PASS src/components/devices/DeviceDetailView.comparisonSummary.test.tsx (5.195 s)
+PASS src/components/devices/DeviceDetailView.invalidReadings.test.tsx
+PASS src/components/devices/DeviceDetailView.fileMode.test.tsx
+PASS src/utils/permissionCategories.test.ts
+PASS src/components/ConfigProfileListItem/__tests__/ConfigProfileDetailTable.test.tsx
+PASS src/components/devices/DeviceCalendarTab.test.tsx
+PASS src/screens/login/MfaSetupScreen.test.tsx
+PASS src/components/shipments/ShipmentComparisonView.test.tsx
+PASS src/components/devices/DeviceDetailView.rangePersistence.test.tsx (7.834 s)
+PASS src/components/DeviceSettings/__tests__/AlarmSettingsTable.logTagTrigger.test.tsx
+PASS src/app/(main)/team/__tests__/team-permissions.test.tsx
+PASS src/components/assetCreation/__tests__/AssetDetailsForm.test.tsx
+PASS src/app/(main)/onboarding/__tests__/connecting-ecdh-cloud-verify.test.tsx
+PASS src/components/devices/DeviceDetailView.tableWindow.test.tsx
+PASS src/components/ApplyConfigProfileModal/ApplyConfigProfileModal.test.tsx
+PASS src/components/indicators/FusionConnectivityIcons.test.tsx
+PASS src/screens/login/MfaVerifyChallengeScreen.test.tsx
+PASS src/components/devices/DeviceDetailView.alarmActions.test.tsx
+PASS src/components/devices/DeviceDetailView.probeDisconnectZoom.test.tsx
+PASS src/components/shipments/ShipmentExportModal.test.tsx
+PASS src/components/devices/DeviceDetailView.legendRestore.test.tsx (15.559 s)
+PASS src/components/devices/DeviceDetailView.sharedTooltip.test.tsx (7.594 s)
+PASS src/components/devices/InspectStackView.chart.test.tsx (6.522 s)
+PASS src/utils/charts/shipmentElapsedSeries.test.ts
+PASS src/utils/charts/thresholdSegments.test.ts
+PASS src/components/DeviceSettings/__tests__/AreaTab.test.tsx
+PASS src/app/__tests__/root-layout.test.tsx
+PASS src/components/calendar/useCalendarInspectionAction.test.tsx
+PASS src/app/(main)/onboarding/__tests__/device-type-web-serial-first.test.tsx
+PASS src/api/onboarding/deviceTypeMap.test.ts
+PASS src/utils/charts/seriesBuilder.test.ts
+PASS src/utils/charts/resolveChannelReadings.test.ts
+PASS src/api/readings/useDeviceReadings.test.ts
+PASS src/components/devices/DeviceUploadsTab.test.tsx
+PASS src/types/deviceCapabilities.test.ts
+PASS src/components/AccountSettings/NotificationHistoryTab.test.tsx
+PASS src/components/charts/ChartDateRangeControls.test.tsx
+PASS src/api/logtag/__tests__/provisionWifi.test.ts
+PASS src/hooks/useInactivityLogout.test.tsx
+PASS src/components/calendar/calendarDayState.test.ts
+PASS src/utils/areaTreeUtils.test.ts
+PASS src/screens/registration/__tests__/registrationGuards.test.tsx
+PASS src/screens/team/__tests__/TeamSignatureMeaningsScreen.test.tsx
+PASS src/components/devices/DeviceDetailView.backNavigation.test.tsx
+PASS src/utils/__tests__/bluetoothFaultCopy.test.ts
+PASS src/stores/useDashboard.test.ts
+PASS src/components/devices/DeviceDetailView.comparisonLateSubject.test.tsx (6.71 s)
+PASS src/components/devices/DeviceDetailView.comparisonNoRecentData.test.tsx (5.24 s)
+PASS src/screens/reports/components/ScheduleSection.test.tsx
+PASS src/components/deviceWizard/__tests__/useDeviceWizardSave.test.tsx
+PASS src/app/(main)/onboarding/__tests__/claim-serial-readd-choice.test.tsx
+PASS src/components/deviceWizard/__tests__/reviewAndSaveSteps.test.tsx
+PASS src/components/calendar/calendarInspection.test.ts
+PASS src/app/(main)/onboarding/__tests__/assign-location-new-devices.test.tsx
+PASS src/components/devices/DeviceDetailView.tableExport.test.tsx
+PASS src/components/assetCreation/__tests__/AssetAlarmConfigForm.test.tsx
+PASS src/app/(main)/onboarding/__tests__/connect-ap.test.tsx
+PASS src/components/devices/DeviceDetailView.deleteDevice.test.tsx (5.322 s)
+PASS src/api/team/useRegulatedAudits.test.tsx
+PASS src/screens/team/__tests__/TeamNotificationsScreen.test.tsx (6.281 s)
+PASS src/app/(main)/devices/[deviceId]/__tests__/nfc-read.test.tsx
+PASS src/components/devices/DeviceDetailView.axisIdentity.test.tsx (28.088 s)
+PASS src/components/devices/DeviceDetailView.comparisonAxes.test.tsx (22.079 s)
+PASS src/components/devices/DeviceDetailView.comparisonDewPoint.test.tsx
+PASS src/components/devices/DeviceDetailView.eventsWindow.test.tsx (6.614 s)
+PASS src/components/calendar/CalendarDayCell.phone.test.tsx
+PASS src/components/devices/DeviceDetailView.comparisonNoDataTable.test.tsx (5.54 s)
+PASS src/screens/shipments/ShipmentsScreen.test.tsx
+PASS src/stores/mapEditorStore.test.ts
+PASS src/screens/team/__tests__/TeamEscalationRulesScreen.test.tsx
+PASS src/components/assetCreation/__tests__/AssetHardwareBindingPicker.test.tsx
+PASS src/components/devices/DeviceDetailView.simInfo.test.tsx
+PASS src/components/calendar/calendarGrid.test.ts
+PASS src/components/maps/MapCanvas.drag.test.tsx
+PASS src/components/devices/DeviceDetailView.chartEventWindow.test.tsx
+PASS src/components/DeviceCard/ReportGenerationMenu.comparative.test.tsx
+PASS src/components/devices/DeviceDetailView.archiveAssetConflict.test.tsx
+PASS src/components/devices/DeviceDetailView.navigatorVisibility.test.tsx
+PASS src/components/devices/DeviceDetailView.removeFromTeam.test.tsx
+PASS src/screens/reports/components/RecipientSection.test.tsx
+PASS src/utils/charts/navigatorHandleBands.test.ts
+PASS src/components/devices/DeviceDetailView.downloadMarks.test.tsx
+PASS src/components/team/PaymentSection.test.tsx
+PASS src/api/readings/useRawDeviceReadings.test.tsx
+PASS src/utils/deviceWizardSteps.test.ts
+PASS src/app/(main)/onboarding/__tests__/fusion-connect-choose-area.test.tsx
+PASS src/components/devices/DeviceDetailView.comparisonFirstDraw.test.tsx
+PASS src/components/devices/InspectStackView.pickerWindow.test.tsx
+PASS src/api/logtag/__tests__/connectClassification.test.ts (12.716 s)
+PASS src/screens/quickview/QuickViewScreen.test.tsx
+PASS src/components/shipments/ShipmentDetailView.timeZone.test.tsx
+PASS src/components/devices/DeviceDetailView.status.test.tsx
+PASS src/app/(main)/onboarding/__tests__/device-family.test.tsx
+PASS src/app/(main)/monitoring-assets/new/__tests__/step-alarms.test.tsx
+PASS src/components/devices/DeviceDetailView.comparisonDateRow.test.tsx (7.448 s)
+PASS src/components/devices/DeviceDetailView.earliestReadingTime.test.tsx
+PASS src/app/(main)/maps/__tests__/mapDetail.test.tsx
+PASS src/screens/team/__tests__/TeamMessagingLogScreen.test.tsx
+PASS src/components/fusion/__tests__/HubConnectionViewWifiJoinRefresh.test.tsx
+PASS src/components/DeviceCard/DeviceCard.aqiBands.test.tsx
+PASS src/app/(main)/shipments/new/__tests__/review.test.tsx
+PASS src/components/devices/DeviceDetailView.thresholdAxis.test.tsx (5.037 s)
+FAIL src/api/assets/useRawAssetReadings.test.ts (5.658 s)
+  ● useRawAssetReadings › walks only as many pages as the table has loaded, and walks further when it loads more
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      254 |     );
+      255 |
+    > 256 |     await waitFor(() => expect(result.current.allChannelsSettled).toBe(true));
+          |                  ^
+      257 |     expect(getMock).toHaveBeenCalledTimes(1);
+      258 |     expect(result.current.channelResults[0].data?.hitPageCap).toBe(true);
+      259 |     expect(getMock.mock.calls[0][1]).toEqual({
+
+      at Object.<anonymous> (src/api/assets/useRawAssetReadings.test.ts:256:18)
+      at asyncGeneratorStep (node_modules/@babel/runtime/helpers/asyncToGenerator.js:3:17)
+      at _next (node_modules/@babel/runtime/helpers/asyncToGenerator.js:17:9)
+      at node_modules/@babel/runtime/helpers/asyncToGenerator.js:22:7
+      at Object.<anonymous> (node_modules/@babel/runtime/helpers/asyncToGenerator.js:14:12)
+
+PASS src/components/devices/DeviceDetailView.cloudSyncWiring.test.tsx (6.712 s)
+PASS src/components/DeviceCard/DeviceCard.noCurrentReading.test.tsx (9.251 s)
+PASS src/utils/readingsFaultIntervals.test.ts
+PASS src/components/DeviceCard/ReportGenerationMenu.test.tsx (5.011 s)
+PASS src/components/SwitchAccountModal/SwitchTeamModal.test.tsx
+PASS src/app/(main)/monitoring-assets/new/__tests__/step-device-settings.test.tsx
+PASS src/components/calendar/CalendarDayPanel.test.tsx
+PASS src/api/shared-links/publicSharedLink.test.tsx
+PASS src/components/fusion/__tests__/HubConnectionView.test.tsx
+PASS src/components/devices/DeviceDetailView.lightState.test.tsx (11.603 s)
+PASS src/components/devices/DeviceDetailView.focusDeepLink.test.tsx (20.739 s)
+PASS src/screens/drive/DriveScreen.assign.test.tsx (10.846 s)
+PASS src/screens/team/__tests__/TeamSharedLinksScreen.test.tsx (13.63 s)
+PASS src/stores/__tests__/brandingStore.test.ts (10.088 s)
+PASS src/screens/events/TeamEventsScreen.test.tsx (22.741 s)
+PASS src/components/areas/AreaDefaultDeviceProfilesSection.test.tsx (13.625 s)
+PASS src/components/charts/HighchartsWebView.bridge.test.ts
+PASS src/components/assets/useAssetReadingsTable.test.ts (13.532 s)
+PASS src/components/assetCreation/__tests__/AssetDevicePicker.test.tsx (5.356 s)
+PASS src/app/(main)/onboarding/__tests__/logger-pairing-fault-mapping.test.tsx (10.869 s)
+PASS src/components/FilterSidebar/FilterSidebar.test.tsx
+PASS src/components/devices/DeviceDetailView.touchTargets.test.tsx (14.626 s)
+PASS src/components/DeviceCard/DeviceCard.chartOptions.test.tsx (6.038 s)
+PASS src/app/(main)/shipments/new/__tests__/name-areas.test.tsx
+PASS src/components/ConfigProfileListItem/__tests__/ConfigProfileListItem.test.tsx
+PASS src/components/shipmentMap/ShipmentMap.test.tsx (5.112 s)
+PASS src/components/LocationTreeMultiSelect/LocationTreeMultiSelect.test.tsx
+PASS src/utils/deviceSettingsTransform.internalProbeLabel.test.ts (6.483 s)
+PASS src/components/team/SmsBundleSection.test.tsx (10.508 s)
+FAIL src/components/devices/DeviceDetailView.assetLink.test.tsx (35.8 s)
+  ● DeviceDetailView asset link › draws nothing where the asset link goes for a device with no bound asset
+
+    thrown: "Exceeded timeout of 10000 ms for a test.
+    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+      293 |   });
+      294 |
+    > 295 |   it('draws nothing where the asset link goes for a device with no bound asset', async () => {
+          |   ^
+      296 |     renderDetail();
+      297 |
+      298 |     await waitFor(() => expect(screen.getByText('Chart')).toBeTruthy(), { timeout: 4000 });
+
+      at it (src/components/devices/DeviceDetailView.assetLink.test.tsx:295:3)
+      at Object.describe (src/components/devices/DeviceDetailView.assetLink.test.tsx:270:1)
+
+FAIL src/components/devices/DeviceDetailView.clearDevice.test.tsx (37.617 s)
+  ● DeviceDetailView — Clear Device action › shows the action when every gate passes
+
+    thrown: "Exceeded timeout of 5000 ms for a test.
+    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+      347 |   });
+      348 |
+    > 349 |   it('shows the action when every gate passes', async () => {
+          |   ^
+      350 |     await renderDetail();
+      351 |     expect(screen.getByTestId('device-detail-clear-action')).toBeTruthy();
+      352 |   });
+
+      at it (src/components/devices/DeviceDetailView.clearDevice.test.tsx:349:3)
+      at Object.describe (src/components/devices/DeviceDetailView.clearDevice.test.tsx:330:1)
+
+PASS src/components/team/UploadUnitsCard.test.tsx (25.856 s)
+PASS src/screens/assets/AssetsScreen.assetComparison.test.tsx (46.146 s)
+FAIL src/components/devices/DeviceDetailView.archiveGatewayBacklogWarning.test.tsx (59.268 s)
+  ● DeviceDetailView — gateway archive backlog warning › a gateway with no paired sensors shows the backlog warning with the exact copy
+
+    thrown: "Exceeded timeout of 5000 ms for a test.
+    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+      252 |   });
+      253 |
+    > 254 |   it('a gateway with no paired sensors shows the backlog warning with the exact copy', async () => {
+          |   ^
+      255 |     render(
+      256 |       <QueryClientProviderWrapper>
+      257 |         <DeviceDetailRoute />
+
+      at it (src/components/devices/DeviceDetailView.archiveGatewayBacklogWarning.test.tsx:254:3)
+      at Object.describe (src/components/devices/DeviceDetailView.archiveGatewayBacklogWarning.test.tsx:241:1)
+
+PASS src/components/devices/DeviceDetailView.separateViewAsset.test.tsx (52.147 s)
+PASS src/app/(main)/onboarding/__tests__/select-network.test.tsx
+PASS src/components/devices/DeviceDetailView.inspectionReportGate.test.tsx (40.628 s)
+PASS src/components/EntityNotificationSubscriptionsSection/ShipmentNotificationSubscriptionsSection.test.tsx
+PASS src/screens/team/__tests__/TeamFeatureSettingsScreen.test.tsx
+PASS src/utils/mapAlarmState.test.ts
+PASS src/components/devices/readingsTable/buildReadingsTableDataset.test.ts
+PASS src/components/EntityNotificationSubscriptionsSection/AssetNotificationSubscriptionsSection.test.tsx
+PASS src/components/shipments/settings/shipmentSettingsForm.test.ts
+PASS src/components/devices/DeviceDetailView.critical.test.tsx
+PASS src/components/shipments/useShipmentReadingsTable.test.ts
+PASS src/components/devices/InspectStackView.test.tsx
+PASS src/components/AssetCard/AssetReportGenerationMenu.test.tsx
+PASS src/app/(main)/onboarding/__tests__/register-as-asset.test.tsx
+PASS src/components/devices/DeviceDetailView.clearedAndDeleted.test.tsx (6.935 s)
+PASS src/components/devices/DeviceDetailView.tableExportGate.test.tsx
+PASS src/components/assets/assetDeviceStatus.test.ts
+PASS src/screens/reports/components/DeviceSection.test.tsx
+PASS src/screens/reports/ReportListScreen.test.tsx
+PASS src/utils/reportSchedule.test.ts
+PASS src/app/(main)/monitoring-assets/new/__tests__/step-name-area.test.tsx
+PASS src/components/devices/DeviceDetailView.disconnectedProbeLine.test.tsx (6.107 s)
+PASS src/components/Attachments/AttachmentUploadZone.test.tsx
+PASS src/components/DeviceCard/DeviceCard.renderStorm.test.tsx
+PASS src/utils/boundingBoxZoom.test.ts
+PASS scripts/__tests__/catalog-drift.test.ts
+PASS src/utils/navigateBack.test.ts
+PASS src/screens/drive/useLtdUploadQueue.test.ts
+PASS src/app/(main)/shipments/new/__tests__/bulk.test.tsx
+PASS src/components/sharedLinks/__tests__/SharedLinksPanel.test.tsx
+PASS src/components/assets/AssetBindingHistoryList.test.tsx
+PASS src/components/devices/DeviceDetailView.archiveBillingBlocked.test.tsx
+PASS src/components/ShipmentSettings/ShipmentNotificationsView.test.tsx
+PASS src/components/EventsList/EventStateBadge.test.tsx
+PASS src/components/team/ActivationCodeSection.test.tsx
+PASS src/components/dashboard/DashboardSummaryWidgets.test.tsx
+PASS src/components/dashboard/AreaSummaryTable.test.tsx
+PASS src/components/shipments/ShipmentChartTab.test.tsx
+PASS src/api/assets/useAssetsReadings.test.tsx (5.84 s)
+PASS src/components/DeviceCard/DeviceCard.connectivity.test.tsx (5.82 s)
+PASS src/components/calendar/useCalendarDayEventActions.test.tsx
+PASS src/app/(main)/onboarding/__tests__/manual-network.test.tsx
+PASS src/components/devices/DeviceDetailView.monitoredIn.test.tsx
+PASS src/components/fusion/__tests__/HubWifiCredentialsFields.test.tsx
+PASS src/app/(main)/onboarding/__tests__/success.test.tsx
+PASS src/screens/maps/editor/MapEditorScreen.wizard.test.tsx
+PASS src/screens/reports/__tests__/ReportFormScreen.coordinators.test.tsx
+PASS src/screens/AccountDeleteConfirmScreen.test.tsx
+PASS src/api/devices/useDeviceCalendar.test.tsx
+PASS src/components/DeviceCard/DeviceCard.cloudSyncTick.test.tsx
+PASS src/components/team/NotificationUnitsCard.test.tsx
+PASS src/screens/reports/__tests__/ReportFormScreen.bounds.test.tsx
+PASS src/api/readings/useRawChannelReadings.test.ts
+PASS src/utils/charts/cardThresholdSeries.test.ts
+PASS src/screens/reports/__tests__/ReportFormScreen.shipment.test.tsx
+PASS src/components/DeviceSettings/__tests__/NotificationsTab.test.tsx
+PASS src/api/readings/useTimeSeriesReadings.test.ts
+PASS src/screens/reports/__tests__/ReportFormScreen.edit.test.tsx
+PASS src/api/auth/authRemediation.test.ts
+PASS src/api/auth/useMfa.test.tsx
+PASS src/components/assets/assetReadingsTable.test.ts
+PASS src/config/charts/chartDefaults.test.ts
+PASS src/api/assets/useAssetCalendar.test.tsx
+PASS src/components/fusion/__tests__/getLinkStatus.test.ts
+PASS src/components/calendar/useCalendarDayTroubleshooting.test.tsx
+PASS src/app/(main)/onboarding/__tests__/assign-location-unsupported-rate.test.tsx
+PASS src/components/ui/table/TablePaginationBar.test.tsx
+PASS src/components/shipments/ShipmentReportTab.test.tsx
+PASS src/app/(main)/onboarding/__tests__/assign-location-guard.test.tsx
+PASS src/api/onboarding/useCreateOnboardedAsset.test.tsx
+PASS src/screens/reports/__tests__/ReportFormScreen.semiMonthly.test.tsx
+PASS src/api/logtag/__tests__/ltmFraming.test.ts
+PASS src/components/EventsList/ExportEventsMenu.test.tsx
+PASS src/screens/maps/editor/DevicePicker.test.tsx
+PASS src/screens/team/TeamLockedScreen.test.tsx
+PASS src/utils/__tests__/assetWizardPrefill.test.ts
+PASS src/components/shipments/ShipmentReadingsTable.test.tsx
+PASS src/screens/registration/EmailEntryScreen.test.tsx
+PASS src/app/(main)/onboarding/__tests__/assign-location-register-as-asset.test.tsx
+PASS src/components/devices/InspectStackView.comparativeExport.test.tsx
+PASS src/app/(main)/onboarding/__tests__/assign-location-custom-rates.test.tsx
+PASS src/utils/charts/navigatorData.test.ts
+PASS src/components/VerticalTabs/VerticalTabs.test.tsx
+PASS src/app/(main)/onboarding/__tests__/logtag-bt-prompt.test.tsx
+PASS src/components/deviceWizard/__tests__/profileChoiceSteps.test.tsx
+PASS src/screens/drive/DriveFileView.test.tsx
+PASS src/app/(main)/onboarding/__tests__/claim-serial-own-attempt-resume-choice.test.tsx
+PASS src/api/assets/useAssetsEvents.test.tsx
+PASS src/utils/pushNotificationNavigation.test.ts
+PASS src/components/DeviceCard/InspectionReportModal.test.tsx
+PASS src/components/assetCreation/__tests__/AssetNotificationsForm.test.tsx
+PASS src/utils/__tests__/assetCreatePayload.test.ts
+PASS src/api/ltd-imports/index.test.ts
+PASS src/screens/team/__tests__/PermittedCountriesCard.test.tsx
+PASS src/api/team/useAccountClosure.test.tsx
+PASS src/screens/quickview/QuickViewUploadScreen.test.tsx
+PASS src/components/DeviceCard/DeviceCardEventsSummary.test.tsx
+PASS src/utils/mapEditorShapes.test.ts
+PASS src/app/(main)/onboarding/__tests__/claim-serial-resume-retry.test.tsx
+PASS src/components/shipmentMap/shipmentMapHtml.test.ts
+PASS src/components/DeviceSettings/__tests__/CoordinatorSection.test.tsx
+PASS src/api/logtag/__tests__/writeClassification.test.ts
+PASS src/app/(main)/onboarding/__tests__/assign-location-wizard-entry.test.tsx
+PASS src/utils/charts/sharedTooltipHitTest.test.ts
+PASS src/utils/deviceWizardReview.test.ts
+PASS src/utils/fusionSummary.test.ts
+PASS src/screens/reports/components/BasicDetailsSection.test.tsx
+PASS src/screens/login/AcceptCurrentTermsScreen.test.tsx
+PASS src/utils/color/palette.test.ts
+PASS src/components/ImpersonationBanner.test.tsx
+PASS src/components/RegulatedReauthenticationModal/RegulatedReauthenticationModalHost.test.tsx
+PASS src/app/(main)/monitoring-assets/new/__tests__/step-notifications.test.tsx
+PASS src/types/components/__tests__/NotificationsForm.test.ts
+PASS src/components/ShipmentSettings/ShipmentNotificationsTab.test.tsx
+PASS src/api/device-interaction/__tests__/mapDeviceDetailToRead.test.ts
+PASS src/screens/registration/__tests__/accountDetailsAddressGate.test.tsx
+PASS src/screens/reports/__tests__/ReportFormScreen.subjectClearing.test.tsx
+PASS src/components/PublicLanguagePicker/PublicLanguagePicker.test.tsx
+PASS src/app/(main)/onboarding/__tests__/pair-logger-existing-check-failure-backstop.test.tsx
+PASS src/api/logtag/__tests__/scanStreaming.test.ts
+PASS src/components/calendar/useCalendarMonthState.test.ts
+PASS src/components/devices/RemoveFromTeamAction.test.tsx
+PASS src/hooks/useUserDateTimeFormatters.test.ts

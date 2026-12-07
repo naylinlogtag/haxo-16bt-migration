@@ -17,13 +17,13 @@ On this Mac, use the credentials in `.local/uat-credentials.md`.
 
 Keep the local credentials out of commits, screenshots, logs and test evidence.
 
-Run these commands from the active Cimsense UI task checkout or `/Users/logtag/Documents/cimsense-cloud-ui` when using the main working copy. Use the same configuration for both native platforms.
+Run these commands from the active Cimsense UI task checkout or `/Users/logtag/Documents/cimsense-cloud-ui` when using the main working copy. Use the same configuration for both native platforms. The iOS command below installs on the physical test iPhone, not the simulator. If you use a different connected iPhone, replace the device ID with that phone’s ID.
 
 ```sh
 APP_VARIANT=dev \
 EXPO_PUBLIC_APIBaseURL=https://apicf-logtag-dev.uat.cimsense-cloud.com \
 EXPO_PUBLIC_WhiteLabelOrigin=https://logtag-dev.uat.cimsense-cloud.com \
-npm run ios
+npm run ios -- --device 00008101-00111DE101BA001E
 
 APP_VARIANT=dev \
 EXPO_PUBLIC_APIBaseURL=https://apicf-logtag-dev.uat.cimsense-cloud.com \

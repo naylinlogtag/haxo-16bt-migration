@@ -65,6 +65,10 @@ Legacy references are the behavior baseline. Target references are integration p
 - [ ] Review the diff against the [Cimsense UI coding standards](../coding-standards.md). Check types, file placement, i18n and lifecycle handling where applicable. Record the review outcome.
 - [ ] Record lint, type-check, Jest and diff-check results. Include web and Android/iOS evidence when applicable, or mark each pending check with its reason.
 
+## Physical BLE scenario checklist
+
+- [ ] Use a saved LTD from a verified physical download for the upload and retry checks. The upload itself does not require a BLE connection.
+
 ## Verification strategy
 
 Test progress, cancellation, deduplication and user/team switches. Verify a real interrupted retry and one Drive result with two test teams. Record the expected and observed results under [verification](../verification.md).

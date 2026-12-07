@@ -64,6 +64,11 @@ Legacy references are the behavior baseline. Target references are integration p
 - [ ] Review the diff against the [Cimsense UI coding standards](../coding-standards.md). Check types, file placement, i18n and lifecycle handling where applicable. Record the review outcome.
 - [ ] Record lint, type-check, Jest and diff-check results. Include web and Android/iOS evidence when applicable, or mark each pending check with its reason.
 
+## Physical BLE scenario checklist
+
+- [ ] Verify relevant scan settings with a nearby physical logger and check behavior after reopening the app.
+- [ ] Check the Fixed Asset flow against its task checklist where it uses a physical logger.
+
 ## Verification strategy
 
 Verify advertisement state on hardware, restart and verify settings, and check diagnostic artifacts for relevant information only. Record the expected and observed results under [verification](../verification.md).

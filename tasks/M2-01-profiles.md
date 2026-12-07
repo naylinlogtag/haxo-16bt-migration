@@ -64,6 +64,10 @@ Legacy references are the behavior baseline. Target references are integration p
 - [ ] Review the diff against the [Cimsense UI coding standards](../coding-standards.md). Check types, file placement, i18n and lifecycle handling where applicable. Record the review outcome.
 - [ ] Record lint, type-check, Jest and diff-check results. Include web and Android/iOS evidence when applicable, or mark each pending check with its reason.
 
+## Physical BLE scenario checklist
+
+- [ ] If the task calls for a logger check, hand off a saved profile for physical apply and read-back in M2-02. Profile editing and persistence alone do not require BLE.
+
 ## Verification strategy
 
 Run form and profile contract checks. Reopen the same profile and verify the intent of each of its four slots. Record the expected and observed results under [verification](../verification.md).

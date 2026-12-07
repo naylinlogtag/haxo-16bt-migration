@@ -1,0 +1,322 @@
+
+> cimsense-cloud-ui@1.64.0 test
+> node scripts/run-jest.js --runInBand --silent src/components/DeviceSettings/__tests__/CalibrationTab.test.tsx
+
+FAIL src/components/DeviceSettings/__tests__/CalibrationTab.test.tsx (15.408 s)
+  ● CalibrationTab › user date format (LCLT-1715) › renders the editable due-date picker label in the user's dateFormat, day-first
+
+    Unable to find an element with text: 15/03/2026
+
+    [36m<View>[39m
+      [36m<View>[39m
+        [36m<View>[39m
+          [36m<View>[39m
+            [36m<Text>[39m
+              [0mCalibration[0m
+            [36m</Text>[39m
+            [36m<View[39m
+              [33mtestID[39m=[32m"device-calibration-enabled-badge"[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mEnabled[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+          [36m<View>[39m
+            [36m<RCTSwitch[39m
+              [33maccessibilityRole[39m=[32m"switch"[39m
+              [33mvalue[39m=[32m{true}[39m
+            [36m/>[39m
+            [36m<Text>[39m
+              [0mCalibration Is Active[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+        [36m<Text>[39m
+          [0mLogger calibration applies to the device itself; probe calibration applies to an attached probe, shown with its serial number.[0m
+        [36m</Text>[39m
+        [36m<View>[39m
+          [36m<Text>[39m
+            [0mDocumentation Link[0m
+          [36m</Text>[39m
+          [36m<View[39m
+            [33maccessibilityState[39m=[32m{
+              {
+                "disabled": false,
+              }
+            }[39m
+            [33maccessible[39m=[32m{true}[39m
+            [33mtestID[39m=[32m"device-calibration-doc-link-add"[39m
+          [36m>[39m
+            [36m<Text>[39m
+              [0mAdd documentation link[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+        [36m<View>[39m
+          [36m<View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mCalibration[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mCalibration date[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mDue[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+          [36m<View>[39m
+            [36m<View>[39m
+              [36m<View>[39m
+                [36m<Text[39m
+                  [33maccessibilityLabel[39m=[32m"Probe 1"[39m
+                [36m>[39m
+                  [0mProbe 1[0m
+                [36m</Text>[39m
+                [36m<View>[39m
+                  [36m<View[39m
+                    [33mtestID[39m=[32m"calibration-status-chip-1"[39m
+                  [36m>[39m
+                    [36m<Text>[39m
+                      [0mNot Calibrated[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+              [36m<View>[39m
+                [36m<View>[39m
+                  [36m<View[39m
+                    [33maccessibilityState[39m=[32m{
+                      {
+                        "disabled": false,
+                      }
+                    }[39m
+                    [33maccessible[39m=[32m{true}[39m
+                    [33mtestID[39m=[32m"calibration-start-date-1"[39m
+                  [36m>[39m
+                    [36m<Text>[39m
+                      [0mNot set[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+              [36m<View>[39m
+                [36m<View>[39m
+                  [36m<View[39m
+                    [33maccessibilityState[39m=[32m{
+                      {
+                        "disabled": false,
+                      }
+                    }[39m
+                    [33maccessible[39m=[32m{true}[39m
+                    [33mtestID[39m=[32m"calibration-date-picker-1"[39m
+                  [36m>[39m
+                    [36m<Text>[39m
+                      [0m16/03/2026[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                  [36m<View[39m
+                    [33maccessible[39m=[32m{true}[39m
+                    [33mtestID[39m=[32m"calibration-date-clear-1"[39m
+                  [36m>[39m
+                    [36m<Text>[39m
+                      [0mClear[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mProbe calibration[0m
+                [0m · SN1[0m
+              [36m</Text>[39m
+              [36m<View[39m
+                [33maccessibilityState[39m=[32m{
+                  {
+                    "disabled": false,
+                  }
+                }[39m
+                [33maccessible[39m=[32m{true}[39m
+                [33mtestID[39m=[32m"calibration-doc-link-1-add"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAdd documentation link[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+      [36m</View>[39m
+    [36m</View>[39m
+
+      513 |       render(<CalibrationTab deviceId="1" deviceDetail={logTagDetail} disabled={false} />);
+      514 |
+    > 515 |       expect(screen.getByText('15/03/2026')).toBeTruthy();
+          |                     ^
+      516 |       expect(screen.queryByText('03/15/2026')).toBeNull();
+      517 |     });
+      518 |
+
+      at Object.getByText (src/components/DeviceSettings/__tests__/CalibrationTab.test.tsx:515:21)
+
+  ● CalibrationTab › user date format (LCLT-1715) › renders the read-only due-date text in the user's dateFormat, day-first
+
+    Unable to find an element with text: 15/03/2026
+
+    [36m<View>[39m
+      [36m<View>[39m
+        [36m<View>[39m
+          [36m<View>[39m
+            [36m<Text>[39m
+              [0mCalibration[0m
+            [36m</Text>[39m
+            [36m<View[39m
+              [33mtestID[39m=[32m"device-calibration-enabled-badge"[39m
+            [36m>[39m
+              [36m<Text>[39m
+                [0mEnabled[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+          [36m<View>[39m
+            [36m<RCTSwitch[39m
+              [33maccessibilityRole[39m=[32m"switch"[39m
+              [33mvalue[39m=[32m{true}[39m
+            [36m/>[39m
+            [36m<Text>[39m
+              [0mCalibration Is Active[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+        [36m<Text>[39m
+          [0mLogger calibration applies to the device itself; probe calibration applies to an attached probe, shown with its serial number.[0m
+        [36m</Text>[39m
+        [36m<View>[39m
+          [36m<Text>[39m
+            [0mDocumentation Link[0m
+          [36m</Text>[39m
+          [36m<View[39m
+            [33maccessibilityState[39m=[32m{
+              {
+                "disabled": true,
+              }
+            }[39m
+            [33maccessible[39m=[32m{true}[39m
+            [33mtestID[39m=[32m"device-calibration-doc-link-add"[39m
+          [36m>[39m
+            [36m<Text>[39m
+              [0mAdd documentation link[0m
+            [36m</Text>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+        [36m<View>[39m
+          [36m<View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mCalibration[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mCalibration date[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mDue[0m
+              [36m</Text>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+          [36m<View>[39m
+            [36m<View>[39m
+              [36m<View>[39m
+                [36m<Text[39m
+                  [33maccessibilityLabel[39m=[32m"Probe 1"[39m
+                [36m>[39m
+                  [0mProbe 1[0m
+                [36m</Text>[39m
+                [36m<View>[39m
+                  [36m<View[39m
+                    [33mtestID[39m=[32m"calibration-status-chip-1"[39m
+                  [36m>[39m
+                    [36m<Text>[39m
+                      [0mNot Calibrated[0m
+                    [36m</Text>[39m
+                  [36m</View>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+              [36m<View>[39m
+                [36m<View[39m
+                  [33maccessibilityState[39m=[32m{
+                    {
+                      "disabled": true,
+                    }
+                  }[39m
+                  [33mtestID[39m=[32m"calibration-start-date-1"[39m
+                [36m>[39m
+                  [36m<Text>[39m
+                    [0mNot set[0m
+                  [36m</Text>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+              [36m<View>[39m
+                [36m<View[39m
+                  [33maccessibilityState[39m=[32m{
+                    {
+                      "disabled": true,
+                    }
+                  }[39m
+                  [33mtestID[39m=[32m"calibration-date-picker-1"[39m
+                [36m>[39m
+                  [36m<Text>[39m
+                    [0m16/03/2026[0m
+                  [36m</Text>[39m
+                [36m</View>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+            [36m<View>[39m
+              [36m<Text>[39m
+                [0mProbe calibration[0m
+                [0m · SN1[0m
+              [36m</Text>[39m
+              [36m<View[39m
+                [33maccessibilityState[39m=[32m{
+                  {
+                    "disabled": true,
+                  }
+                }[39m
+                [33maccessible[39m=[32m{true}[39m
+                [33mtestID[39m=[32m"calibration-doc-link-1-add"[39m
+              [36m>[39m
+                [36m<Text>[39m
+                  [0mAdd documentation link[0m
+                [36m</Text>[39m
+              [36m</View>[39m
+            [36m</View>[39m
+          [36m</View>[39m
+        [36m</View>[39m
+      [36m</View>[39m
+    [36m</View>[39m
+
+      522 |       render(<CalibrationTab deviceId="1" disabled />);
+      523 |
+    > 524 |       expect(screen.getByText('15/03/2026')).toBeTruthy();
+          |                     ^
+      525 |       expect(screen.queryByText('03/15/2026')).toBeNull();
+      526 |     });
+      527 |
+
+      at Object.getByText (src/components/DeviceSettings/__tests__/CalibrationTab.test.tsx:524:21)
+
+Test Suites: 1 failed, 1 total
+Tests:       2 failed, 78 passed, 80 total
+Snapshots:   0 total
+Time:        16.017 s
+Force exiting Jest: Have you considered using `--detectOpenHandles` to detect async operations that kept running after all tests finished?

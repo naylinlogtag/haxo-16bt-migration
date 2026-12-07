@@ -1,0 +1,28 @@
+
+> cimsense-cloud-ui@1.64.0 test
+> node scripts/run-jest.js --runInBand --silent src/screens/haxo src/api/haxo src/screens/team/__tests__/teamTabs.test.ts src/components/Header src/screens/dashboard src/i18n
+
+PASS src/screens/dashboard/Dashboard.test.tsx (25.995 s)
+PASS src/screens/haxo/useNearbyLoggers.test.tsx
+PASS src/screens/haxo/NearbyLoggers.test.tsx
+PASS src/api/haxo/discovery.test.ts
+PASS src/i18n/index.test.ts
+PASS src/components/Header/Header.test.tsx
+PASS src/i18n/resources.test.ts
+PASS src/i18n/mapEditorShapeLabels.test.ts
+PASS src/i18n/languages.test.ts
+PASS src/i18n/productTerms.test.ts
+PASS src/i18n/productTerms.wiring.test.ts
+PASS src/i18n/applyDbBundle.test.ts
+PASS src/screens/haxo/NearbyLoggersEntry.test.tsx
+PASS src/api/haxo/HaxoBleClient.test.ts
+PASS src/screens/team/__tests__/teamTabs.test.ts
+PASS src/api/haxo/versionProtocol.test.ts
+
+Test Suites: 16 passed, 16 total
+Tests:       526 passed, 526 total
+Snapshots:   0 total
+Time:        33.057 s
+Force exiting Jest: Have you considered using `--detectOpenHandles` to detect async operations that kept running after all tests finished?
+
+Exit: 0

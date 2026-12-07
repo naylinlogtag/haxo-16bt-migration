@@ -1,0 +1,10 @@
+API local ref: 1c86bc92da53cea4897b34ebddac4f9ae74efb80
+API local catalog status:
+ M CIMSenseCloud.Infrastructure/Data/Seeders/App/SeedData/I18n/frontend-keys.csv
+This PR adds or rewords 36 key(s) in src/i18n/resources/en.ts.
+::error::Keys this PR adds that are missing from the API catalog: screens.nearbyLoggers.waitingForLoggers, screens.nearbyLoggers.clickToConnect, screens.nearbyLoggers.detectedDevices, screens.nearbyLoggers.columns.name, screens.nearbyLoggers.columns.status, screens.nearbyLoggers.columns.temperature, screens.nearbyLoggers.columns.humidity, screens.nearbyLoggers.buttonPressed, screens.nearbyLoggers.connectingToDevice, screens.nearbyLoggers.connectionFailed, screens.nearbyLoggers.backToNearby, screens.nearbyLoggers.loggerDetails, screens.nearbyLoggers.verifiedSerial, screens.nearbyLoggers.lastDetected, screens.team.layout.tabs.nearbyLoggers.
+::error::Keys whose English this PR changes but the API catalog does not match: screens.nearbyLoggers.rangeLabel.
+::error::Open (or update) a cimsense-cloud-api PR that runs 'node scripts/i18n/generate-frontend-key-catalog.mjs' and commits the regenerated CSV. It is paired with this PR by its LCLT ticket key, or add a "Companion API PR: <url>" line to this PR's body.
+Drift exit: 1; shape validation exit: 0
+
+Exit: 1

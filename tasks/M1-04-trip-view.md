@@ -71,6 +71,12 @@ Legacy references are the behavior baseline. Target references are integration p
 - [ ] Review the diff against the [Cimsense UI coding standards](../coding-standards.md). Check types, file placement, i18n and lifecycle handling where applicable. Record the review outcome.
 - [ ] Record lint, type-check, Jest and diff-check results. Include web and Android/iOS evidence when applicable, or mark each pending check with its reason.
 
+## Physical BLE scenario checklist
+
+- [ ] Download the same stopped trip on both phones and compare it with Link.
+- [ ] Interrupt, reconnect to the same logger and verify Retry returns the complete trip.
+- [ ] Record negotiated ATT MTU where observable.
+
 ## Verification strategy
 
 Run UI state tests and compare a stopped physical trip against Link on both phones. Capture the timestamps, values and retry outcome. Record the expected and observed results under [verification](../verification.md).

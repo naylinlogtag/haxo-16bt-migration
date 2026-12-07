@@ -1,0 +1,6 @@
+src/i18n/resources/en.ts:7122:      rangeLabel: 'Read range',
+/Users/logtag/Documents/cimsense-cloud-api/CIMSenseCloud.Infrastructure/Data/Seeders/App/SeedData/I18n/frontend-keys.csv:4069:screens,nearbyLoggers.rangeLabel,Read range
+This PR adds or rewords 36 key(s) in src/i18n/resources/en.ts.
+Every key this PR adds or rewords matches the API catalog.
+
+Exit: 0

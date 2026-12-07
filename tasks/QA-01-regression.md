@@ -63,6 +63,10 @@ Legacy references are the behavior baseline. Target references are integration p
 - [ ] Confirm completed tasks record their reviews against the [Cimsense UI coding standards](../coding-standards.md) or the [API coding and verification rules](../api-workflow.md).
 - [ ] Apply the relevant repo standards to any changes made during QA and record the checks in the owning task.
 
+## Physical BLE scenario checklist
+
+- [ ] Rerun the applicable physical BLE scenarios on both platforms and record regressions, pending checks and approved differences.
+
 ## Verification strategy
 
 Run the R01–R16 matrix and physical checklist. Link independent reports for both operating systems, the authorized cloud environment and regression retests. Record the expected and observed results under [verification](../verification.md).

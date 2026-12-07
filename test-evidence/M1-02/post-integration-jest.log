@@ -1,0 +1,34 @@
+
+> cimsense-cloud-ui@1.64.0 test
+> node scripts/run-jest.js --runInBand --silent src/api/haxo src/screens/haxo src/screens/dashboard src/components/Header src/screens/team/__tests__/teamTabs.test.ts src/utils/__tests__/onboardingPermissions.test.ts src/i18n
+
+watchman warning:  Recrawled this watch 3 times, most recently because:
+MustScanSubDirs UserDroppedTo resolve, please review the information on
+https://facebook.github.io/watchman/docs/troubleshooting.html#recrawl
+To clear this warning, run:
+`watchman watch-del '/Users/logtag/Documents/cimsense-cloud-ui' ; watchman watch-project '/Users/logtag/Documents/cimsense-cloud-ui'`
+
+(node:87157) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS src/screens/dashboard/Dashboard.test.tsx (8.711 s)
+PASS src/api/haxo/HaxoBleClient.test.ts
+PASS src/components/Header/Header.test.tsx
+PASS src/i18n/resources.test.ts
+PASS src/screens/haxo/useNearbyLoggers.test.tsx
+PASS src/screens/haxo/NearbyLoggers.test.tsx
+PASS src/screens/team/__tests__/teamTabs.test.ts
+PASS src/i18n/index.test.ts
+PASS src/i18n/languages.test.ts
+PASS src/screens/haxo/NearbyLoggersEntry.test.tsx
+PASS src/i18n/productTerms.test.ts
+PASS src/api/haxo/discovery.test.ts
+PASS src/i18n/applyDbBundle.test.ts
+PASS src/api/haxo/versionProtocol.test.ts
+PASS src/i18n/productTerms.wiring.test.ts
+PASS src/i18n/mapEditorShapeLabels.test.ts
+
+Test Suites: 16 passed, 16 total
+Tests:       531 passed, 531 total
+Snapshots:   0 total
+Time:        10.547 s
+Force exiting Jest: Have you considered using `--detectOpenHandles` to detect async operations that kept running after all tests finished?

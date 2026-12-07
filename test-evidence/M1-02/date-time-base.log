@@ -1,0 +1,44 @@
+
+> cimsense-cloud-ui@1.64.0 test
+> node scripts/run-jest.js --runInBand --silent src/utils/dateTimeUtils.test.ts
+
+FAIL src/utils/dateTimeUtils.test.ts
+  ● dateTimeUtils › formatUtcToLocal › should use custom format string
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "2024-01-15"
+    Received: "2024-01-16"
+
+      85 |       const utcString = '2024-01-15T14:30:00Z';
+      86 |       const formatted = formatUtcToLocal(utcString, 'yyyy-MM-dd');
+    > 87 |       expect(formatted).toBe('2024-01-15');
+         |                         ^
+      88 |     });
+      89 |
+      90 |     it('should return original string when passed "N/A"', () => {
+
+      at Object.toBe (src/utils/dateTimeUtils.test.ts:87:25)
+
+  ● dateTimeUtils › formatUtcTimestamp › should use custom format string
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "2024-01-15"
+    Received: "2024-01-16"
+
+      138 |       const timestamp = 1705330200000;
+      139 |       const formatted = formatUtcTimestamp(timestamp, 'yyyy-MM-dd');
+    > 140 |       expect(formatted).toBe('2024-01-15');
+          |                         ^
+      141 |     });
+      142 |
+      143 |     it('returns an empty string for invalid timestamps', () => {
+
+      at Object.toBe (src/utils/dateTimeUtils.test.ts:140:25)
+
+Test Suites: 1 failed, 1 total
+Tests:       2 failed, 81 passed, 83 total
+Snapshots:   0 total
+Time:        1.86 s
+Force exiting Jest: Have you considered using `--detectOpenHandles` to detect async operations that kept running after all tests finished?

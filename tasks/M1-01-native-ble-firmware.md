@@ -73,6 +73,12 @@ Legacy references are the behavior baseline. Target references are integration p
 - [x] Review the diff against the [Cimsense UI coding standards](../coding-standards.md). Check types, file placement, i18n and lifecycle handling where applicable. Record the review outcome.
 - [x] Record lint, type-check, Jest and diff-check results. Include web and Android/iOS evidence when applicable, or mark each pending check with its reason.
 
+## Physical BLE scenario checklist
+
+- [ ] Open Nearby Loggers after sign-in and team selection.
+- [ ] Connect to the same logger and confirm firmware and protocol.
+- [ ] Turn Bluetooth off, confirm the recovery message, turn it back on and retry.
+
 ## Verification strategy
 
 Stub NUS version replies and adapter failures in Jest. Run the web export and onboarding regression. Collect the same physical logger’s version reply from both native builds. Record the expected and observed results under [verification](../verification.md).

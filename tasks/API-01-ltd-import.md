@@ -64,6 +64,10 @@ Legacy references are the behavior baseline. Target references are integration p
 - [ ] Follow the API repo's [API coding and verification rules](../api-workflow.md). Record the touched code, changed-file format check, focused tests and results.
 - [ ] Review account access, import routing and duplicate behavior against the reference files. Record unresolved findings and baseline failures.
 
+## Physical BLE scenario checklist
+
+No direct BLE check. Use an LTD from a verified physical download where required by the task.
+
 ## Verification strategy
 
 Use relevant .NET parser/import tests and an authorized API environment. Save the real Link LTD comparison, parse failure details if any, and access and duplicate results. Record the expected and observed results under [verification](../verification.md).

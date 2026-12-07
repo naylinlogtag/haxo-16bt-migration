@@ -23,7 +23,9 @@ Use this tracker to migrate the agreed Android and iOS HAXO-16BT behavior from L
 
 ## Execution and completion
 
-- The primary agent owns selection, handoffs, integration decisions and progress. Delegate independent analysis or review when useful. Assign at most one writer per worktree and keep overlapping changes sequential. Give specialists only the task context they need.
+- Follow the [approval-first workflow](workflow.md#one-task-per-run): present the plan and wait for approval; implement with minimal checks; complete a focused self-review; wait for human physical acceptance; run full verification; obtain local merge authorization; then update progress.
+
+- Use one agent for the entire task. Do not spawn or delegate. Follow the [focused check rules](workflow.md#one-agent-and-focused-checks) and reuse valid evidence.
 - Obtain explicit approval for major architecture or scope changes, breaking API changes, firmware or protocol changes, persisted format changes, destructive work, production deployment and security-sensitive decisions. Continue routine in-scope work and record open technical questions.
 - Use the [quality gates and hardware checklist](verification.md). Record actual commands, artifact locations and results. Separate simulated from physical verification. Record a checkpoint in the task and update [PROGRESS.md](PROGRESS.md) and the task registry after phase, evidence or status changes.
 - Mark `DONE` only after required acceptance, parity, checks, review, documentation and authorized local integration are complete. Leave missing evidence or approvals visible.

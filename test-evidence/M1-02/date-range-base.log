@@ -1,0 +1,44 @@
+
+> cimsense-cloud-ui@1.64.0 test
+> node scripts/run-jest.js --runInBand --silent src/utils/charts/dateRangeUtils.test.ts
+
+FAIL src/utils/charts/dateRangeUtils.test.ts
+  ● clampToVisibilityWindow › clamps to the range-months floor when the span would be too wide — fixed to date
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 2
+
+      41 |     expect(result.getFullYear()).toBe(2024);
+      42 |     expect(result.getMonth()).toBe(2); // March (0-indexed)
+    > 43 |     expect(result.getDate()).toBe(1);
+         |                              ^
+      44 |   });
+      45 |
+      46 |   it('picks the later floor when both limits apply — range-months wins when range is tighter', () => {
+
+      at Object.toBe (src/utils/charts/dateRangeUtils.test.ts:43:30)
+
+  ● clampToVisibilityWindow › prevents month-end overflow — subtracting 3 months from May 31 must land on Mar 1, not Mar 2
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 2
+
+      71 |     expect(result.getFullYear()).toBe(2024);
+      72 |     expect(result.getMonth()).toBe(2); // March (0-indexed)
+    > 73 |     expect(result.getDate()).toBe(1);
+         |                              ^
+      74 |   });
+      75 |
+      76 |   it('prevents month-end overflow in non-leap-year — Oct 31 minus 1 month must not skip to Nov', () => {
+
+      at Object.toBe (src/utils/charts/dateRangeUtils.test.ts:73:30)
+
+Test Suites: 1 failed, 1 total
+Tests:       2 failed, 21 passed, 23 total
+Snapshots:   0 total
+Time:        0.875 s
+Force exiting Jest: Have you considered using `--detectOpenHandles` to detect async operations that kept running after all tests finished?
