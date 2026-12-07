@@ -1,4 +1,6 @@
-# Migration progress
+# Migration progress — historical snapshot
+
+Do not update this file. For current status, open the goal files linked from the [task index](tasks/INDEX.md). Request a fresh summary when needed.
 
 **Last updated** — 2026-12-07 (Pacific/Auckland)
 
@@ -17,4 +19,4 @@
 | Decisions | See [decision records](decisions.md#decision-records) and [open questions](decisions.md#open). |
 | Next action | Start M1-03 readiness when requested. The M1-02 task worktree was removed after preserving its environment file as an ignored backup in the main UI checkout. |
 
-At each phase, blocker, decision, review or evidence change, update the task checkpoint and relevant registry fields. Update this summary before handing off. On resume, read the [workflow checkpoint](workflow.md#resume-checkpoint), inspect the recorded branch and working tree, and compare outstanding evidence with the task. Save detailed evidence in the task or under `reports/`, then link it here when it affects readiness or integration.
+Historical workflow (superseded): At each phase, blocker, decision, review or evidence change, update the task checkpoint and relevant registry fields. Update this summary before handing off. On resume, read the [workflow checkpoint](workflow.md#resume-checkpoint), inspect the recorded branch and working tree, and compare outstanding evidence with the task. Save detailed evidence in the task or under `reports/`, then link it here when it affects readiness or integration.

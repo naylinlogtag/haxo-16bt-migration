@@ -67,6 +67,8 @@ Dates below record when the existing decisions were captured in this framework. 
 | DEC-03 | 2026-12-04 | Move saved trips to the selected team | Use the exact saved Bluetooth LTD and the existing Cimsense LTD API path | Legacy transfer or a new upload path | Verify access, data integrity and duplicate handling through API-01 | API-01, M3-01, M3-02 | Existing migration plan |
 | DEC-04 | 2026-12-04 | Resume workflow without chat history | Make the task registry the execution-status authority. Keep evidence and next action in task checkpoints | Maintain status separately in each task | Refresh the progress rollup from the registry and task evidence | All | Framework convention |
 
+**DEC-04 update:** Each goal file now owns execution status and the resume checkpoint. The index owns order and dependencies only. The progress summary is historical; report from goal files on request.
+
 ## Cross-task questions
 
 | Question | Affected tasks | Resolution required |

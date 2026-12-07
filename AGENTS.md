@@ -4,7 +4,7 @@ Use this tracker to migrate the agreed Android and iOS HAXO-16BT behavior from L
 
 ## Start here
 
-1. Read [PLANS.md](PLANS.md), [PROGRESS.md](PROGRESS.md) and [the task registry](tasks/INDEX.md). Select or resume one eligible task.
+1. Use [the task index](tasks/INDEX.md) and [milestone plan](PLANS.md) to select a task. Resume from that task file and read only the prerequisites needed for readiness.
 2. Read that task, [the execution workflow and flowchart](workflow.md#agentic-workflow-overview) and the relevant implementation repo's applicable `AGENTS.md` files and configuration. Apply [UI coding standards](coding-standards.md) or the [API guide](api-workflow.md).
 3. Open the task's pinned Link sources and relevant target sources. Load the [firmware, simulator or LTD map](README.md#local-haxo-references) only for tasks that need them. Use [agent prompts](agent-prompts.md) to invoke the relevant skill.
 
@@ -27,5 +27,5 @@ Use this tracker to migrate the agreed Android and iOS HAXO-16BT behavior from L
 
 - Use one agent for the entire task. Do not spawn or delegate. Follow the [focused check rules](workflow.md#one-agent-and-focused-checks) and reuse valid evidence.
 - Obtain explicit approval for major architecture or scope changes, breaking API changes, firmware or protocol changes, persisted format changes, destructive work, production deployment and security-sensitive decisions. Continue routine in-scope work and record open technical questions.
-- Use the [quality gates and hardware checklist](verification.md). Record actual commands, artifact locations and results. Separate simulated from physical verification. Record a checkpoint in the task and update [PROGRESS.md](PROGRESS.md) and the task registry after phase, evidence or status changes.
+- Use the [quality gates and hardware checklist](verification.md). Record actual commands, artifact locations and results. Separate simulated from physical verification. Update only the active task file for routine progress. Link screenshots and logs stored in the evidence folder; do not duplicate status in the index, progress report or Confluence.
 - Mark `DONE` only after required acceptance, parity, checks, review, documentation and authorized local integration are complete. Leave missing evidence or approvals visible.

@@ -31,4 +31,4 @@ Each task lists the pages and controls it owns. Use **Devices → Nearby Loggers
 
 ## Task order
 
-Use [the task registry](tasks/INDEX.md) for the ordered list, dependencies and readiness. Use [PLANS.md](PLANS.md) for milestone outcomes and [PROGRESS.md](PROGRESS.md) for the current checkpoint.
+Use [the task index](tasks/INDEX.md) for order and dependencies and [PLANS.md](PLANS.md) for milestone outcomes. Each task file owns its current status and resume checkpoint.

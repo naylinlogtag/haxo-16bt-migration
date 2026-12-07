@@ -4,7 +4,7 @@
 
 **Priority** — 13 in the [task registry](INDEX.md)
 
-**Status and blockers** — [Task registry](INDEX.md). Task-specific capability and input requirements are below.
+**Status** — `TODO`
 
 **Repository** — `cimsense-cloud-ui`
 
@@ -85,7 +85,7 @@ Keep live advertisement values separate from trip data and confirm shared upload
 
 ## Definition of done
 
-The task-specific acceptance checklist and applicable [quality gates](../verification.md#quality-gates) have supporting evidence. Required review findings are resolved or explicitly accepted. Update the task registry and progress after any authorized local integration.
+The task-specific acceptance checklist and applicable [quality gates](../verification.md#quality-gates) have supporting evidence. Required review findings are resolved or explicitly accepted. Record any authorized integration and the final result in this task file.
 
 ## Local handoff and evidence
 

@@ -37,7 +37,7 @@ Record **Pass**, **Fail**, **Blocked**, or **N/A** for each applicable gate. A p
 | G4 Functional verification | Expected and observed task acceptance, platform outcomes and failure/retry cases |
 | G5 Parity | Link comparison or documented approved difference, with integrity and compatibility checks |
 | G6 Code self-review | Review results with file/line evidence. Critical/high findings resolved or explicitly accepted by the user |
-| G7 Traceability | Task checkpoint, registry, progress, decisions and linked evidence agree. Authorized integration recorded where applicable |
+| G7 Traceability | The task file records status, approvals, decisions, linked evidence and the next action. Authorized integration is recorded where applicable |
 
 Review coding standards even when automated checks are unavailable. Record baseline failures separately and investigate any new failures. Keep superseded verification evidence with its build or branch context.
 

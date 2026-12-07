@@ -4,7 +4,11 @@
 
 **Priority** — 1 in the [task registry](INDEX.md)
 
-**Status and blockers** — [Task registry](INDEX.md). Task-specific capability and input requirements are below.
+**Status** — `DONE`
+
+**Readiness or integration** — Integrated locally as `b6cfc743a`.
+
+**Latest verified result** — Both phones read firmware 15.0.A and protocol 19 from the same HAXO. Android scan worked with Location denied and recovered after Bluetooth was restored. 549 post-merge tests passed.
 
 **Repository** — `cimsense-cloud-ui`
 
@@ -108,7 +112,7 @@ Verify subscribe-before-write, wrong service, timeout and cleanup. See RISK-01, 
 
 ## Definition of done
 
-The task-specific acceptance checklist and applicable [quality gates](../verification.md#quality-gates) have supporting evidence. Required review findings are resolved or explicitly accepted. Update the task registry and progress after any authorized local integration.
+The task-specific acceptance checklist and applicable [quality gates](../verification.md#quality-gates) have supporting evidence. Required review findings are resolved or explicitly accepted. Record any authorized integration and the final result in this task file.
 
 ## Local handoff and evidence
 
