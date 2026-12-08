@@ -1,0 +1,18 @@
+Android physical BLE — selected console lines from the user’s messages
+Logger: D01A001008YH
+
+Initial read
+[HAXO trip] {stage: 'pages', expected: 9, validated: 0}
+[HAXO trip] {result: 'complete', completed: true, serial: 'D01A001008YH', firmware: {…}, storedWords: 576, monitoringState: 4, validatedSettingsPages: 4, validatedExcursions: 4, validatedLogPages: 9, intervalMinutes: 5, …}
+Expanded fields: readingCount: 275; markerCount: 13
+first: {atUtc: '2026-12-07T00:24:08.000Z', temperatureC: 26.65, humidityRh: 54.25}
+middle: {atUtc: '2026-12-07T11:49:08.000Z', temperatureC: 22.2, humidityRh: 55.75}
+last: {atUtc: '2026-12-07T23:14:08.000Z', temperatureC: 23.45, humidityRh: 45.95}
+
+Cancellation
+[HAXO trip] {stage: 'pages', expected: 10, validated: 0}
+[HAXO trip] {result: 'CANCELLED', completed: false}
+
+Retry
+[HAXO trip] {stage: 'pages', expected: 10, validated: 0}
+{"result":"complete","completed":true,"serial":"D01A001008YH","firmware":{"major":21,"minor":10,"protocol":19},"storedWords":582,"monitoringState":4,"validatedSettingsPages":4,"validatedExcursions":4,"validatedLogPages":10,"intervalMinutes":5,"readingCount":277,"markerCount":14,"timestampSource":"logger-last-reading","first":{"atUtc":"2026-12-07T00:24:08.000Z","temperatureC":26.65,"humidityRh":54.25},"middle":{"atUtc":"2026-12-07T11:54:08.000Z","temperatureC":22.2,"humidityRh":55.8},"last":{"atUtc":"2026-12-07T23:24:08.000Z","temperatureC":23.15,"humidityRh":47.3}}

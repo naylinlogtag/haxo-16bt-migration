@@ -1,0 +1,14 @@
+iPhone physical BLE — selected console lines from the user’s messages
+Logger: D01A001008YH
+
+Initial read
+[HAXO trip] {stage: 'pages', expected: 10, validated: 0}
+{"result":"complete","completed":true,"serial":"D01A001008YH","firmware":{"major":21,"minor":10,"protocol":19},"storedWords":600,"monitoringState":4,"validatedSettingsPages":4,"validatedExcursions":4,"validatedLogPages":10,"intervalMinutes":5,"readingCount":286,"markerCount":14,"timestampSource":"logger-last-reading","first":{"atUtc":"2026-12-07T00:24:08.000Z","temperatureC":26.65,"humidityRh":54.25},"middle":{"atUtc":"2026-12-07T12:19:08.000Z","temperatureC":22.1,"humidityRh":56.3},"last":{"atUtc":"2026-12-08T00:09:08.000Z","temperatureC":23.2,"humidityRh":51.15}}
+
+Cancellation
+[HAXO trip] {stage: 'pages', expected: 10, validated: 0}
+[HAXO trip] {result: 'CANCELLED', completed: false}
+
+Retry
+[HAXO trip] {stage: 'pages', expected: 1, validated: 0}
+{"result":"complete","completed":true,"serial":"D01A001008YH","firmware":{"major":21,"minor":10,"protocol":19},"storedWords":2,"monitoringState":4,"validatedSettingsPages":4,"validatedExcursions":4,"validatedLogPages":1,"intervalMinutes":5,"readingCount":1,"markerCount":0,"timestampSource":"logger-last-reading","first":{"atUtc":"2026-12-08T00:13:08.000Z","temperatureC":23.4,"humidityRh":51.4},"middle":{"atUtc":"2026-12-08T00:13:08.000Z","temperatureC":23.4,"humidityRh":51.4},"last":{"atUtc":"2026-12-08T00:13:08.000Z","temperatureC":23.4,"humidityRh":51.4}}

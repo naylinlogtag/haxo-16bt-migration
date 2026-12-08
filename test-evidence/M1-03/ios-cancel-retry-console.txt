@@ -1,0 +1,8 @@
+tripDiagnostics.ts:29 [HAXO trip] {stage: 'identity'}
+tripDiagnostics.ts:29 [HAXO trip] {stage: 'metadata'}
+tripDiagnostics.ts:29 [HAXO trip] {stage: 'pages', expected: 1, validated: 0}
+tripDiagnostics.ts:16 [HAXO trip] {result: 'CANCELLED', completed: false}
+tripDiagnostics.ts:29 [HAXO trip] {stage: 'identity'}
+tripDiagnostics.ts:29 [HAXO trip] {stage: 'metadata'}
+tripDiagnostics.ts:29 [HAXO trip] {stage: 'pages', expected: 1, validated: 0}
+VM22:1 {"result":"complete","completed":true,"serial":"D01A001008YH","firmware":{"major":21,"minor":10,"protocol":19},"storedWords":2,"monitoringState":4,"validatedSettingsPages":4,"validatedExcursions":4,"validatedLogPages":1,"intervalMinutes":5,"readingCount":1,"markerCount":0,"timestampSource":"logger-last-reading","first":{"atUtc":"2026-12-08T00:13:08.000Z","temperatureC":23.4,"humidityRh":51.4},"middle":{"atUtc":"2026-12-08T00:13:08.000Z","temperatureC":23.4,"humidityRh":51.4},"last":{"atUtc":"2026-12-08T00:13:08.000Z","temperatureC":23.4,"humidityRh":51.4}}
