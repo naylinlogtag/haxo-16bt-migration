@@ -4,7 +4,7 @@
 
 **Priority** — 4 in the [task registry](INDEX.md)
 
-**Status** — `TODO`
+**Status** — `IN_REVIEW`
 
 **Repository** — `cimsense-cloud-ui`
 
@@ -28,20 +28,20 @@ Download a stored trip and show its timestamped measurements as plain text.
 
 ## Scope
 
-Display identity, status, interval, count and timestamped values with units. Keep the workflow read-only.
+Display logger identity, recorded status, interval, count and timestamped readings with units. Also show MAC address, notes, trip start and download times in UTC, battery level, configured start delay, last recorded temperature, display units and Circular Buffer using data already in the M1-03 result. The summary temperature uses the logger’s display units, and the Readings table keeps explicit °C and %RH units. Keep the workflow read-only and reuse the existing BLE reads.
 
 ## UI pages
 
 Use LogTag Link’s Logger Details screen as the reference for the Trip View’s information hierarchy: put logger identity and status first, then trip metadata and timestamped readings. Use Cimsense Cloud UI’s shared components, theme colors, typography, spacing and navigation. Keep the M1 details and readings text-based; do not add charts, statistics or alarms until M3-03.
 
-- **Existing HAXO Nearby Loggers page** — Add the **Download Trip** action for the selected logger and connect it to the M1-03 read operation.
-- **New HAXO Trip View page** — Show progress, logger identity, status, interval, reading count and the plain-text readings with timestamps and units. Add empty and interrupted states with Retry. Use this page again when M3-01 adds History.
+- **Existing Logger Details page** — Follow Link’s structure. Show logger information first and put the inline trip readings in the section where Link shows its chart. Selecting the logger starts the download automatically after identity verification.
+- **Readings section** — Show the empty or completed readings in Logger Details. Use a dedicated downloading screen for progress, cancellation and Retry. Keep the results component reusable for History.
 
 ## Implementation details
 
-Follow Cimsense’s existing Expo Router stack navigation: **Devices → Nearby Loggers → Trip View**. Push Trip View from Nearby Loggers and use the standard Cimsense stack header and back behavior. Back returns to Nearby Loggers, and Back again returns to Devices. Preserve the selected team and use the existing auth and permission gates. Do not add a new tab or custom navigation stack. When M3-01 opens Trip View from History, use the same screen and return to History on Back.
+Keep **Devices → Nearby Loggers → Logger Details**. Back from Logger Details returns to Nearby Loggers, then Devices, with the same team selected. Use the existing header and auth and permission gates.
 
-1. Use a thin route and a read-only screen backed by M1-03. Show logger serial, model, status, interval, reading count and timestamped readings. Include temperature and RH units and an explicit UTC or local time basis.
+1. Use a read-only section backed by M1-03 within Logger Details. Show logger serial, model, status, interval, reading count and timestamped readings. Include temperature and RH units and an explicit UTC or local time basis.
 2. Represent connecting, downloading, empty, complete and interrupted results. Retry starts a fresh read for the selected serial. Closing the screen releases the active read and discards its partial result.
 3. Compare the same stopped trip in Link and Cimsense. Record the displayed precision, count, first and last timestamps, channel values and recovery outcome for each phone.
 
@@ -58,7 +58,7 @@ Legacy references are the behavior baseline. Target references are integration p
 
 ## Acceptance checklist
 
-- [ ] On Android and iOS, open Trip View from Nearby Loggers. Verify the standard Cimsense header and Back behavior return to Nearby Loggers and then Devices without changing the selected team.
+- [ ] On Android and iOS, open Logger Details from Nearby Loggers and download the trip inline. Verify the standard Cimsense header and Back behavior return to Nearby Loggers and then Devices without changing the selected team.
 
 - [ ] Compare the Trip View with LogTag Link’s Logger Details on Android and iOS. Verify that the information order and interactions in this task’s scope are familiar while the screen looks and behaves like Cimsense. Record intentional differences in the handoff.
 
@@ -87,9 +87,29 @@ An interrupted download must not surface as complete. Verify time basis and unit
 
 ## Progress and decisions
 
-- Current phase and last checkpoint — Not started
-- Next action and remaining inputs — See the [task registry](INDEX.md) and dependency list
-- Decisions or discoveries — Pending. Link approved changes to [the decision record](../decisions.md#decision-records).
+- Current phase and last checkpoint — Plan and upstream merge approved on 10 December 2026. Trip View implemented locally, focused checks passed and self-review complete. Awaiting Android and iPhone physical acceptance.
+- Next action and remaining inputs — Run the physical checklist below. A stopped logger and equivalent saved Link export are needed for exact stopped-trip parity. Run full verification after the user accepts.
+- Decisions or discoveries — M1-02 and M1-03 are DONE. Use the verified Nearby Logger selection and M1-03 reader. Link puts identity and status before trip details and shows download progress and cancellation. Propose UTC and Link CSV display precision while preserving decoder precision.
+
+### Proposed implementation and verification
+
+After the plan is approved and the M1-04 worktree is created, copy the existing ignored `.env.local` from the main Cimsense UI checkout into the task worktree for LogTag Dev UAT login prefills. Verify Git ignores the destination before using it. Keep the file contents out of logs, evidence and commits.
+
+1. Start the trip read automatically after logger selection verifies identity. Show progress on a dedicated downloading screen. When the read completes, show the readings in the chart area of Logger Details. Use the existing native route, account and Devices permission guards, shared Cimsense header and Back behavior.
+2. Reuse the M1-03 reader and typed errors. Coordinate scan, identity read and trip read cleanup so that no two native BLE operations compete. Show connecting, download progress, empty, complete and interrupted states. Retry uses a fresh read of the same serial. Cancel pending work on Back, background or team/session change and ignore late results.
+3. Show identity and recorded status first, then interval, reading count and a virtualized text list with UTC timestamps and explicit channel units. Use Link-equivalent display precision, keep raw decoder precision, and handle invalid samples and temperature-only trips. Keep presentation reusable for History. Use existing translation keys where applicable and check new keys against the API catalog before proposing any companion update.
+4. Run focused Jest and diff checks, then self-review. On both phones, verify navigation, team preservation, complete and empty states, cancellation and retry. Compare the same stopped trip with Link where available and record ATT MTU where observable. Use saved Link overlap for running-trip comparisons only. After physical acceptance, run full lint, type-check, Jest, web export and applicable native/simulator checks. Request separate authorization for local integration.
+
+### Physical acceptance handoff
+
+Use the supplied Link screenshots as the layout reference. The downloading screen centers progress and keeps Cancel near the bottom. Logger Details keeps the Cimsense title bar and Back fixed above one continuous stack of alternating rows with bold inline labels. The rows show the logger name, serial, MAC address, model, notes, firmware, protocol, UTC start and download times, recorded status, battery, configured start delay, logging interval, reading count, last recorded temperature, display units and Circular Buffer. Check those values against the Link reference where available. Empty trips do not display a start date as if a reading had been taken. The text Readings table follows in the chart area. Advertised live readings remain visible in Nearby Loggers.
+
+Use the [development sign-in and install commands](../decisions.md#development-sign-in) from the M1-04 worktree. The local iOS Debug project already uses the same test bundle identifier as M1-03. Keep the existing generated project when building. No diagnostics flag is needed for Trip View.
+
+1. On Android and iPhone, sign in to LogTag Dev UAT and select a test team. From Devices, open Nearby Loggers, select the logger, verify its serial in Logger Details and confirm the trip starts automatically. Check that a dedicated downloading screen shows progress and Cancel before Logger Details opens. After completion, verify readings sit below the logger information in the chart area.
+2. Check the recorded status, interval, reading count, UTC timestamps and units. Compare the same stopped trip with a matching Link export when available. If the logger is running, compare only overlapping samples. Test zero readings if an empty logger is available.
+3. Interrupt a download with Cancel while it is still reading, or move out of BLE range. Verify the interruption state and that no partial result appears. Restore range if needed and tap Retry. A complete trip should appear for the same serial. Record ATT MTU if available from the native logs.
+4. Use Back to return to Nearby Loggers and then Devices. Check that the selected team stays the same and scan resumes after the read releases BLE.
 
 ## Definition of done
 
@@ -97,10 +117,10 @@ The task-specific acceptance checklist and applicable [quality gates](../verific
 
 ## Local handoff and evidence
 
-- Base commit, task branch, worktree and commit — Pending
-- Changed files and summary — Pending
-- Code references used and behavior preserved or intentionally changed — Pending
-- Coding-standard review outcome — Pending
-- Commands and outcomes — Pending
-- Device, simulator or API evidence, as applicable — Pending
-- Review findings, pending checks and next action — Pending
+- Base commit, task branch, worktree and commit — Merged upstream `9df0dffef` into the local integration branch as `d576b27d9`. M1-04 is uncommitted on `feat/m1-04-trip-view` in `/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-04`. The integration checkout retains its lockfile edit.
+- Changed files and summary — Added an inline Readings section to verified Logger Details at the user’s direction. Reused the existing route and navigation. Added read progress and results, BLE cleanup coordination, translations and focused tests. The ignored worktree holds the existing login prefill and a generated iOS Debug project using `com.naylin.cimsense.local`.
+- Code references used and behavior preserved or intentionally changed — Checked Link `release/1.2.0` at `779dd74`, including Logger Details rows, Downloading View and logger text export. Reused the Cimsense Nearby Loggers flow, shared Header, UTC time formatter and M1-03 reader. Trip View uses one-decimal Link export rounding and leaves raw decoder values untouched.
+- Coding-standard review outcome — Self-reviewed native and account scoping, navigation, BLE scan cleanup and subscription lifecycle, cancellation and stale results, display precision and translations. Fixed scoped lint findings and checked the final diff including new files.
+- Commands and outcomes — `npm test -- --runInBand --watchman=false src/screens/haxo src/api/haxo` passed 89 tests across eight suites. Scoped ESLint, diff whitespace check and `plutil -lint` passed. Expo iOS prebuild with `--no-install` generated the local project without changes to package.json. Full lint, type-check, Jest and native/web builds are pending physical acceptance.
+- Device, simulator or API evidence, as applicable — Physical Trip View evidence is pending. `catalog-drift.js check` found 47 new English keys missing from the current local API catalog and 16 unrelated pre-existing keys. A companion API catalog update is needed before opening a PR. The API checkout was not changed.
+- Review findings, pending checks and next action — Awaiting human physical acceptance. Record screenshots and relevant logs in `test-evidence/M1-04/`. Full verification and the authorization to commit and merge M1-04 are later checkpoints.
