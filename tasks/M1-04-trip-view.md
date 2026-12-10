@@ -4,7 +4,7 @@
 
 **Priority** — 4 in the [task registry](INDEX.md)
 
-**Status** — `IN_REVIEW`
+**Status** — `DONE`
 
 **Repository** — `cimsense-cloud-ui`
 
@@ -58,7 +58,7 @@ Legacy references are the behavior baseline. Target references are integration p
 
 ## Acceptance checklist
 
-- [ ] On Android and iOS, open Logger Details from Nearby Loggers and download the trip inline. Verify the standard Cimsense header and Back behavior return to Nearby Loggers and then Devices without changing the selected team.
+- [x] On Android and iOS, open Logger Details from Nearby Loggers and download the trip on the dedicated download screen. Verify the standard Cimsense header and Back behavior return to Nearby Loggers and then Devices without changing the selected team.
 
 - [ ] Compare the Trip View with LogTag Link’s Logger Details on Android and iOS. Verify that the information order and interactions in this task’s scope are familiar while the screen looks and behaves like Cimsense. Record intentional differences in the handoff.
 
@@ -68,13 +68,13 @@ Legacy references are the behavior baseline. Target references are integration p
 
 ## Coding standards and local review
 
-- [ ] Review the diff against the [Cimsense UI coding standards](../coding-standards.md). Check types, file placement, i18n and lifecycle handling where applicable. Record the review outcome.
-- [ ] Record lint, type-check, Jest and diff-check results. Include web and Android/iOS evidence when applicable, or mark each pending check with its reason.
+- [x] Review the diff against the [Cimsense UI coding standards](../coding-standards.md). Check types, file placement, i18n and lifecycle handling where applicable. Record the review outcome.
+- [x] Record lint, type-check, Jest and diff-check results. Include web and Android/iOS evidence when applicable, or mark each pending check with its reason.
 
 ## Physical BLE scenario checklist
 
 - [ ] Download the same stopped trip on both phones and compare it with Link.
-- [ ] Interrupt, reconnect to the same logger and verify Retry returns the complete trip.
+- [x] Interrupt, reconnect to the same logger and verify Retry returns the complete trip.
 - [ ] Record negotiated ATT MTU where observable.
 
 ## Verification strategy
@@ -87,8 +87,8 @@ An interrupted download must not surface as complete. Verify time basis and unit
 
 ## Progress and decisions
 
-- Current phase and last checkpoint — Plan and upstream merge approved on 10 December 2026. Trip View implemented locally, focused checks passed and self-review complete. Awaiting Android and iPhone physical acceptance.
-- Next action and remaining inputs — Run the physical checklist below. A stopped logger and equivalent saved Link export are needed for exact stopped-trip parity. Run full verification after the user accepts.
+- Current phase and last checkpoint — Physical acceptance and local integration were approved on 11 December 2026. Locally integrated as `1a74613c9`. All 129 focused regression tests passed after integration.
+- Next action and remaining inputs — Physical empty trip, exact stopped-trip parity and negotiated ATT MTU remain pending under the approved physical scope. The companion API translation catalog update remains pending before opening a PR.
 - Decisions or discoveries — M1-02 and M1-03 are DONE. Use the verified Nearby Logger selection and M1-03 reader. Link puts identity and status before trip details and shows download progress and cancellation. Propose UTC and Link CSV display precision while preserving decoder precision.
 
 ### Proposed implementation and verification
@@ -117,10 +117,10 @@ The task-specific acceptance checklist and applicable [quality gates](../verific
 
 ## Local handoff and evidence
 
-- Base commit, task branch, worktree and commit — Merged upstream `9df0dffef` into the local integration branch as `d576b27d9`. M1-04 is uncommitted on `feat/m1-04-trip-view` in `/Users/logtag/Documents/mine/haxo-ui-worktrees/haxo-m1-04`. The integration checkout retains its lockfile edit.
-- Changed files and summary — Added an inline Readings section to verified Logger Details at the user’s direction. Reused the existing route and navigation. Added read progress and results, BLE cleanup coordination, translations and focused tests. The ignored worktree holds the existing login prefill and a generated iOS Debug project using `com.naylin.cimsense.local`.
+- Base commit, task branch, worktree and commit — Base `d576b27d9` includes upstream `9df0dffef`. Task branch `feat/m1-04-trip-view` was committed as `1a74613c9` and fast-forwarded into `feat/haxo-16bt-support`. The existing integration lockfile edit was restored and verified byte for byte. The completed task worktree was removed and the task branch was retained.
+- Changed files and summary — Added an inline Readings section to verified Logger Details at the user’s direction. Reused the existing route and navigation. Added read progress and results, BLE cleanup coordination, translations and focused tests. Physical testing used the ignored login prefill and a generated iOS Debug project using `com.naylin.cimsense.local`.
 - Code references used and behavior preserved or intentionally changed — Checked Link `release/1.2.0` at `779dd74`, including Logger Details rows, Downloading View and logger text export. Reused the Cimsense Nearby Loggers flow, shared Header, UTC time formatter and M1-03 reader. Trip View uses one-decimal Link export rounding and leaves raw decoder values untouched.
 - Coding-standard review outcome — Self-reviewed native and account scoping, navigation, BLE scan cleanup and subscription lifecycle, cancellation and stale results, display precision and translations. Fixed scoped lint findings and checked the final diff including new files.
-- Commands and outcomes — `npm test -- --runInBand --watchman=false src/screens/haxo src/api/haxo` passed 89 tests across eight suites. Scoped ESLint, diff whitespace check and `plutil -lint` passed. Expo iOS prebuild with `--no-install` generated the local project without changes to package.json. Full lint, type-check, Jest and native/web builds are pending physical acceptance.
-- Device, simulator or API evidence, as applicable — Physical Trip View evidence is pending. `catalog-drift.js check` found 47 new English keys missing from the current local API catalog and 16 unrelated pre-existing keys. A companion API catalog update is needed before opening a PR. The API checkout was not changed.
-- Review findings, pending checks and next action — Awaiting human physical acceptance. Record screenshots and relevant logs in `test-evidence/M1-04/`. Full verification and the authorization to commit and merge M1-04 are later checkpoints.
+- Commands and outcomes — `npm test -- --runInBand --watchman=false src/screens/haxo src/api/haxo` passed 89 tests across eight suites. Scoped ESLint, diff whitespace check and `plutil -lint` passed. Expo iOS prebuild with `--no-install` generated the local project without changes to package.json. See the [full verification record](../test-evidence/M1-04/full-verification.md) for full Jest, follow-up checks, type-check, lint, web export and Android/iOS Debug build results.
+- Device, simulator or API evidence, as applicable — [iPhone physical evidence](../test-evidence/M1-04/README.md) shows automatic download, Logger Details, cancellation, Retry started, and rejection of a non-HAXO firmware reply. The user confirmed that iPhone Retry completes for the same serial and that Back returns to Nearby Loggers with scan recovery. Android screenshots confirm automatic download, Logger Details, cancellation, Retry started and rejection of a non-HAXO firmware reply. The user confirmed Android Retry completion for the same serial, Android Back and scan recovery, and team preservation on return to Devices on both phones. `catalog-drift.js check` found 45 new English keys missing from the current local API catalog and 16 unrelated pre-existing keys. A companion API catalog update is needed before opening a PR. The API checkout was not changed.
+- Review findings, pending checks and next action — [Full verification and post-merge results](../test-evidence/M1-04/full-verification.md) include the approved physical limitations, remaining type-check diagnostics, the onboarding permissions assertion reproduced on the base, and the pending API catalog follow-up. Integration was local only.
