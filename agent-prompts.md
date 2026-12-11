@@ -11,7 +11,9 @@ Start with the first prompt in a Codex session opened at the tracker root. Keep 
 ```text
 Read AGENTS.md and workflow.md. Resume the recorded checkpoint or pick the next
 eligible task. Investigate the task, Link behavior, Cimsense code, dependencies
-and test requirements. Present the implementation plan and wait for my approval.
+and test requirements. Identify the owning repo and any API companion. For API
+work, read api-workflow.md and use the API integration branch and test gates.
+Present the implementation plan and wait for my approval.
 Do not start implementation before I approve.
 ```
 

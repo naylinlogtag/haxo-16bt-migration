@@ -9,7 +9,7 @@ This index lists task order and dependencies. Each linked task file is the sourc
 | [M1-03](M1-03-trip-decoder.md) | Protocol-19 trip decoder | M1 | 3 | M1-01 |
 | [M1-04](M1-04-trip-view.md) | Plain-text Trip View and retry | M1 | 4 | M1-02, M1-03 |
 | [API-01](API-01-ltd-import.md) | HAXO-16BT LTD import | API | 5 | None |
-| [M2-01](M2-01-profiles.md) | Reusable HAXO profiles | M2 | 6 | M1-04 |
+| [M2-01](M2-01-profiles.md) | Reusable HAXO profiles | M2 | 6 | M1-04 and the [M2-01 API companion](M2-01-profiles.md#api-companion) before integrated UI acceptance |
 | [M2-02](M2-02-deploy-start-stop.md) | Deploy profile and Start/Stop | M2 | 7 | M2-01 |
 | [M2-03](M2-03-registration-rename.md) | Registration and rename | M2 | 8 | M1-02, M2-02 |
 | [M3-01](M3-01-history.md) | Offline History and local LTD | M3 | 9 | M1-04 |

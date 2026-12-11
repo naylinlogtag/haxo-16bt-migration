@@ -15,9 +15,9 @@ Use lowercase, hyphenated branch names. This project reuses Conventional Commit 
 | `feat/m1-01-native-ble-firmware` | Example local task branch, created from the integration branch |
 | Next `<type>/<task-id>-<short-summary>` branch | Created from the integration branch after accepted work is integrated |
 
-## Upstream preflight for new UI work
+## Upstream preflight for new UI or API work
 
-Before starting each new Cimsense Cloud UI migration goal or task, run this preflight in the UI repository. It applies even when the local integration branch already exists. Do not create the new task branch from a stale integration tip.
+Before starting each new Cimsense migration goal or task, run this preflight in the repository that owns it. The UI and API repositories each keep their own local `feat/haxo-16bt-support` integration branch. It applies even when the local integration branch already exists. Do not create the new task branch from a stale integration tip.
 
 1. Run `git fetch origin` to refresh `origin/main`. If the fetch fails, report the error and use the available approval path. Do not treat a cached ref as current.
 2. If `feat/haxo-16bt-support` does not exist, create it with `git branch feat/haxo-16bt-support origin/main`. This preserves the current checkout and local edits. If it exists, check it with `git merge-base --is-ancestor origin/main feat/haxo-16bt-support`. Exit code 0 means the branch already includes the fetched upstream tip; exit code 1 means it needs syncing. Diagnose other errors before continuing.
@@ -37,7 +37,7 @@ git worktree add -b feat/m1-01-native-ble-firmware \
 
 Record the base commit when creating the task branch. For review, run `git status --short` and `git diff <base-commit>` in the task worktree. Check any untracked files listed by Git separately. After approval, integrate the task locally from a clean checkout of `feat/haxo-16bt-support`. Use `git merge --ff-only <task-branch>` when the task can fast-forward. If the base moved, review the divergence and resolve it before integration. Start the next task from the updated integration branch.
 
-Keep all migration branches, commits, diffs, and evidence local. Fetching upstream is for refreshing the base. A task alone does not authorize commits, merges, pushes, PRs, publishing, issue updates or deployments. Obtain explicit user authorization for each applicable Git or deployment action. API-01 uses a separate local branch in `cimsense-cloud-api` because it changes a different repo.
+Keep all migration branches, commits, diffs, and evidence local. Fetching upstream is for refreshing the base. A task alone does not authorize commits, merges, pushes, PRs, publishing, issue updates or deployments. Obtain explicit user authorization for each applicable Git or deployment action. Use a separate task branch in `cimsense-cloud-api` for API-01 or any separately approved API companion work. Base it on the API integration branch.
 
 ## Remove task worktrees after completion
 

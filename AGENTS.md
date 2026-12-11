@@ -11,7 +11,9 @@ Use this tracker to migrate the agreed Android and iOS HAXO-16BT behavior from L
 ## Repository locations
 
 - **LogTag Link legacy reference** — `/Users/logtag/Documents/LogTag-Link`, branch `release/1.2.0`. Inspect it read-only using Git references so the current checkout stays in place. Use task-pinned commits for reproducible comparisons and record relevant differences found on the release branch.
-- **Cimsense Cloud UI implementation** — `/Users/logtag/Documents/cimsense-cloud-ui`. Before starting each new UI migration goal or task, complete the [upstream preflight](git-workflow.md#upstream-preflight-for-new-ui-work). Create the task branch only after the local HAXO integration branch includes the freshly fetched `origin/main`. See [Git workflow](git-workflow.md) and the [native development commands](decisions.md#development-sign-in).
+- **Cimsense Cloud UI implementation** — `/Users/logtag/Documents/cimsense-cloud-ui`. Before starting each new UI migration goal or task, complete the [upstream preflight](git-workflow.md#upstream-preflight-for-new-ui-or-api-work). Create the task branch only after the local HAXO integration branch includes the freshly fetched `origin/main`. See [Git workflow](git-workflow.md) and the [native development commands](decisions.md#development-sign-in).
+
+- **Cimsense Cloud API implementation** — `/Users/logtag/Documents/cimsense-cloud-api`. Apply the same upstream preflight against the API repository and follow the [API task guide](api-workflow.md).
 
 ## Engineering boundaries
 
