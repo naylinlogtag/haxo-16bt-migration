@@ -2,7 +2,7 @@
 
 **Milestone** — M3
 
-**Priority** — 9 in the [task registry](INDEX.md)
+**Priority** — 10 in the [task registry](INDEX.md)
 
 **Status** — `TODO`
 

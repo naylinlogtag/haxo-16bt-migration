@@ -2,7 +2,7 @@
 
 **Milestone** — QA
 
-**Priority** — 15 in the [task registry](INDEX.md)
+**Priority** — 16 in the [task registry](INDEX.md)
 
 **Status** — `TODO`
 

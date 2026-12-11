@@ -2,7 +2,7 @@
 
 **Milestone** — M3
 
-**Priority** — 10 in the [task registry](INDEX.md)
+**Priority** — 11 in the [task registry](INDEX.md)
 
 **Status** — `TODO`
 
@@ -10,13 +10,13 @@
 
 **Requirements** — R13, R16
 
-**Depends on** — [M3-01](M3-01-history.md) for local storage, [API-01](API-01-ltd-import.md) for final integration
+**Depends on** — [M3-01](M3-01-history.md) for local storage, [API-02](API-02-ltd-import.md) for final integration
 
 **Required capabilities and inputs** — Team API/Drive, real LTD and two test teams
 
 **Estimated complexity** — High. Planning estimate.
 
-**Parallel execution** — UI preparation after M3-01 with agreed API contract. Final integration requires API-01.
+**Parallel execution** — UI preparation after M3-01 with agreed API contract. Final integration requires API-02.
 
 ## Context
 
@@ -38,7 +38,7 @@ Use POST /api/v1/ltd-imports and the existing LTD viewer. Add progress, cancella
 ## Implementation details
 
 1. Use the existing team LTD upload and Drive viewer. Capture the original user/team and exact saved file before starting. Recheck scope before upload or retry. A session or team change must prevent an old attempt from updating the new user's queue.
-2. Show progress, cancellation and retry based on the transport and API contract. A timeout or lost response can occur after the API creates a receipt. Reconcile the outcome with API-01 before retry or use the confirmed duplicate behavior. Preserve the original file and captured status.
+2. Show progress, cancellation and retry based on the transport and API contract. A timeout or lost response can occur after the API creates a receipt. Reconcile the outcome with API-02 before retry or use the confirmed duplicate behavior. Preserve the original file and captured status.
 3. Verify a real interrupted upload, original-user retry, one imported trip, and access from the intended team only. Keep local BLE completion and cloud upload results distinct.
 
 ## Code references
@@ -75,7 +75,7 @@ Test progress, cancellation, deduplication and user/team switches. Verify a real
 
 ## Risks and edge cases
 
-An old account's request must not update the next account's queue. Resolve lost-response behavior with API-01. See RISK-05. See the [risk register](../risks.md).
+An old account's request must not update the next account's queue. Resolve lost-response behavior with API-02. See RISK-05. See the [risk register](../risks.md).
 
 ## Progress and decisions
 

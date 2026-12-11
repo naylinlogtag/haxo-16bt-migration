@@ -50,9 +50,9 @@ Use only an authorized UAT test account. Expo can embed `EXPO_PUBLIC_*` values i
 | --- | --- |
 | Confirm the actual name of the local integration branch | M1-01 setup |
 | Verify native sign-in and test team access on both phones using the commands above | M1-01 setup |
-| Check whether cloud profiles need schema changes for HAXO settings and untouched alarm slots | M2-01 |
+| Check whether cloud profiles need schema changes for HAXO settings and untouched alarm slots | API-01 / M2-01 |
 | Verify how both phones obtain the MAC required by registration. Check whether team-wide descriptions are acceptable for users with area restrictions. | M2-03 |
-| Confirm whether the M3 reference to visibility in LogTag Online® is a release check. The selected upload path is the Cimsense LTD API. | API-01 / M3-02 |
+| Confirm whether the M3 reference to visibility in LogTag Online® is a release check. The selected upload path is the Cimsense LTD API. | API-02 / M3-02 |
 | Confirm if the product will offer a combined Download and Stop Monitoring action. If offered, capture a fresh status after the confirmed stop. | M2-02 / M3-02 |
 
 
@@ -64,7 +64,7 @@ Dates below record when the existing decisions were captured in this framework. 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | DEC-01 | 2026-12-04 | Local work with parallel development | Use a local HAXO integration branch and scoped task branches. Keep tracker and evidence local | Shared feature branches and external PRs | Review locally and obtain explicit integration permission | All | User direction |
 | DEC-02 | 2026-12-04 | Mirror Link outcomes in Cimsense | Require sign-in and team selection for native HAXO. Preserve offline reopening after sign-in | Explicit signed-out workflow | Defer signed-out access. Leave web and other onboarding compatible | M1 and M3 | Existing migration plan |
-| DEC-03 | 2026-12-04 | Move saved trips to the selected team | Use the exact saved Bluetooth LTD and the existing Cimsense LTD API path | Legacy transfer or a new upload path | Verify access, data integrity and duplicate handling through API-01 | API-01, M3-01, M3-02 | Existing migration plan |
+| DEC-03 | 2026-12-04 | Move saved trips to the selected team | Use the exact saved Bluetooth LTD and the existing Cimsense LTD API path | Legacy transfer or a new upload path | Verify access, data integrity and duplicate handling through API-02 | API-02, M3-01, M3-02 | Existing migration plan |
 | DEC-04 | 2026-12-04 | Resume workflow without chat history | Make the task registry the execution-status authority. Keep evidence and next action in task checkpoints | Maintain status separately in each task | Refresh the progress rollup from the registry and task evidence | All | Framework convention |
 
 **DEC-04 update:** Each goal file now owns execution status and the resume checkpoint. The index owns order and dependencies only. The progress summary is historical; report from goal files on request.

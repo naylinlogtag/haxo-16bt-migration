@@ -37,7 +37,7 @@ Identify the owning repo during planning. Use the [shared Git preflight](git-wor
 
 When UI work depends on an API change, present the contract, affected repositories, order of work and verification in the plan. Obtain explicit approval for API changes before implementing them. Verify the API contract in a local or authorized test environment before relying on it for integrated UI acceptance. Keep the same checkpoints for minimal checks, self-review, applicable hands-on acceptance, full verification and authorized local integration. Use [API-specific checks](api-workflow.md) for server work and record separate evidence for each repo. For native tests against the local API, follow the [physical iPhone setup](api-workflow.md#run-the-local-api-with-a-physical-iphone). For an API-only task, agree on the applicable acceptance test, such as a real fixture import or a signed-in API flow.
 
-**M2-01 has an API companion.** The profile API must allow HAXO-16BT profile creation and updates while preserving BLE-only deployment. Verify that every HAXO setting and all four alarm slot intents round-trip before closing M2-01. Keep this work separate from API-01 LTD import. See the [M2-01 API checkpoint](tasks/M2-01-profiles.md#api-companion).
+**M2-01 depends on [API-01](tasks/API-01-haxo-profile-api.md).** Verify HAXO-16BT profile eligibility and all four alarm slot intents against the API before integrated UI acceptance. [API-02](tasks/API-02-ltd-import.md) covers LTD import in Milestone 3.
 
 ## One agent and focused checks
 

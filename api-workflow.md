@@ -1,18 +1,18 @@
 # API task guide
 
-Use the API repo's `.editorconfig`, the SDK in `global.json`, and the formatting and build/test commands in `.github/workflows/pr_build_test.yml`. Match existing endpoint, parser, import and result-mapping patterns. Keep account access and duplicate behavior covered by focused tests. For API-01, record changed-file `dotnet format --verify-no-changes` results and relevant LTD parser and API unit-test results. Use the integration workflow for account, retry and import behaviors that need the full service or database. Record any unavailable check with its reason.
+Use the API repo's `.editorconfig`, the SDK in `global.json`, and the formatting and build/test commands in `.github/workflows/pr_build_test.yml`. Match existing endpoint, parser, import and result-mapping patterns. Keep account access and duplicate behavior covered by focused tests. For API-02, record changed-file `dotnet format --verify-no-changes` results and relevant LTD parser and API unit-test results. Use the integration workflow for account, retry and import behaviors that need the full service or database. Record any unavailable check with its reason.
 
 ## Local branches and worktrees
 
-Use the [shared Git workflow](git-workflow.md) from the API repository. Fetch API `origin/main` and check integration-branch ancestry before each task. Use `feat/haxo-16bt-support` as the API integration branch and name task branches `<type>/<task-id>-<short-summary>`, for example `feat/api-01-ltd-import`. Use a task worktree when the main checkout contains local edits. For local tests, copy any needed ignored Development settings into the task worktree and verify Git ignores them before running the API.
+Use the [shared Git workflow](git-workflow.md) from the API repository. Fetch API `origin/main` and check integration-branch ancestry before each task. Use `feat/haxo-16bt-support` as the API integration branch and name task branches `<type>/<task-id>-<short-summary>`, for example `feat/api-01-haxo-profile-api` or `feat/api-02-ltd-import`. Use a task worktree when the main checkout contains local edits. For local tests, copy any needed ignored Development settings into the task worktree and verify Git ignores them before running the API.
 
 Follow the same plan, verification and local merge approval steps as UI work. Keep UI and API commits in their respective repositories.
 
 ## API companion to a UI task
 
-Record the API companion in the owning task. Use a separate API branch and worktree, even when both changes share a task ID. Capture the contract and required approvals before implementation. Start with focused endpoint or service tests and a diff check before self-review. After acceptance, run the applicable API build, formatting, unit and integration checks. Record the test environment and confirm API compatibility before the UI integration acceptance is complete.
+Link the API task from the consuming UI task. Use a separate API branch and worktree. Capture the contract and required approvals before implementation. Start with focused endpoint or service tests and a diff check before self-review. After acceptance, run the applicable API build, formatting, unit and integration checks. Record the test environment and confirm API compatibility before the UI integration acceptance is complete.
 
-For [M2-01](tasks/M2-01-profiles.md#api-companion), verify HAXO model eligibility, profile CRUD, all four alarm slot intents, and that BLE deployment remains the supported path. Keep local environment setup issues visible in the evidence.
+For [API-01](tasks/API-01-haxo-profile-api.md), verify HAXO model eligibility, profile CRUD, all four alarm slot intents, and BLE-only deployment before integrated M2-01 acceptance. Keep local environment setup issues visible in the evidence.
 
 ## Run the local API with a physical iPhone
 

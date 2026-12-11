@@ -1,8 +1,8 @@
-# API-01 — Verify and add HAXO-16BT LTD import support
+# API-02 — Verify and add HAXO-16BT LTD import support
 
-**Milestone** — API
+**Milestone** — M3
 
-**Priority** — 5 in the [task registry](INDEX.md)
+**Priority** — 9 in the [task registry](INDEX.md)
 
 **Status** — `TODO`
 
@@ -18,7 +18,7 @@
 
 **Estimated complexity** — High. Planning estimate.
 
-**Parallel execution** — Independent repo in Week 2 after inputs are ready.
+**Parallel execution** — Independent of M3-01 once the required inputs are available. Early compatibility investigation can start when the fixture and test environment are ready.
 
 ## Context
 
@@ -30,7 +30,7 @@ Import a real HAXO-16BT LTD through the existing authenticated endpoint for the 
 
 ## Scope
 
-Start compatibility work in Week 2. Use the existing LTD import path and the Link Bluetooth byte map in [Local HAXO references](../README.md#local-haxo-references) to check the parser against the real reference file. Record the parser, capability or contract changes the UI depends on.
+Run the compatibility investigation when the real Link LTD and authorized test environment are ready. Use the existing LTD import path and the Link Bluetooth byte map in [Local HAXO references](../README.md#local-haxo-references) to check the parser against the real reference file. Record the parser, capability or contract changes the UI depends on.
 
 ## UI pages
 

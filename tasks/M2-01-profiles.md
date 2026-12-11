@@ -6,11 +6,11 @@
 
 **Status** — `TODO`
 
-**Repositories** — `cimsense-cloud-ui` and separately approved companion work in `cimsense-cloud-api`
+**Repository** — `cimsense-cloud-ui`
 
 **Requirements** — R08
 
-**Depends on** — [M1-04](M1-04-trip-view.md)
+**Depends on** — [M1-04](M1-04-trip-view.md) and [API-01](API-01-haxo-profile-api.md) for integrated UI acceptance
 
 **Required capabilities and inputs** — Expo forms, profiles API and test team
 
@@ -43,11 +43,7 @@ Reuse the Cimsense profile API. Identify any schema dependencies. Represent unto
 
 ## API companion
 
-The local API's configurable profile model list requires `RemoteEditSupport=true`. HAXO-16BT (sensor type 250) has that flag set to false, so the current model list excludes it and new profile requests cannot use it. Add HAXO profile eligibility for model discovery, create and update while preserving `RemoteEditSupport=false` and BLE-only deployment.
-
-Use existing typed profile fields where their meanings match. Verify whether `configuration.additionalSettings` can preserve a versioned HAXO payload through create, detail read and update. Cover the exact slot order and the **Leave unchanged**, **Disabled**, and **Configured** states for each of four slots, including thresholds, direction, duration, and trigger type. Propose a schema change only if the existing contract cannot support a validated round trip. Check that existing models and cloud-apply eligibility keep their current behavior.
-
-Plan and approve the companion explicitly. Use a separate API worktree and a branch such as `feat/m2-01-haxo-profile-api` from the API integration branch. Confirm the API round trip before integrated UI acceptance. The local AWS client initialization error on the Configuration Profiles endpoint is an environment dependency to resolve for integration testing. Track it separately from HAXO eligibility. API-01 remains the LTD import task.
+[API-01](API-01-haxo-profile-api.md) owns HAXO-16BT profile eligibility and the saved profile contract. Use its verified model and configuration contract for the UI. UI preparation can proceed against the agreed contract after plan approval. Integrated acceptance requires a successful API round trip for all four alarm slots.
 
 ## Code references
 
@@ -88,7 +84,7 @@ Record unsupported fields or slot semantics before offering UI that cannot round
 
 - Current phase and last checkpoint — Planning on 11 December 2026. M1-04 is integrated at `1a74613c9`. Reviewed the pinned Link profile screens and the release branch, the Cimsense editor and list, and the local API request, model eligibility and persistence code. Waiting for plan approval.
 - Next action and remaining inputs — Restore access for `git fetch origin`, which returned “Repository not found,” and verify the current upstream before creating the task worktree. After approval, copy the existing ignored `.env.local` into that worktree for LogTag Dev UAT login prefills. Confirm HAXO model eligibility and profile round-trip on an authorized test API.
-- Decisions or discoveries — HAXO sensor type 250 is seeded with remote edits disabled, while the API profile model lookup requires remote edits. If reproduced in UAT, propose a separate API change for profile eligibility that preserves BLE-only deployment. The API stores configuration JSON and exposes `AdditionalSettings`. Verify whether a versioned four-slot HAXO payload can round-trip there before choosing a schema. Existing API updates return a new profile version and ID.
+- Decisions or discoveries — HAXO sensor type 250 is seeded with remote edits disabled, while the API profile model lookup requires remote edits. API-01 owns the eligibility change and preserves BLE-only deployment. The API stores configuration JSON and exposes `AdditionalSettings`. Verify whether a versioned four-slot HAXO payload can round-trip there before choosing a schema. Existing API updates return a new profile version and ID.
 
 ## Definition of done
 

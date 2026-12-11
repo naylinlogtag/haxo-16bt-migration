@@ -20,9 +20,8 @@ The [Confluence plan](https://logtagint.atlassian.net/wiki/spaces/LMD/pages/9580
 | Milestone | Order and independently verifiable outcome |
 | --- | --- |
 | M1 · Read a trip | Prove version reads first, then discovery and decoding, then plain-text Trip View. Compare a known trip and verify recovery on physical Android and iOS. |
-| API preparation and integration | Start compatibility work in Week 2 when inputs are ready. Establish the rejected or accepted behavior of a real Link LTD, verify the supported parser/import path, and record the team and retry contract before final M3 upload integration. |
-| M2 · Configure one logger | Verify reusable profiles and all four slot intents. Read back settings, exercise Start and Stop safely, and integrate registration and rename. Begin registration compatibility checks after discovery while deployment work continues. |
-| M3 · Complete field and cloud workflows | Save and reopen trips offline, add details and sharing, complete batch and Fixed Asset workflows, recover from supported faults, and verify single-import retry and team isolation through the approved Cimsense API. |
+| M2 · Configure one logger | Add HAXO profile API support in [API-01](tasks/API-01-haxo-profile-api.md). Verify reusable profiles and all four slot intents. Read back settings, exercise Start and Stop safely, and integrate registration and rename. Begin registration compatibility checks after discovery while deployment work continues. |
+| M3 · Complete field and cloud workflows | Verify the existing LTD parser and team import contract with a real Link file in [API-02](tasks/API-02-ltd-import.md). Save and reopen trips offline, add details and sharing, complete batch and Fixed Asset workflows, recover from supported faults, and verify single-import retry and team isolation through the approved Cimsense API. |
 | QA · Regression and release readiness | Run R01–R16 on Android and iOS using the same physical logger in turn. Use synthetic identities for multi-logger cases. Record required automated, simulator and hardware results, approved differences and remaining limitations before release review. |
 
 ## Integration and rollback

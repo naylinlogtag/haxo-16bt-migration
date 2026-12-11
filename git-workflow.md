@@ -37,7 +37,7 @@ git worktree add -b feat/m1-01-native-ble-firmware \
 
 Record the base commit when creating the task branch. For review, run `git status --short` and `git diff <base-commit>` in the task worktree. Check any untracked files listed by Git separately. After approval, integrate the task locally from a clean checkout of `feat/haxo-16bt-support`. Use `git merge --ff-only <task-branch>` when the task can fast-forward. If the base moved, review the divergence and resolve it before integration. Start the next task from the updated integration branch.
 
-Keep all migration branches, commits, diffs, and evidence local. Fetching upstream is for refreshing the base. A task alone does not authorize commits, merges, pushes, PRs, publishing, issue updates or deployments. Obtain explicit user authorization for each applicable Git or deployment action. Use a separate task branch in `cimsense-cloud-api` for API-01 or any separately approved API companion work. Base it on the API integration branch.
+Keep all migration branches, commits, diffs, and evidence local. Fetching upstream is for refreshing the base. A task alone does not authorize commits, merges, pushes, PRs, publishing, issue updates or deployments. Obtain explicit user authorization for each applicable Git or deployment action. Use a separate task branch in `cimsense-cloud-api` for API-01, API-02 or any separately approved API companion work. Base it on the API integration branch.
 
 ## Remove task worktrees after completion
 
